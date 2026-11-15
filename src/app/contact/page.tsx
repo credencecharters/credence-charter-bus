@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
 
 import { siteConfig } from "@/config/site";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
@@ -50,7 +50,7 @@ export default function ContactPage() {
             title="Talk to a real person"
             lede="Our dispatch line answers 24/7. For trip planning, the fastest route to a price is a quote request — we usually respond the same day."
           />
-          <div className="mt-10 grid gap-6 lg:grid-cols-3">
+          <div className="mt-10 grid gap-6 lg:grid-cols-2">
             <Card>
               <CardHeader>
                 <span
@@ -89,25 +89,6 @@ export default function ContactPage() {
                 >
                   {siteConfig.email}
                 </a>
-              </CardContent>
-            </Card>
-            <Card>
-              <CardHeader>
-                <span
-                  aria-hidden="true"
-                  className="mb-2 flex size-12 items-center justify-center rounded-full bg-secondary text-primary"
-                >
-                  <MapPin className="size-6" />
-                </span>
-                <CardTitle>Main office</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p>
-                  {siteConfig.address.street}
-                  <br />
-                  {siteConfig.address.city}, {siteConfig.address.state}{" "}
-                  {siteConfig.address.zip}
-                </p>
               </CardContent>
             </Card>
           </div>

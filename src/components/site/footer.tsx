@@ -112,12 +112,6 @@ function Footer() {
                 {siteConfig.email}
               </a>
             </li>
-            <li className="mt-2 text-primary-foreground/85">
-              {siteConfig.address.street}
-              <br />
-              {siteConfig.address.city}, {siteConfig.address.state}{" "}
-              {siteConfig.address.zip}
-            </li>
           </ul>
         </div>
       </Container>

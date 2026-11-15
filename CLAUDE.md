@@ -61,7 +61,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - **Quote delivery — wired to Resend 8 Aug 2026, verified end-to-end.** All six forms email `siteConfig.email`; all six confirmed `delivered` by the Resend API, so `info@credencecharterbus.com` is a live mailbox (it accepted the mail), not just a placeholder. **`RESEND_API_KEY` must be set in the environment** (`.env.local` locally, host env vars in production) or submissions silently fall back to a console log — see "Form delivery" below.
 
 ### 4. Confirmed real client data ✅ (do not change without owner)
-- Address: 7901 4th St N, Ste 31686, St. Petersburg, FL 33702 (owner-supplied 6 Aug 2026, in `siteConfig.address`)
+- **No address anywhere on the site** — owner asked on 16 Nov 2026 to remove it completely "for now". `siteConfig.address` no longer exists; the footer, the contact page and the JSON-LD carry no address. Do not re-add one without the owner supplying it.
 - `established: 2013`
 - Stats: 12+ years, 500K+ passengers, 750+ cities, 15M+ miles
 - 18 vehicle photos in `public/fleet/` (owner-supplied)
@@ -265,7 +265,7 @@ Full audit at `SCHEMA-JSONLD-AUDIT.md` (findings, impact, prioritization) — ev
 - State pages (`/locations/[state]`) — `ItemList` of the page-1 cities, sliced identically to what `<StateCities>` actually renders (`locationsBuildConfig.stateCityPageSize`), so the markup never claims more than what's visible.
 - `BlogPosting.dateModified` reads `post.updated ?? post.date` — `BlogSummary` gained an optional `updated` field (`src/data/blogs.ts`) so a real edit date can be stamped once the Phase 9 prose pass actually revises a post; until then it correctly falls back to the publish date. No retroactive dates were invented for the 55 already-reviewed posts.
 - **Deliberately not added, per the audit:** `Product`/`Offer` (no fixed price exists — quote-based model), `JobPosting` on `/drivers` (evergreen recruiting page, not a compliant single listing — a common source of Search Console manual actions), `Person` (no page attributes content to a named individual), `AggregateRating`/`Review` (owner has banned testimonials), `SearchAction` on `WebSite` (no internal search feature exists), `openingHoursSpecification` (the "24/7 dispatch" claim is still unconfirmed by the owner per the pre-deploy checklist — do not encode it as machine-readable fact until confirmed).
-- **Still open, needs an owner answer:** whether `siteConfig.address` is a real walk-in office or an administrative/mailing address only — determines whether the Organization node should stay `LocalBusiness` or become plain `Organization`. Left as `LocalBusiness` (no change from what was already live) pending that answer — see the audit's Finding C-1.
+- **Organization node is plain `Organization`, not `LocalBusiness` (16 Nov 2026):** the address was removed from the site at the owner's request, and `LocalBusiness` requires one. If an address comes back and it is a real walk-in office, the type can return to `LocalBusiness` — see the audit's Finding C-1. Mentions of `LocalBusiness` above describe the node before this change.
 
 ## Operations network map (`/locations`)
 

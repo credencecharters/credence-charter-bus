@@ -13,12 +13,6 @@ export const siteConfig = {
     tel: "+17722023921",
   },
   email: "info@credencecharterbus.com", // dummy
-  address: {
-    street: "7901 4th St N, Ste 31686",
-    city: "St. Petersburg",
-    state: "FL",
-    zip: "33702",
-  },
   established: 2013,
   hero: {
     mediaType: "image" as "image" | "video",

@@ -15,7 +15,7 @@ export const organizationId = `${siteConfig.url}/#organization`
 
 export const organizationJsonLd = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": "Organization",
   "@id": organizationId,
   name: siteConfig.name,
   description: siteConfig.tagline,
@@ -24,14 +24,6 @@ export const organizationJsonLd = {
   email: siteConfig.email,
   image: `${siteConfig.url}/fleet/charter-bus-exterior.webp`,
   logo: `${siteConfig.url}/brand/logo-square.png`,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: siteConfig.address.street,
-    addressLocality: siteConfig.address.city,
-    addressRegion: siteConfig.address.state,
-    postalCode: siteConfig.address.zip,
-    addressCountry: "US",
-  },
   areaServed: { "@type": "Country", name: "United States" },
   foundingDate: String(siteConfig.established),
   contactPoint: [
