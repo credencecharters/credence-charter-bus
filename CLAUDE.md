@@ -20,7 +20,7 @@ Marketing + lead-gen site for a charter bus company (rebrand of "Vanguard Charte
   - Clean up as you go: every touched file leaves with no unused imports, no unused vars/props, no commented-out code, no leftover scaffold cruft.
   - No slop design: no gratuitous gradients-on-everything, no emoji-as-icons, no generic "✨ modern SaaS" look, no wall-of-badges, no fake urgency. Every visual choice must serve the trust-and-ease brief for an older audience.
   - No slop code patterns: no needless wrapper divs, no copy-pasted near-duplicate blocks (extract), no `any`, no default-exported anonymous helpers, no over-abstracted one-use "utils".
-- All business details (name, phone, email, address, stats, established year) come ONLY from `src/config/site.ts`. Never hardcode them elsewhere.
+- All business details (name, phone, email, address, registration number, stats) come ONLY from `src/config/site.ts`. Never hardcode them elsewhere.
 - **No `PLACEHOLDER_*` tokens in shippable code, ever.** Unknown values use realistic dummy data (see below) so the UI never renders debug strings. Phone dummies must stay in the `555-01xx` range (reserved for fiction — can never ring a real person).
 
 ## ⚠️ HARDCODED DATA — PRE-DEPLOY CHECKLIST
@@ -31,9 +31,10 @@ All in `src/config/site.ts`, each marked with a `// dummy` comment. Change them 
 
 **Phone — real, updated 6 Oct 2026:** `phone.display` (772) 202-3921 / `phone.tel` +17722023921 (owner-supplied; `// dummy` comment removed). Everything else below is still invented.
 
+**Legal identity — real, owner-confirmed 18 Dec 2026 for bank verification:** `legalName`, `stateRegistrationNumber`, `address` and `operationsPhone`. See section 4.
+
 | Field | Current dummy value |
 |---|---|
-| `legalName` | Credence Charter Bus LLC |
 | `url` | https://www.credencecharterbus.com |
 | `email` | info@credencecharterbus.com |
 
@@ -61,18 +62,18 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - **Quote delivery — wired to Resend 8 Aug 2026, verified end-to-end.** All six forms email `siteConfig.email`; all six confirmed `delivered` by the Resend API, so `info@credencecharterbus.com` is a live mailbox (it accepted the mail), not just a placeholder. **`RESEND_API_KEY` must be set in the environment** (`.env.local` locally, host env vars in production) or submissions silently fall back to a console log — see "Form delivery" below.
 
 ### 4. Confirmed real client data ✅ (do not change without owner)
-- **No address anywhere on the site** — owner asked on 16 Nov 2026 to remove it completely "for now". `siteConfig.address` no longer exists; the footer, the contact page and the JSON-LD carry no address. Do not re-add one without the owner supplying it.
-- `established: 2013`
-- Stats: 12+ years, 500K+ passengers, 750+ cities, 15M+ miles
+- **Address is back (18 Dec 2026)** — 7901 4th St N, Ste 31686, St. Petersburg, FL 33702. Owner re-supplied it so the bank can verify the business; this replaces the 16 Nov removal. It appears in the footer, the contact page and the JSON-LD, labelled "Business address", never "office".
+- **`operationsPhone` (772) 255-0716** — footer only, labelled "Operations number". It is not a customer contact line. Do not use it in CTAs or describe its purpose.
+- **`stateRegistrationNumber` L26000318019** — footer legal line, labelled "State Registration Number". The owner does not want "Florida" in that label.
+- Stats: 250K+ passengers, 10K+ trips, 7.5M+ miles (owner's revision, 26 Aug 2026)
 - 18 vehicle photos in `public/fleet/` (owner-supplied)
 
 ## Client directives (from owner's notes, 31 Jul 2026) — treat as binding
 - **No USDOT/SAFER/DOT-number references anywhere (7 Aug 2026).** The owner does not want the site telling customers to verify operators via federal registries ("we don't provide this"). Removed from `how-to-rent-a-charter-bus` (verification paragraph rewritten around practical questions), `planning-a-school-trip-by-charter-bus` (USDOT dropped, insurance/CDL kept), and the affiliates page ("Valid DOT number"/"Valid MC number" requirement rows deleted). Do not re-add operator-verification copy.
 - **No social media links anywhere.** `siteConfig.social` was REMOVED; JSON-LD has no `sameAs`. Do not re-add.
-- **No reviews/testimonials.** Section and data file deleted ("Cut out reviews. No need to"). Do not re-add.
+- **Reviews are live again.** The July 2026 "no reviews" note was reversed when the owner's reviews were added on 26 Aug 2026 (`src/data/reviews.ts`, `/reviews`, home section). The owner confirmed on 18 Dec 2026 that they are real. Never write or edit a review.
 - **Neutral palette only — no orange, green, yellow.** Current navy/bronze/cream set is approved; keep it.
-- **Established 2013.** `siteConfig.established`; surfaced in hero trust list, About, footer, and `foundingDate` in JSON-LD.
-- **Real stats (final, not placeholders):** 12+ years, 500K+ passengers, 750+ cities, 15M+ miles.
+- **No business age anywhere (18 Dec 2026).** The owner does not want the site to say how long the company has operated. `siteConfig.established`, the "12+ years" stat and the JSON-LD `foundingDate` were removed. Do not re-add "since 2013" or similar.
 - **Locations = "exactly same as vanguard"** — all states/cities/connecting pages. Current engine covers this; needs the owner's full city CSV via the ingestion script.
 - **Fleet/services/blogs/about copy:** must be reworded away from the model site (already written fresh here, not copied). Blog + fleet imagery must be non-copyright — the 18 supplied PNGs are owner-provided and OK.
 - **Still open / needs owner input:** hero animation-vs-photo choice needs approval; "different stats animation" (stats currently render static — a count-up on scroll would need to respect prefers-reduced-motion); driver + affiliate forms not yet built; tour-bus form intentionally folded into `/quote`.
@@ -265,7 +266,7 @@ Full audit at `SCHEMA-JSONLD-AUDIT.md` (findings, impact, prioritization) — ev
 - State pages (`/locations/[state]`) — `ItemList` of the page-1 cities, sliced identically to what `<StateCities>` actually renders (`locationsBuildConfig.stateCityPageSize`), so the markup never claims more than what's visible.
 - `BlogPosting.dateModified` reads `post.updated ?? post.date` — `BlogSummary` gained an optional `updated` field (`src/data/blogs.ts`) so a real edit date can be stamped once the Phase 9 prose pass actually revises a post; until then it correctly falls back to the publish date. No retroactive dates were invented for the 55 already-reviewed posts.
 - **Deliberately not added, per the audit:** `Product`/`Offer` (no fixed price exists — quote-based model), `JobPosting` on `/drivers` (evergreen recruiting page, not a compliant single listing — a common source of Search Console manual actions), `Person` (no page attributes content to a named individual), `AggregateRating`/`Review` (owner has banned testimonials), `SearchAction` on `WebSite` (no internal search feature exists), `openingHoursSpecification` (the "24/7 dispatch" claim is still unconfirmed by the owner per the pre-deploy checklist — do not encode it as machine-readable fact until confirmed).
-- **Organization node is plain `Organization`, not `LocalBusiness` (16 Nov 2026):** the address was removed from the site at the owner's request, and `LocalBusiness` requires one. If an address comes back and it is a real walk-in office, the type can return to `LocalBusiness` — see the audit's Finding C-1. Mentions of `LocalBusiness` above describe the node before this change.
+- **Organization node is plain `Organization`, not `LocalBusiness` (16 Nov 2026):** the address was removed from the site at the owner's request, and `LocalBusiness` requires one. The address came back on 18 Dec 2026 as a `PostalAddress` on the `Organization` node; if it is ever confirmed as a real walk-in office, the type can return to `LocalBusiness` — see the audit's Finding C-1. Mentions of `LocalBusiness` above describe the node before this change.
 
 ## Operations network map (`/locations`)
 

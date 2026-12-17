@@ -18,14 +18,22 @@ export const organizationJsonLd = {
   "@type": "Organization",
   "@id": organizationId,
   name: siteConfig.name,
+  legalName: siteConfig.legalName,
   description: siteConfig.tagline,
   url: siteConfig.url,
   telephone: siteConfig.phone.tel,
   email: siteConfig.email,
   image: `${siteConfig.url}/fleet/charter-bus-exterior.webp`,
   logo: `${siteConfig.url}/brand/logo-square.png`,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: siteConfig.address.street,
+    addressLocality: siteConfig.address.city,
+    addressRegion: siteConfig.address.state,
+    postalCode: siteConfig.address.zip,
+    addressCountry: "US",
+  },
   areaServed: { "@type": "Country", name: "United States" },
-  foundingDate: String(siteConfig.established),
   contactPoint: [
     {
       "@type": "ContactPoint",

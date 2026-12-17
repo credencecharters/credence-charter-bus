@@ -6,11 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Container } from "@/components/ui/container"
 import { HeroMedia } from "@/components/site/hero-media"
 
-const trustPoints = [
-  `Serving groups since ${siteConfig.established}`,
-  "All 50 states",
-  "Licensed & insured",
-]
+const trustPoints = ["All 50 states", "Licensed & insured"]
 
 const onNavyFocus =
   "focus-visible:border-primary-foreground focus-visible:ring-primary-foreground/60"

@@ -55,7 +55,7 @@ export default function AboutPage() {
             as="h1"
             eyebrow="About us"
             title="Group travel, done the dependable way"
-            lede={`Since ${siteConfig.established}, ${siteConfig.name} has arranged charter buses, mini buses, and vans for groups across all 50 states.`}
+            lede={`${siteConfig.name} arranges charter buses, mini buses, and vans for groups across all 50 states.`}
           />
           <div className="mt-10 grid items-center gap-10 lg:grid-cols-2">
             <div className="flex flex-col gap-4 text-lg">
@@ -63,8 +63,7 @@ export default function AboutPage() {
                 Booking a bus shouldn&apos;t feel like a gamble. Too many groups
                 have stories about vague quotes, unreachable dispatchers, or a
                 vehicle that didn&apos;t match the photos. We built {siteConfig.name}{" "}
-                to be the company those stories aren&apos;t about — and
-                we&apos;ve been doing it since {siteConfig.established}.
+                to be the company those stories aren&apos;t about.
               </p>
               <p>
                 Our network pairs well-maintained vehicles with professional,

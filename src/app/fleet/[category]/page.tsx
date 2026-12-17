@@ -153,8 +153,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                       Booking with Credence
                     </h3>
                     <p className="mt-3 text-muted-foreground">
-                      Serving groups since {siteConfig.established}, Credence
-                      Charter Bus has carried{" "}
+                      Credence Charter Bus has carried{" "}
                       {siteConfig.stats.passengersTransported} passengers across{" "}
                       {siteConfig.stats.milesTraveled} miles and{" "}
                       {siteConfig.stats.tripsCompleted} completed trips. Every

@@ -9,6 +9,8 @@ import { NewsletterForm } from "@/components/site/newsletter-form"
 const footerLinkClass =
   "flex min-h-11 items-center text-primary-foreground/85 underline-offset-4 hover:text-primary-foreground hover:underline"
 
+const contactLabelClass = "text-sm text-primary-foreground/70"
+
 const legalLinks = [
   { label: "Privacy", href: "/privacy" },
   { label: "Terms", href: "/terms" },
@@ -38,7 +40,7 @@ function Footer() {
           </Link>
           <p className="max-w-xs text-primary-foreground/85">
             Charter buses, mini buses, and vans for groups of every size —
-            serving all 50 states since {siteConfig.established}.
+            serving all 50 states.
           </p>
           <div className="mt-2 w-full max-w-sm">
             <h2 className="text-sm font-semibold tracking-[0.2em] uppercase text-accent">
@@ -112,6 +114,24 @@ function Footer() {
                 {siteConfig.email}
               </a>
             </li>
+            <li className="mt-4">
+              <p className={contactLabelClass}>Operations number</p>
+              <a
+                href={`tel:${siteConfig.operationsPhone.tel}`}
+                className={footerLinkClass}
+              >
+                {siteConfig.operationsPhone.display}
+              </a>
+            </li>
+            <li className="mt-4">
+              <p className={contactLabelClass}>Business address</p>
+              <address className="mt-2 not-italic text-primary-foreground/85">
+                {siteConfig.address.street}
+                <br />
+                {siteConfig.address.city}, {siteConfig.address.state}{" "}
+                {siteConfig.address.zip}
+              </address>
+            </li>
           </ul>
         </div>
       </Container>
@@ -119,8 +139,10 @@ function Footer() {
         <Container className="flex flex-col gap-2 py-6 text-sm text-primary-foreground/70">
           <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
             <p>
-              © {new Date().getFullYear()} {siteConfig.name}. All rights
+              © {new Date().getFullYear()} {siteConfig.legalName}. All rights
               reserved.
+              <br />
+              State Registration Number: {siteConfig.stateRegistrationNumber}
             </p>
             <ul className="flex flex-wrap gap-x-6">
               {legalLinks.map((item) => (
