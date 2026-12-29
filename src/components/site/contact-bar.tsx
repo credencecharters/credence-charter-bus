@@ -6,7 +6,7 @@ import { Container } from "@/components/ui/container"
 const contactLinkClass =
   "flex min-h-11 items-center gap-1.5 font-medium underline-offset-4 hover:underline sm:gap-2.5"
 
-const iconClass = "size-4 shrink-0 text-accent max-[360px]:hidden sm:size-5"
+const iconClass = "size-4 shrink-0 text-accent max-[390px]:hidden sm:size-5"
 
 function ContactBar() {
   return (

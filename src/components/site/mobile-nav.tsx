@@ -79,7 +79,7 @@ function MobileNav({ brand }: { brand: React.ReactNode }) {
         aria-controls="mobile-menu"
         onClick={() => setOpen(true)}
       >
-        <Menu />
+        <Menu className="max-[360px]:hidden" />
         Menu
       </Button>
       {open && (

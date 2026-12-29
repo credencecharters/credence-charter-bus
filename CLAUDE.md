@@ -57,7 +57,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - **Blog author** — renders "By the {siteConfig.name} team"; swap if real bylines are wanted.
 - **Locations dataset** (`data/locations/locations.json`) — now the full national set: 16,397 cities / 50 states + DC, built from GeoNames on 1 Aug 2026. **Attribution is a licence condition** (see SEO rules below) and is not yet on the site.
 - **Fleet + service descriptions** — original copy written for this site (intentionally not copied from the model site); owner should approve wording.
-- **Logo** — the road C mark was drawn for the Coast Road redesign (29 Dec 2026) and replaces the owner-supplied bus mark (see "Brand logo" below). Owner has not signed it off yet.
+- **Logo** — shield-and-coach logo drawn for the Coast Road redesign (29 Dec 2026), replacing the owner-supplied bus mark (see "Brand logo" below). Owner has not signed it off yet.
 - **Two generated photos** — `public/services/team-boarding-motor-coach.webp` and `colleagues-boarding-mini-bus.webp` are AI-generated scenes of people boarding unbranded vehicles. Replace them with real trip photos when the owner has some.
 - **Quote delivery — wired to Resend 8 Aug 2026, verified end-to-end.** All six forms email `siteConfig.email`; all six confirmed `delivered` by the Resend API, so `info@credencecharterbus.com` is a live mailbox (it accepted the mail), not just a placeholder. **`RESEND_API_KEY` must be set in the environment** (`.env.local` locally, host env vars in production) or submissions silently fall back to a console log — see "Form delivery" below.
 
@@ -81,7 +81,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 ## Design system — "Coast Road" (29 Dec 2026)
 - Tokens live in `src/app/globals.css` (`:root` vars + `@theme inline` mapping, shadcn semantic names): white background and cards, foreground `#13262E`, primary petrol `#0F3D50`, `--primary-deep #0A2C3A` (footer, hover, photo scrims), fog `#E9F0F2` for alternating sections (`bg-secondary`), muted-foreground `#41545C`, border `#C9D6DB`, input border `#7B9099` (3:1 non-text), destructive muted brick `#9B3B34`, radius 0.5rem.
 - **Accents:** `--accent #A9CBD6` (pale petrol) is for petrol grounds only, it disappears on white; `--accent-deep #2C6A80` is the accent on light grounds. There is no accent-colored button.
-- Type: Libre Caslon Display (`font-display`, headings and large numerals from about 30px), Libre Caslon Text (`font-heading`, card titles, h3s, wordmark), Public Sans (`font-sans`, body). Both Caslons ship one weight, so never add `font-semibold`/`font-bold` to a heading; `font-synthesis-weight: none` stops the browser faking it. 18px base via `html { font-size: 112.5% }`.
+- Type: Libre Caslon Display (`font-display`, headings and large numerals from about 30px), Libre Caslon Text (`font-heading`, card titles, h3s), Public Sans (`font-sans`, body). Both Caslons ship one weight, so never add `font-semibold`/`font-bold` to a heading; `font-synthesis-weight: none` stops the browser faking it. 18px base via `html { font-size: 112.5% }`.
 - No eyebrows and no `<RouteLine />`: both were removed site-wide. `SectionHeading` still takes `eyebrow` for real information only (a blog date), never decoration.
 - Buttons are pills: `default` (petrol), `outline`, `ghost`, and for photo or petrol grounds `light` and `outline-light`. Sizes default `min-h-11`, lg `min-h-12`.
 - Primitives: `ui/` button, card (`ring-1`, no shadow), container (max-w-6xl), section (`Section`, `SectionHeading` with `size="default|display"`), check-list, bullet-list. Shell in `components/site/`: `contact-bar` (phone left, email right, above the header on every page, **required by the owner**), logo, header, nav-links, mobile-nav, footer, call-bar (fixed bottom <md; body has pb-24 md:pb-0 to compensate), cta-band (coast photo + scrim), back-link, detail-page-header.
@@ -213,12 +213,15 @@ The Charter Buses card (40–56) duplicated Motor Coaches (50–56) + Coach Buse
 
 ## Brand logo
 
-`public/brand/credence-mark.svg` is the source of truth: a letter C drawn as a curved road, with a dashed center line cut out of it. `npm run logo` (`scripts/prepare-logo.mjs`) is the only thing that may write the derived files; all five are generated, never hand-edited:
-- `src/app/icon.png` (480) + `src/app/favicon.ico` (16/32/48) + `src/app/apple-icon.png` (180) — Next file-convention favicons, white mark on petrol
-- `public/brand/logo-square.png` (512) — a stable URL for `src/lib/jsonld.tsx`'s Organization `logo`, which the content-hashed file-convention route cannot provide
-- `public/brand/credence-mark-light.svg` — white mark for petrol grounds (footer)
+A solid shield holding a 1960s highway coach, with "CREDENCE" in Clarendon capitals and "CHARTER BUS" between two rules. It has to look like the mark of a long-established company without saying so (no dates, no "since"). Two letter-C marks (one holding a coach, one drawn as a road) were rejected as unprofessional and childish: keep it plain, no letter tricks.
 
-`<Logo />` renders the mark plus a live text wordmark ("Credence" in Caslon Text, "Charter Bus" in spaced Public Sans); `tone` picks the light version.
+Hand-kept sources in `public/brand/`, with the name as outlines (Besley, OFL), so no logo font loads:
+- `credence-logo.svg` — header and mobile drawer
+- `credence-logo-light.svg` — footer. Not a color swap: the shield becomes a white outline so the coach stays white
+- `credence-logo-stacked.svg` — source of `logo-square.png`
+- `credence-mark.svg` — simplified shield and coach for icon sizes; the full drawing blurs below about 30px
+
+`npm run logo` (`scripts/prepare-logo.mjs`) writes the derived files, never hand-edited: `src/app/icon.png` (480), `src/app/favicon.ico` (16/32/48), `src/app/apple-icon.png` (180), and `public/brand/logo-square.png` (512, white ground), the stable URL for `src/lib/jsonld.tsx`'s Organization `logo`.
 
 ### The 48-multiple rule is not optional
 Google only accepts a search-results favicon whose edge is a **multiple of 48px**, so `ICON_SIZE` is **480**, not 512 (512 / 48 = 10.67). `favicon.ico` carries 16/32/48 so the bare `/favicon.ico` — which Google's crawler probes as a fallback, and which Bing and link-preview scrapers rely on outright — is never a 404. `logo-square.png` stays 512: it is a JSON-LD logo, not a favicon, so the rule does not apply. `icoFile()` hand-builds the ICO container because sharp has no `.ico` encoder; PNG-in-ICO is read by every current browser.
@@ -227,7 +230,7 @@ Google only accepts a search-results favicon whose edge is a **multiple of 48px*
 Google stores its **own** copy of a crawled favicon on `t2.gstatic.com` and serves that in results for weeks — deploying a new file changes nothing until Google recrawls the home page. Inspect what Google actually holds with `https://www.google.com/s2/favicons?domain=<domain>&sz=128`; it renders server-side, so no local cache is involved and switching browsers proves nothing. Measured 26 Aug 2026: still the pre-23-Aug art, three days after the new mark went live. Budget 1–4 weeks and set expectations with the owner up front — this reliably reads as "the fix didn't work".
 
 ### Lockup + the 320px constraint
-The mark plus the Menu button overflowed the 320 px header, hence `max-[360px]:hidden` on the mark; every wider screen keeps it. Re-run the responsive overflow audit if the lockup, header gaps, or the Menu button change. The header is also tight at exactly 1024px: nav gap and button padding step down below `xl` so "Get a Free Quote" stays on one line.
+The full logo shows at every width. Below 360px it drops to `w-36` and the Menu button loses its icon, which is what makes both fit; at exactly 1024px the logo steps down to `w-44`, and nav gap and button padding step down below `xl`, so "Get a Free Quote" stays on one line. Re-run the responsive overflow audit after changing the logo, header gaps, or the Menu button.
 
 ## American English — audited clean 7 Aug 2026
 

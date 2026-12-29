@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs"
+import { writeFileSync } from "node:fs"
 import { dirname, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 
@@ -6,46 +6,40 @@ import sharp from "sharp"
 
 const here = dirname(fileURLToPath(import.meta.url))
 const root = resolve(here, "..")
-const sourceFile = resolve(root, "public/brand/credence-mark.svg")
-const lightMarkFile = resolve(root, "public/brand/credence-mark-light.svg")
+const markFile = resolve(root, "public/brand/credence-mark.svg")
+const stackedLogoFile = resolve(root, "public/brand/credence-logo-stacked.svg")
 const iconFile = resolve(root, "src/app/icon.png")
 const faviconFile = resolve(root, "src/app/favicon.ico")
 const appleIconFile = resolve(root, "src/app/apple-icon.png")
 const logoSquareFile = resolve(root, "public/brand/logo-square.png")
 
-const BRAND_PETROL = "#0f3d50"
 /** Google only accepts a search-results favicon whose edge is a multiple of 48px. */
 const ICON_SIZE = 480
 const FAVICON_SIZES = [16, 32, 48]
 const APPLE_ICON_SIZE = 180
 const LOGO_SQUARE_SIZE = 512
-const ICON_INSET = 0.16
+const LOGO_SQUARE_PADDING = 40
 const RENDER_DENSITY = 600
 
-/** White on petrol: a petrol mark on transparency disappears against a dark tab strip. */
-async function squareIcon(mark, size) {
-  const inner = Math.round(size * (1 - ICON_INSET * 2))
-  const fitted = await sharp(mark)
-    .resize(inner, inner, {
-      fit: "inside",
-      background: { r: 0, g: 0, b: 0, alpha: 0 },
+function markIcon(size) {
+  return sharp(markFile, { density: RENDER_DENSITY })
+    .resize(size, size)
+    .png({ compressionLevel: 9 })
+    .toBuffer()
+}
+
+function squareLogo() {
+  const inner = LOGO_SQUARE_SIZE - LOGO_SQUARE_PADDING * 2
+  return sharp(stackedLogoFile, { density: RENDER_DENSITY })
+    .resize(inner, inner, { fit: "contain", background: "#ffffff" })
+    .extend({
+      top: LOGO_SQUARE_PADDING,
+      bottom: LOGO_SQUARE_PADDING,
+      left: LOGO_SQUARE_PADDING,
+      right: LOGO_SQUARE_PADDING,
+      background: "#ffffff",
     })
-    .toBuffer({ resolveWithObject: true })
-  return sharp({
-    create: {
-      width: size,
-      height: size,
-      channels: 4,
-      background: BRAND_PETROL,
-    },
-  })
-    .composite([
-      {
-        input: fitted.data,
-        left: Math.round((size - fitted.info.width) / 2),
-        top: Math.round((size - fitted.info.height) / 2),
-      },
-    ])
+    .flatten({ background: "#ffffff" })
     .png({ compressionLevel: 9 })
     .toBuffer()
 }
@@ -70,28 +64,13 @@ function icoFile(images) {
   return Buffer.concat([header, directory, ...images.map((image) => image.data)])
 }
 
-const lightMark = readFileSync(sourceFile, "utf8").replaceAll(
-  BRAND_PETROL,
-  "#ffffff"
-)
-writeFileSync(lightMarkFile, lightMark)
-
-const mark = await sharp(Buffer.from(lightMark), { density: RENDER_DENSITY })
-  .trim()
-  .png({ compressionLevel: 9 })
-  .toBuffer()
-
-mkdirSync(dirname(logoSquareFile), { recursive: true })
-writeFileSync(iconFile, await squareIcon(mark, ICON_SIZE))
-writeFileSync(appleIconFile, await squareIcon(mark, APPLE_ICON_SIZE))
+writeFileSync(iconFile, await markIcon(ICON_SIZE))
+writeFileSync(appleIconFile, await markIcon(APPLE_ICON_SIZE))
 writeFileSync(
   faviconFile,
   icoFile(
     await Promise.all(
-      FAVICON_SIZES.map(async (size) => ({
-        size,
-        data: await squareIcon(mark, size),
-      }))
+      FAVICON_SIZES.map(async (size) => ({ size, data: await markIcon(size) }))
     )
   )
 )
@@ -100,11 +79,8 @@ writeFileSync(
  * (/icon?<hash>), not a stable URL, so it can't be referenced from JSON-LD.
  * This static copy in public/ is what src/lib/jsonld.tsx's `logo` field uses.
  */
-writeFileSync(logoSquareFile, await squareIcon(mark, LOGO_SQUARE_SIZE))
+writeFileSync(logoSquareFile, await squareLogo())
 
-const { width, height } = await sharp(mark).metadata()
-console.log(`mark    ${width}x${height} (trimmed from ${sourceFile})`)
-console.log("light   public/brand/credence-mark-light.svg")
 console.log(`icon    ${ICON_SIZE}px  src/app/icon.png`)
 console.log(`favicon ${FAVICON_SIZES.join("/")}px  src/app/favicon.ico`)
 console.log(`apple   ${APPLE_ICON_SIZE}px  src/app/apple-icon.png`)
