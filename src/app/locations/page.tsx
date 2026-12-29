@@ -48,7 +48,6 @@ export default function LocationsPage() {
         <Container>
           <SectionHeading
             as="h1"
-            eyebrow="Nationwide operations network"
             title="Door-to-door charter service across all 50 states"
             lede={`Our ${networkSummary.hubs} operations hubs are drawn from the ${networkSummary.cities.toLocaleString(
               "en-US"
@@ -76,7 +75,7 @@ export default function LocationsPage() {
           <div className="mt-10 flex flex-col gap-14">
             {statesByRegion().map((group) => (
               <div key={group.region}>
-                <h3 className="text-2xl font-semibold text-primary">
+                <h3 className="text-2xl text-primary">
                   {group.region}
                 </h3>
                 <div className="mt-6 flex flex-col gap-6">
@@ -93,7 +92,7 @@ export default function LocationsPage() {
                         }
                       >
                         <CardContent>
-                          <h4 className="font-heading text-lg font-bold text-primary">
+                          <h4 className="font-heading text-lg text-primary">
                             <Link
                               href={`/locations/${state.slug}`}
                               className="hover:underline"

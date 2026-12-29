@@ -149,3 +149,15 @@ export const faqItems: FaqItem[] = [
       "Your driver and coordinator stay reachable throughout the trip. Reasonable schedule adjustments on the day are part of the service — talk to your driver and we'll make it work.",
   },
 ]
+
+const homeFaqQuestions = [
+  "How far in advance should I book?",
+  "Is the driver included in the price?",
+  "Do I need to pay a deposit?",
+  "Are your vehicles accessible?",
+  "Can I change my reservation after booking?",
+]
+
+export const homeFaqItems = homeFaqQuestions.flatMap((question) =>
+  faqItems.filter((item) => item.question === question)
+)

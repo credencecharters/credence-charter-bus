@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 
+import { siteConfig } from "@/config/site";
 import { getFleetCategory } from "@/data/fleet";
 import { getService, services } from "@/data/services";
 import { breadcrumbJsonLd, JsonLd, serviceJsonLd } from "@/lib/jsonld";
@@ -54,6 +56,7 @@ export default async function ServicePage({ params }: Props) {
           name: service.name,
           description: service.short,
           path: `/services/${service.slug}`,
+          image: `${siteConfig.url}${service.image.src}`,
         })}
       />
       <Section>
@@ -61,18 +64,28 @@ export default async function ServicePage({ params }: Props) {
           <DetailPageHeader
             backHref="/services"
             backLabel="All services"
-            eyebrow="Services"
             title={service.name}
             lede={service.short}
           />
-          <div className="mt-10 max-w-3xl">
-            {service.intro.map((paragraph) => (
-              <p key={paragraph} className="mt-4 text-lg first:mt-0">
-                {paragraph}
-              </p>
-            ))}
+          <div className="mt-10 grid gap-10 lg:grid-cols-2 lg:gap-14">
+            <div>
+              {service.intro.map((paragraph) => (
+                <p key={paragraph} className="mt-4 text-lg first:mt-0">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+            <Image
+              src={service.image.src}
+              alt={service.image.alt}
+              width={1600}
+              height={800}
+              preload
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="aspect-2/1 w-full rounded-xl object-cover"
+            />
           </div>
-          <h2 className="mt-10 text-2xl font-semibold text-primary">
+          <h2 className="mt-10 text-2xl text-primary">
             What we handle
           </h2>
           <CheckList
@@ -81,10 +94,9 @@ export default async function ServicePage({ params }: Props) {
           />
         </Container>
       </Section>
-      <Section className="bg-secondary/40">
+      <Section className="bg-secondary">
         <Container>
           <SectionHeading
-            eyebrow="Recommended vehicles"
             title={`Popular choices for ${service.name.toLowerCase()}`}
           />
           <FleetGrid categories={relatedFleet} />

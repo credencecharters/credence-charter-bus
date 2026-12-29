@@ -215,14 +215,14 @@ export default async function CityPage({ params }: Props) {
             <Button asChild size="lg">
               <Link href="/quote">Request a Free Quote</Link>
             </Button>
-            <Button asChild size="lg" variant="accent">
+            <Button asChild size="lg" variant="outline">
               <a href={`tel:${siteConfig.phone.tel}`}>
                 <Phone />
                 Call Now — {siteConfig.phone.display}
               </a>
             </Button>
           </div>
-          <h2 className="mt-12 text-2xl font-semibold text-primary">
+          <h2 className="mt-12 text-2xl text-primary">
             Charter bus service for {city.name} groups
           </h2>
           <div className="mt-5 max-w-4xl leading-7">
@@ -235,10 +235,9 @@ export default async function CityPage({ params }: Props) {
         </Container>
       </Section>
 
-      <Section className="bg-secondary/40">
+      <Section className="bg-secondary">
         <Container>
           <SectionHeading
-            eyebrow="Charter bus rental"
             title={`Private group transportation in ${city.name}`}
             lede={`A ${city.name} charter bus rental keeps passengers, luggage, and the itinerary together in one professionally driven vehicle.`}
           />
@@ -277,24 +276,22 @@ export default async function CityPage({ params }: Props) {
       </Section>
 
       <FeaturedFleetSection
-        eyebrow="Vehicle options"
         title={`Charter buses, minibuses, and Sprinter vans in ${city.name}`}
         lede={`Compare a full-size motorcoach rental for large groups, a minibus rental for local shuttle service, or a Sprinter van rental for smaller private groups in ${city.name}.`}
       />
 
-      <Section className="bg-secondary/40">
+      <Section className="bg-secondary">
         <Container>
           <SectionHeading
-            eyebrow="Group transportation services"
             title={`Transportation for events and trips in ${city.name}`}
             lede={`Plan a ${city.name} bus rental around your group, schedule, pickup points, and destination. Explore the dedicated service pages below for more details.`}
           />
           <ul className="mt-10 grid gap-5 md:grid-cols-2">
             {services.map((service) => (
-              <li key={service.slug} className="rounded-xl bg-card p-6 shadow-xs ring-1 ring-border">
+              <li key={service.slug} className="rounded-xl bg-card p-6 ring-1 ring-border">
                 <Link
                   href={`/services/${service.slug}`}
-                  className="text-xl font-semibold text-primary underline-offset-4 hover:underline"
+                  className="font-heading text-xl text-primary underline-offset-4 hover:underline"
                 >
                   {service.name} in {city.name}
                 </Link>
@@ -308,7 +305,6 @@ export default async function CityPage({ params }: Props) {
       <Section>
         <Container>
           <SectionHeading
-            eyebrow="Local transportation"
             title={`Group travel in and around ${city.name}`}
             lede={`Coordinate pickups within ${city.name}, transportation across ${state.name}, or regional charter bus trips to ${nearbyNames.join(", ")}.`}
           />
@@ -332,13 +328,13 @@ export default async function CityPage({ params }: Props) {
               },
             ].map((scenario) => (
               <article key={scenario.title} className="rounded-xl border border-border p-6">
-                <h3 className="text-xl font-semibold text-primary">{scenario.title}</h3>
+                <h3 className="text-xl text-primary">{scenario.title}</h3>
                 <p className="mt-3 text-muted-foreground">{scenario.body}</p>
               </article>
             ))}
           </div>
 
-          <h3 className="mt-12 text-2xl font-semibold text-primary">
+          <h3 className="mt-12 text-2xl text-primary">
             Popular charter bus routes from {city.name}
           </h3>
           <p className="mt-3 max-w-3xl text-muted-foreground">
@@ -360,7 +356,7 @@ export default async function CityPage({ params }: Props) {
           </ul>
           {otherStateCities.length > 0 && (
             <>
-              <h3 className="mt-10 text-xl font-semibold text-primary">
+              <h3 className="mt-10 text-xl text-primary">
                 More {state.name} charter bus locations
               </h3>
               <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
@@ -388,10 +384,9 @@ export default async function CityPage({ params }: Props) {
         </Container>
       </Section>
 
-      <Section className="bg-secondary/40">
+      <Section className="bg-secondary">
         <Container>
           <SectionHeading
-            eyebrow="Why Credence"
             title={`Plan your ${city.name} bus rental with one coordinator`}
             lede="Tell us what the trip needs, and we will help you compare appropriate vehicles and build a quote around the complete itinerary."
           />
@@ -415,17 +410,16 @@ export default async function CityPage({ params }: Props) {
         lede={`Share your ${city.name} itinerary, review the vehicle and quote, and confirm the transportation plan for your group.`}
       />
 
-      <Section className="bg-secondary/40">
+      <Section className="bg-secondary">
         <Container>
           <SectionHeading
-            eyebrow="Frequently asked questions"
             title={`${city.name} charter bus rental FAQs`}
             lede="Answers about pricing, vehicles, drivers, services, and requesting group transportation."
           />
           <dl className="mt-10 grid max-w-5xl gap-8 md:grid-cols-2">
             {faqs.map((faq) => (
-              <div key={faq.question} className="border-l-2 border-accent/50 pl-5">
-                <dt className="font-heading text-xl font-semibold text-primary">
+              <div key={faq.question} className="border-l-2 border-border pl-5">
+                <dt className="font-heading text-xl text-primary">
                   {faq.question}
                 </dt>
                 <dd className="mt-3 text-muted-foreground">{faq.answer}</dd>

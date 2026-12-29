@@ -14,7 +14,7 @@ function NetworkSummary() {
         <div key={stat.label}>
           <dt className="sr-only">{stat.label}</dt>
           <dd>
-            <span className="font-heading text-3xl font-bold text-primary sm:text-4xl">
+            <span className="font-heading text-3xl text-primary sm:text-4xl">
               {stat.value}
             </span>
             <span className="mt-1 block text-sm text-muted-foreground">

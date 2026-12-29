@@ -46,7 +46,6 @@ export default function ContactPage() {
         <Container>
           <SectionHeading
             as="h1"
-            eyebrow="Contact"
             title="Talk to a real person"
             lede="Our dispatch line answers 24/7. For trip planning, the fastest route to a price is a quote request — we usually respond the same day."
           />
@@ -61,11 +60,11 @@ export default function ContactPage() {
                 </span>
                 <CardTitle>By phone</CardTitle>
               </CardHeader>
-              <CardContent className="flex flex-col items-start gap-3">
+              <CardContent className="flex flex-col items-start gap-1">
                 <p>Reservations and dispatch, around the clock.</p>
                 <a
                   href={`tel:${siteConfig.phone.tel}`}
-                  className="font-heading text-xl font-bold text-primary hover:underline"
+                  className="py-2 font-heading text-xl text-primary hover:underline"
                 >
                   {siteConfig.phone.display}
                 </a>
@@ -81,11 +80,11 @@ export default function ContactPage() {
                 </span>
                 <CardTitle>By email</CardTitle>
               </CardHeader>
-              <CardContent className="flex flex-col items-start gap-3">
+              <CardContent className="flex flex-col items-start gap-1">
                 <p>Itineraries, invoices, and general questions.</p>
                 <a
                   href={`mailto:${siteConfig.email}`}
-                  className="font-semibold text-primary hover:underline"
+                  className="py-2 font-semibold text-primary hover:underline max-[360px]:py-2.5 max-[360px]:text-sm"
                 >
                   {siteConfig.email}
                 </a>
@@ -118,11 +117,10 @@ export default function ContactPage() {
           </div>
         </Container>
       </Section>
-      <Section className="bg-secondary/40">
+      <Section className="bg-secondary">
         <Container>
-          <div className="mx-auto max-w-2xl">
+          <div className="max-w-2xl">
             <SectionHeading
-              eyebrow="Write to us"
               title="Send us a message"
               lede="Questions about a reservation, pricing, or anything else — send it here and a coordinator will write back within one business day."
             />

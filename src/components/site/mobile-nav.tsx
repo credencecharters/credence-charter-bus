@@ -119,13 +119,13 @@ function MobileNav({ brand }: { brand: React.ReactNode }) {
               />
             </nav>
             <div className="flex flex-col gap-3 border-t px-4 py-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
-              <Button asChild variant="accent" size="lg">
+              <Button asChild size="lg">
                 <a href={`tel:${siteConfig.phone.tel}`}>
                   <Phone />
                   {siteConfig.phone.display}
                 </a>
               </Button>
-              <Button asChild size="lg">
+              <Button asChild variant="outline" size="lg">
                 <Link href="/quote">Get a Free Quote</Link>
               </Button>
             </div>

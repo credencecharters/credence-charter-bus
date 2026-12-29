@@ -10,7 +10,7 @@ function DetailPageHeader({
 }: {
   backHref: string
   backLabel: string
-  eyebrow: string
+  eyebrow?: string
   title: string
   lede: string
 }) {

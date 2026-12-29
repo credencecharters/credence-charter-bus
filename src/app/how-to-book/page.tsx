@@ -64,7 +64,6 @@ export default function HowToBookPage() {
         <Container>
           <SectionHeading
             as="h1"
-            eyebrow="Booking guide"
             title="How to book a charter bus"
             lede="From first quote to final confirmation, the process is three steps — and the first one takes about two minutes."
           />
@@ -73,7 +72,7 @@ export default function HowToBookPage() {
           </div>
         </Container>
       </Section>
-      <Section className="bg-secondary/40">
+      <Section className="bg-secondary">
         <Container className="grid gap-10 lg:grid-cols-2">
           <div>
             <SectionHeading
@@ -96,12 +95,12 @@ export default function HowToBookPage() {
                 <li key={step.title} className="flex items-start gap-4">
                   <span
                     aria-hidden="true"
-                    className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent font-heading text-lg font-bold text-accent-foreground"
+                    className="w-8 shrink-0 font-display text-4xl leading-none text-primary"
                   >
                     {index + 1}
                   </span>
                   <div>
-                    <h3 className="text-xl font-semibold text-primary">
+                    <h3 className="text-xl text-primary">
                       {step.title}
                     </h3>
                     <p className="mt-1 text-muted-foreground">{step.body}</p>

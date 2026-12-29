@@ -85,7 +85,6 @@ export default function DriversPage() {
         <Container>
           <SectionHeading
             as="h1"
-            eyebrow="Careers"
             title="Drive with Credence"
             lede="Our drivers are the reason groups come back. If you take pride in a safe, on-time, friendly trip, we'd like to meet you."
           />
@@ -103,7 +102,7 @@ export default function DriversPage() {
           </div>
         </Container>
       </Section>
-      <Section className="bg-secondary/40">
+      <Section className="bg-secondary">
         <Container className="grid gap-10 lg:grid-cols-2">
           <div>
             <SectionHeading

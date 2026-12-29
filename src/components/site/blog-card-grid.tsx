@@ -26,7 +26,7 @@ function BlogCardGrid({ posts }: { posts: BlogSummary[] }) {
                 {formatBlogDate(post.date)}
                 {post.state ? ` · ${post.state}` : ""}
               </p>
-              <h2 className="mt-2 font-heading text-xl font-semibold text-primary">
+              <h2 className="mt-2 font-heading text-xl text-primary">
                 <Link
                   href={`/blogs/${post.slug}`}
                   className="after:absolute after:inset-0 group-hover/card:underline"

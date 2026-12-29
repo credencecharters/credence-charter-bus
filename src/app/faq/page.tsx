@@ -36,7 +36,6 @@ export default function FaqPage() {
         <Container>
           <SectionHeading
             as="h1"
-            eyebrow="FAQ"
             title="Answers before you ask"
             lede="Everything is written out below — no clicking to reveal. If your question isn't here, call us and a person will answer."
           />
@@ -44,12 +43,12 @@ export default function FaqPage() {
             {faqCategories.map((category) => (
               <section key={category} aria-label={category}>
                 <h2 className="text-2xl">{category}</h2>
-                <dl className="mt-6 flex flex-col gap-8 border-l-2 border-accent/40 pl-5">
+                <dl className="mt-6 flex flex-col gap-8 border-l-2 border-border pl-5">
                   {faqItems
                     .filter((item) => item.category === category)
                     .map((item) => (
                       <div key={item.question}>
-                        <dt className="font-heading text-xl font-semibold text-primary">
+                        <dt className="font-heading text-xl text-primary">
                           {item.question}
                         </dt>
                         <dd className="mt-3">{item.answer}</dd>

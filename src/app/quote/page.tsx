@@ -39,7 +39,6 @@ export default function QuotePage() {
       <Container>
         <SectionHeading
           as="h1"
-          eyebrow="Free quote"
           title="Tell us about your trip"
           lede="A few details are all we need. A real coordinator reads every request and replies with an itemized quote."
         />

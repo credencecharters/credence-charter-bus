@@ -109,14 +109,14 @@ export default async function FleetCategoryPage({ params }: Props) {
           <div className="mt-10 grid gap-10 lg:grid-cols-3">
             <div className="lg:col-span-2">
               <p className="text-lg">{category.description}</p>
-              <h2 className="mt-10 text-2xl font-semibold text-primary">
+              <h2 className="mt-10 text-2xl text-primary">
                 On-board amenities
               </h2>
               <CheckList
                 items={category.amenities}
                 className="mt-4 grid gap-3 sm:grid-cols-2"
               />
-              <h2 className="mt-10 text-2xl font-semibold text-primary">
+              <h2 className="mt-10 text-2xl text-primary">
                 Ideal for
               </h2>
               <BulletList
@@ -132,10 +132,9 @@ export default async function FleetCategoryPage({ params }: Props) {
       </Section>
       {seo ? (
         <>
-          <Section className="bg-secondary/40">
+          <Section className="bg-secondary">
             <Container>
               <SectionHeading
-                eyebrow="Why rent this vehicle"
                 title={`Why groups rent ${vehicleArticle(category)} ${category.vehicleName}`}
                 lede={`What ${vehicleArticle(category)} ${category.vehicleName} does well, and the trips it is built for.`}
               />
@@ -149,7 +148,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                 />
                 <Card>
                   <CardContent className="flex h-full flex-col">
-                    <h3 className="font-heading text-xl font-bold text-primary">
+                    <h3 className="font-heading text-xl text-primary">
                       Booking with Credence
                     </h3>
                     <p className="mt-3 text-muted-foreground">
@@ -169,7 +168,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                       <Button asChild size="lg">
                         <Link href="/quote">Request a Free Quote</Link>
                       </Button>
-                      <Button asChild size="lg" variant="accent">
+                      <Button asChild size="lg" variant="outline">
                         <a href={`tel:${siteConfig.phone.tel}`}>
                           <Phone />
                           Call Now — {siteConfig.phone.display}
@@ -185,7 +184,6 @@ export default async function FleetCategoryPage({ params }: Props) {
           <Section>
             <Container>
               <SectionHeading
-                eyebrow="Our services"
                 title={`${category.name} services from Credence`}
                 lede={seo.serviceLede}
               />
@@ -193,11 +191,11 @@ export default async function FleetCategoryPage({ params }: Props) {
                 {seo.services.map((service) => (
                   <li
                     key={service.href}
-                    className="rounded-xl bg-card p-6 shadow-xs ring-1 ring-border"
+                    className="rounded-xl bg-card p-6 ring-1 ring-border"
                   >
                     <Link
                       href={service.href}
-                      className="text-xl font-semibold text-primary underline-offset-4 hover:underline"
+                      className="font-heading text-xl text-primary underline-offset-4 hover:underline"
                     >
                       {service.name}
                     </Link>
@@ -217,14 +215,13 @@ export default async function FleetCategoryPage({ params }: Props) {
           </Section>
 
           <HowItWorksSection
-            className="bg-secondary/40"
+            className="bg-secondary"
             lede={`Tell us your dates, group size, and itinerary, and we will match ${vehicleArticle(category)} ${category.vehicleName} to the trip and send a free, itemized quote.`}
           />
 
           <Section>
             <Container>
               <SectionHeading
-                eyebrow="Best for"
                 title={`What groups use ${vehicleArticle(category)} ${category.vehicleName} for`}
                 lede="The most common trips this vehicle is booked for, and why it suits them."
               />
@@ -234,7 +231,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                     key={use.title}
                     className="rounded-xl border border-border p-6"
                   >
-                    <h3 className="text-xl font-semibold text-primary">
+                    <h3 className="text-xl text-primary">
                       {use.title}
                     </h3>
                     <p className="mt-3 text-muted-foreground">{use.body}</p>
@@ -244,10 +241,9 @@ export default async function FleetCategoryPage({ params }: Props) {
             </Container>
           </Section>
 
-          <Section className="bg-secondary/40">
+          <Section className="bg-secondary">
             <Container>
               <SectionHeading
-                eyebrow="On board"
                 title={`Inside ${vehicleArticle(category)} ${category.vehicleName}`}
                 lede={`What the cabin includes, and what it means for your group on the day of the trip.`}
               />
@@ -255,9 +251,9 @@ export default async function FleetCategoryPage({ params }: Props) {
                 {(seo.onBoard ?? []).map((item) => (
                   <article
                     key={item.title}
-                    className="rounded-xl bg-card p-6 shadow-xs ring-1 ring-border"
+                    className="rounded-xl bg-card p-6 ring-1 ring-border"
                   >
-                    <h3 className="text-xl font-semibold text-primary">
+                    <h3 className="text-xl text-primary">
                       {item.title}
                     </h3>
                     <p className="mt-3 text-muted-foreground">{item.body}</p>
@@ -270,7 +266,6 @@ export default async function FleetCategoryPage({ params }: Props) {
           <Section>
             <Container>
               <SectionHeading
-                eyebrow="Occasions"
                 title={`What groups book ${vehicleArticle(category)} ${category.vehicleName} for`}
                 lede={`${category.name} are booked for a wide range of group travel. These are the trips we are asked about most often.`}
               />
@@ -282,7 +277,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                   </li>
                 ))}
               </ul>
-              <h3 className="mt-12 text-2xl font-semibold text-primary">
+              <h3 className="mt-12 text-2xl text-primary">
                 Nationwide {category.vehicleName} service
               </h3>
               <div className="mt-4 grid max-w-5xl gap-4 lg:grid-cols-2">
@@ -311,10 +306,9 @@ export default async function FleetCategoryPage({ params }: Props) {
             </Container>
           </Section>
 
-          <Section className="bg-secondary/40">
+          <Section className="bg-secondary">
             <Container>
               <SectionHeading
-                eyebrow="Choosing the right size"
                 title={`Is ${vehicleArticle(category)} ${category.vehicleName} the right choice?`}
               />
               <p className="mt-6 max-w-4xl text-lg">{seo.choosing}</p>
@@ -326,7 +320,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                   Compare every vehicle in our fleet
                 </Link>
               </p>
-              <h3 className="mt-12 text-2xl font-semibold text-primary">
+              <h3 className="mt-12 text-2xl text-primary">
                 Planning your rental
               </h3>
               <BulletList
@@ -338,7 +332,6 @@ export default async function FleetCategoryPage({ params }: Props) {
           <Section>
             <Container>
               <SectionHeading
-                eyebrow="Frequently asked questions"
                 title={`${category.name} rental FAQs`}
                 lede="Answers about capacity, drivers, amenities, and requesting a quote."
               />
@@ -346,9 +339,9 @@ export default async function FleetCategoryPage({ params }: Props) {
                 {seo.faqs.map((faq) => (
                   <div
                     key={faq.question}
-                    className="border-l-2 border-accent/50 pl-5"
+                    className="border-l-2 border-border pl-5"
                   >
-                    <dt className="font-heading text-xl font-semibold text-primary">
+                    <dt className="font-heading text-xl text-primary">
                       {faq.question}
                     </dt>
                     <dd className="mt-3 text-muted-foreground">{faq.answer}</dd>

@@ -4,7 +4,7 @@ function BulletDot({ className }: { className?: string }) {
   return (
     <span
       aria-hidden="true"
-      className={cn("mt-2.5 size-2 shrink-0 rounded-full bg-accent", className)}
+      className={cn("mt-2.5 size-2 shrink-0 rounded-full bg-accent-deep", className)}
     />
   )
 }

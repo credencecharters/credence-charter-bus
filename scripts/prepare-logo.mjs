@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs"
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { dirname, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 
@@ -7,24 +7,22 @@ import sharp from "sharp"
 const here = dirname(fileURLToPath(import.meta.url))
 const root = resolve(here, "..")
 const sourceFile = resolve(root, "public/brand/credence-mark.svg")
+const lightMarkFile = resolve(root, "public/brand/credence-mark-light.svg")
 const iconFile = resolve(root, "src/app/icon.png")
 const faviconFile = resolve(root, "src/app/favicon.ico")
 const appleIconFile = resolve(root, "src/app/apple-icon.png")
 const logoSquareFile = resolve(root, "public/brand/logo-square.png")
 
-const ICON_NAVY = [27, 42, 74]
+const BRAND_PETROL = "#0f3d50"
 /** Google only accepts a search-results favicon whose edge is a multiple of 48px. */
 const ICON_SIZE = 480
 const FAVICON_SIZES = [16, 32, 48]
 const APPLE_ICON_SIZE = 180
 const LOGO_SQUARE_SIZE = 512
-const ICON_INSET = 0.05
-const RENDER_DENSITY = 150
+const ICON_INSET = 0.16
+const RENDER_DENSITY = 600
 
-/**
- * Navy, not the mark's own transparency: the artwork is white-and-navy line art
- * that disappears against a browser's light tab strip.
- */
+/** White on petrol: a petrol mark on transparency disappears against a dark tab strip. */
 async function squareIcon(mark, size) {
   const inner = Math.round(size * (1 - ICON_INSET * 2))
   const fitted = await sharp(mark)
@@ -38,12 +36,7 @@ async function squareIcon(mark, size) {
       width: size,
       height: size,
       channels: 4,
-      background: {
-        r: ICON_NAVY[0],
-        g: ICON_NAVY[1],
-        b: ICON_NAVY[2],
-        alpha: 1,
-      },
+      background: BRAND_PETROL,
     },
   })
     .composite([
@@ -77,7 +70,13 @@ function icoFile(images) {
   return Buffer.concat([header, directory, ...images.map((image) => image.data)])
 }
 
-const mark = await sharp(sourceFile, { density: RENDER_DENSITY })
+const lightMark = readFileSync(sourceFile, "utf8").replaceAll(
+  BRAND_PETROL,
+  "#ffffff"
+)
+writeFileSync(lightMarkFile, lightMark)
+
+const mark = await sharp(Buffer.from(lightMark), { density: RENDER_DENSITY })
   .trim()
   .png({ compressionLevel: 9 })
   .toBuffer()
@@ -105,6 +104,7 @@ writeFileSync(logoSquareFile, await squareIcon(mark, LOGO_SQUARE_SIZE))
 
 const { width, height } = await sharp(mark).metadata()
 console.log(`mark    ${width}x${height} (trimmed from ${sourceFile})`)
+console.log("light   public/brand/credence-mark-light.svg")
 console.log(`icon    ${ICON_SIZE}px  src/app/icon.png`)
 console.log(`favicon ${FAVICON_SIZES.join("/")}px  src/app/favicon.ico`)
 console.log(`apple   ${APPLE_ICON_SIZE}px  src/app/apple-icon.png`)

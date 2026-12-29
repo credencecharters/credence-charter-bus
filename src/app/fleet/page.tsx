@@ -46,12 +46,11 @@ export default function FleetPage() {
         <Container>
           <SectionHeading
             as="h1"
-            eyebrow="Our fleet"
             title="Vehicles for every group size"
             lede="Nine vehicle types, one standard: clean, safe, and on time. Every rental includes a licensed professional driver and a clear, itemized quote."
           />
-          <FleetGrid categories={fleetCategories} />
-          <div className="mt-10 rounded-xl bg-secondary/60 p-6 sm:p-8">
+          <FleetGrid categories={fleetCategories} cardHeading="h2" />
+          <div className="mt-10 rounded-xl bg-secondary p-6 sm:p-8">
             <p>
               When you search for <strong>charter bus rental near me</strong>,
               what you need is a company that already works where you are. We

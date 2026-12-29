@@ -77,7 +77,6 @@ export default function ReviewsPage() {
         <Container>
           <SectionHeading
             as="h1"
-            eyebrow="Customer reviews"
             title="Experiences from groups we’ve helped"
             lede="See what customers say about booking charter buses for short-notice travel, ADA accommodations, weddings, company events, airport transfers, and group trips across the country."
           />

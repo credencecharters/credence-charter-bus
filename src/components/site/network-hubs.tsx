@@ -7,7 +7,7 @@ function NetworkHubs() {
     <div className="mt-10 grid gap-8 md:grid-cols-2">
       {hubsByRegion().map((group) => (
         <div key={group.region}>
-          <h3 className="font-heading text-lg font-bold text-primary">
+          <h3 className="font-heading text-lg text-primary">
             {group.region}
             <span className="ml-2 text-sm font-semibold text-muted-foreground">
               {group.hubs.length} hubs ·{" "}
@@ -27,7 +27,7 @@ function NetworkHubs() {
                   <span
                     aria-hidden="true"
                     className={`mt-1.5 size-2 shrink-0 rounded-full ${
-                      hub.type === "company" ? "bg-map-company" : "bg-accent"
+                      hub.type === "company" ? "bg-map-company" : "bg-accent-deep"
                     }`}
                   />
                   <span>

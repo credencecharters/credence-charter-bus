@@ -53,7 +53,6 @@ export default function AboutPage() {
         <Container>
           <SectionHeading
             as="h1"
-            eyebrow="About us"
             title="Group travel, done the dependable way"
             lede={`${siteConfig.name} arranges charter buses, mini buses, and vans for groups across all 50 states.`}
           />
@@ -88,11 +87,11 @@ export default function AboutPage() {
       <StatsBand />
       <Section>
         <Container>
-          <SectionHeading eyebrow="What we stand by" title="Three promises on every trip" />
+          <SectionHeading title="Three promises on every trip" />
           <div className="mt-10 grid gap-10 lg:grid-cols-3">
             {values.map((value) => (
               <div key={value.title}>
-                <h3 className="text-xl font-semibold text-primary">
+                <h3 className="text-xl text-primary">
                   {value.title}
                 </h3>
                 <p className="mt-3 text-muted-foreground">{value.body}</p>

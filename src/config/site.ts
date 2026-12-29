@@ -25,18 +25,13 @@ export const siteConfig = {
     zip: "33702",
   },
   hero: {
-    mediaType: "image" as "image" | "video",
-    mediaSrc: "",
-    slideshowImages: [
-      "/fleet/charter-bus-exterior.webp",
-      "/hero/blue-ridge-parkway.webp",
-      "/hero/big-sur-bixby-bridge.webp",
-      "/hero/mountain-pass.webp",
-      "/hero/pacific-coast-curve.webp",
-    ],
-    fallbackHeadline: "Reliable Charter\u00A0Bus Services, Coast to Coast",
-    fallbackSubheadline:
-      "Charter buses, mini buses, and sprinter vans for groups of every size — with clear pricing and a team you can reach.",
+    image: {
+      src: "/hero/blue-ridge-parkway.webp",
+      alt: "White charter bus crossing the Linn Cove Viaduct on the Blue Ridge Parkway",
+    },
+    headline: "See the country together.",
+    subheadline:
+      "Charter buses and coaches for school groups, teams, churches, companies, and weddings, in all 50 states.",
   },
   stats: {
     passengersTransported: "250K+",

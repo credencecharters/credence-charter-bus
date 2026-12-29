@@ -18,7 +18,7 @@ function FormSuccessCard({
   return (
     <div
       role="status"
-      className="rounded-xl bg-card p-8 shadow-xs ring-1 ring-foreground/10"
+      className="rounded-xl bg-card p-8 ring-1 ring-border"
     >
       <Heading className="text-2xl font-semibold text-primary">
         {heading}

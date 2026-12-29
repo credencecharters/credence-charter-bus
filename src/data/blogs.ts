@@ -97,6 +97,4 @@ export function getBlogState(slug: string) {
 export const blogPreviews = summaries.slice(0, 3).map((post) => ({
   slug: post.slug,
   title: post.title,
-  excerpt: post.excerpt,
-  date: post.date,
 }))

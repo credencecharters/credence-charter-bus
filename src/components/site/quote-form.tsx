@@ -13,6 +13,7 @@ import {
   tripTypes,
   validateQuote,
 } from "@/lib/quote"
+import { readQuoteDraft } from "@/lib/quote-draft"
 import { Button } from "@/components/ui/button"
 import { Field } from "@/components/ui/field"
 import { Input } from "@/components/ui/input"
@@ -35,7 +36,7 @@ function QuoteForm() {
     handleSubmit,
   } = useFormSubmission({
     endpoint: "/api/quote",
-    initialData: emptyQuoteRequest,
+    initialData: { ...emptyQuoteRequest, ...readQuoteDraft() },
     validate: (values) => validateQuote(values),
   })
   const showReturnLeg = needsReturnLeg(data.tripType)

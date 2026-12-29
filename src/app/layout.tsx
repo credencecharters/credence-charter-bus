@@ -1,17 +1,31 @@
 import type { Metadata } from "next";
-import { Bitter, Source_Sans_3 } from "next/font/google";
+import {
+  Libre_Caslon_Display,
+  Libre_Caslon_Text,
+  Public_Sans,
+} from "next/font/google";
 import "./globals.css";
 
 import { siteConfig } from "@/config/site";
 import { JsonLd, organizationJsonLd, websiteJsonLd } from "@/lib/jsonld";
 import { CallBar } from "@/components/site/call-bar";
+import { ContactBar } from "@/components/site/contact-bar";
 import { Footer } from "@/components/site/footer";
 import { Header } from "@/components/site/header";
 
-const bitter = Bitter({ subsets: ["latin"], variable: "--font-bitter" });
-const sourceSans = Source_Sans_3({
+const caslonDisplay = Libre_Caslon_Display({
   subsets: ["latin"],
-  variable: "--font-source-sans",
+  weight: "400",
+  variable: "--font-caslon-display",
+});
+const caslonText = Libre_Caslon_Text({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-caslon-text",
+});
+const publicSans = Public_Sans({
+  subsets: ["latin"],
+  variable: "--font-public-sans",
 });
 
 export const metadata: Metadata = {
@@ -30,7 +44,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${bitter.variable} ${sourceSans.variable}`}>
+    <html
+      lang="en"
+      className={`${caslonDisplay.variable} ${caslonText.variable} ${publicSans.variable}`}
+    >
       <body className="flex min-h-svh flex-col pb-24 antialiased md:pb-0">
         <JsonLd data={organizationJsonLd} />
         <JsonLd data={websiteJsonLd} />
@@ -40,6 +57,7 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
+        <ContactBar />
         <Header />
         <main id="main" className="flex-1">
           {children}

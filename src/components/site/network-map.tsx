@@ -35,7 +35,7 @@ function NetworkMap() {
             <li className="flex items-center gap-2.5 text-sm">
               <span
                 aria-hidden="true"
-                className="size-4 shrink-0 rounded-full border-2 border-card bg-accent ring-1 ring-accent-deep/40"
+                className="size-4 shrink-0 rounded-full border-2 border-card bg-accent-deep ring-1 ring-accent-deep/40"
               />
               <span className="font-semibold text-foreground">
                 Partner operations hub

@@ -56,7 +56,6 @@ function LegalPage({ slug }: { slug: string }) {
         <div className="mx-auto max-w-3xl">
           <SectionHeading
             as="h1"
-            eyebrow="Legal"
             title={doc.title}
             lede={`Last updated: ${doc.updated}`}
           />

@@ -35,7 +35,6 @@ export default function BlogsPage() {
         <Container>
           <SectionHeading
             as="h1"
-            eyebrow="Blog"
             title="Planning help, straight answers"
             lede="Destination guides and booking advice written by the people who plan these trips every day — no filler, no jargon, just what works."
           />

@@ -41,7 +41,6 @@ export default function ServicesPage() {
         <Container>
           <SectionHeading
             as="h1"
-            eyebrow="Services"
             title="Group transportation, handled end to end"
             lede="Whatever brings your group together, we plan the route, assign the right vehicle, and stay reachable from first pickup to final drop-off."
           />

@@ -70,7 +70,6 @@ export default function AffiliatesPage() {
         <Container>
           <SectionHeading
             as="h1"
-            eyebrow="Partnerships"
             title="Grow with our affiliate network"
             lede="We work with vetted operators across the country to serve trips we can't cover with our own fleet. If you run a quality operation, there's work waiting."
           />
@@ -88,7 +87,7 @@ export default function AffiliatesPage() {
           </div>
         </Container>
       </Section>
-      <Section className="bg-secondary/40">
+      <Section className="bg-secondary">
         <Container>
           <SectionHeading
             title="What we require"

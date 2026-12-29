@@ -49,9 +49,8 @@ function NavLinks({
 
   const itemClass = (active: boolean) =>
     cn(
-      "flex min-h-11 items-center rounded-md px-2 text-base font-medium text-foreground transition-colors duration-150 hover:bg-muted xl:px-3",
-      active &&
-        "font-semibold text-primary underline decoration-accent decoration-2 underline-offset-8",
+      "flex min-h-11 items-center px-2 text-base font-medium text-foreground decoration-primary decoration-2 underline-offset-8 hover:underline xl:px-3.5",
+      active && "text-primary underline",
       linkClassName
     )
 
@@ -110,7 +109,7 @@ function NavLinks({
                 className={
                   orientation === "horizontal"
                     ? "absolute left-0 top-full z-50 mt-1 max-h-[70vh] w-64 overflow-y-auto rounded-md border bg-card p-2 shadow-lg"
-                    : "mt-1 mb-2 flex flex-col border-l-2 border-accent/40 pl-3"
+                    : "mt-1 mb-2 flex flex-col border-l-2 border-border pl-3"
                 }
               >
                 {item.children.map((child) => (
