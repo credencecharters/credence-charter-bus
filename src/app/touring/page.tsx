@@ -21,7 +21,7 @@ import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { FaqGrid } from "@/components/site/faq-grid";
-import { PhotoCard } from "@/components/site/photo-card";
+import { TouringGrid } from "@/components/site/touring-grid";
 import { TouringQuoteSection } from "@/components/site/touring-quote-section";
 
 const title = "Tour Bus Rental: Entertainer Coaches, Star Coaches & RVs";
@@ -103,21 +103,7 @@ export default function TouringPage() {
               <a href={`#${touringQuoteLink.id}`}>{touringQuoteLink.label}</a>
             </Button>
           </div>
-          <div className="mt-12 grid gap-x-7 gap-y-11 md:grid-cols-2">
-            {touringVehicles.map((vehicle) => (
-              <PhotoCard
-                key={vehicle.slug}
-                as="h2"
-                href={`/touring/${vehicle.slug}`}
-                image={vehicle.images[0]}
-                title={vehicle.name}
-                meta={vehicle.capacity}
-                summary={vehicle.short}
-                frameClassName="aspect-3/2"
-                sizes="(min-width: 768px) 50vw, 100vw"
-              />
-            ))}
-          </div>
+          <TouringGrid cardHeading="h2" />
         </Container>
       </Section>
 

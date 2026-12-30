@@ -87,7 +87,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - No eyebrows and no `<RouteLine />`: both were removed site-wide. `SectionHeading` still takes `eyebrow` for real information only (a blog date), never decoration.
 - Buttons are pills: `default` (navy), `outline`, `ghost`, and for photo or navy grounds `light` and `outline-light`. Sizes default `min-h-11`, lg `min-h-12`.
 - Primitives: `ui/` button, card (`ring-1`, no shadow), container (max-w-6xl), section (`Section`, `SectionHeading` with `size="default|display"`), check-list, bullet-list. Shell in `components/site/`: `contact-bar` (phone left, email right, above the header on every page, **required by the owner**; 44px tall, 40px from `lg`, matching the Liberty site at the user's request), logo, header, nav-links, mobile-nav, footer, call-bar (fixed bottom <md; body has pb-24 md:pb-0 to compensate), cta-band (coast photo + scrim), back-link, detail-page-header.
-- `photo-card` is the one photo tile (2:1 photo, title, optional note and summary) behind `fleet-grid`, `service-grid`, `destination-guides-section` and `/touring` (3:2 there, the shape of those photos). `spec-card` and `faq-grid` are shared by fleet, touring and city pages. `services-panel`, `home-faq-section`, `how-it-works-section`, `featured-fleet-section` and `reviews-section` are whole sections.
+- `photo-card` is the one photo tile (2:1 photo, title, optional note and summary) behind `fleet-grid`, `service-grid`, `destination-guides-section` and `/touring` (3:2 there, the shape of those photos). `spec-card` and `faq-grid` are shared by fleet, touring and city pages. `home-coaches-section` (home page only: Motor Coaches and the touring vehicles marked `featured`, then "See All Vehicles"; the user does not want the whole fleet on the home page), `services-panel`, `home-faq-section`, `how-it-works-section`, `featured-fleet-section` and `reviews-section` are whole sections.
 - **The owner wants vehicles and people on show.** Every service has an `image` in `src/data/services.ts`; keep a real vehicle or a group in each one.
 - No dark mode by design (light-only trust site). No neon, no saturated red/green.
 - **Tailwind v4 gotcha:** v4's preflight does NOT give `<button>` `cursor: pointer` (v3 did). `globals.css` restores it once via `:where(button, [role="button"]):not(:disabled)` — zero specificity so utilities still win, and disabled controls correctly keep the default arrow. Don't sprinkle `cursor-pointer` on individual buttons.
@@ -111,7 +111,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 ## Data-file locations
 - `src/config/site.ts` — siteConfig (business info placeholders, hero photo and copy)
 - `src/config/nav.ts` — main nav items (header, mobile, footer all read this)
-- `src/data/fleet.ts` — 9 FleetCategory entries (charter-buses removed 6 Aug 2026, see "Charter Buses category removed" below); images point to `public/fleet/*.webp` (kebab-case, renamed from originals). Featured trio on home + city pages: motor-coaches, mini-buses, sprinter-vans.
+- `src/data/fleet.ts` — 9 FleetCategory entries (charter-buses removed 6 Aug 2026, see "Charter Buses category removed" below); images point to `public/fleet/*.webp` (kebab-case, renamed from originals). Featured trio on city pages: motor-coaches, mini-buses, sprinter-vans.
 - `src/data/touring.ts` — 4 touring vehicles (see "Touring")
 - `src/data/services.ts` — 8 services (corporate, event, airport, sports, wedding, city tours, long-distance, school)
 - `src/data/testimonials.ts`, `src/data/faq.ts` — home/FAQ content
@@ -164,6 +164,7 @@ Seven forms → six API routes → two sender interfaces → one Resend call. Ev
 - The form (`lib/touring-request.ts`, `touring-form.tsx`, `/api/touring`) needs only name, phone and email. `withoutHiddenAnswers` clears questions a trailer-only or no-trailer request never shows. It runs on the server too, so keep new conditional fields in it.
 - `#touring-quote` is the form's anchor on all five pages. A hash link does not change the pathname, so `NavLinks` closes its menu on click and tells the drawer through `onNavigate`. On `/touring` itself the menu uses a plain `<a>`, because `next/link` does not scroll again to a hash that is already in the URL.
 - Liberty sells seven music services as separate pages. Here they are the "Who we take on tour" list on `/touring`, not service pages.
+- `/fleet` shows the touring vehicles too (`touring-grid`, shared with `/touring`), because the home page sends "See All Vehicles" there.
 - Trailers are for cargo only. Never write copy that suggests people ride in one.
 
 ## Assets
@@ -244,7 +245,7 @@ Google only accepts a search-results favicon whose edge is a **multiple of 48px*
 Google stores its **own** copy of a crawled favicon on `t2.gstatic.com` and serves that in results for weeks — deploying a new file changes nothing until Google recrawls the home page. Inspect what Google actually holds with `https://www.google.com/s2/favicons?domain=<domain>&sz=128`; it renders server-side, so no local cache is involved and switching browsers proves nothing. Measured 26 Aug 2026: still the pre-23-Aug art, three days after the new mark went live. Budget 1–4 weeks and set expectations with the owner up front — this reliably reads as "the fix didn't work".
 
 ### Lockup + the 320px constraint
-The full logo shows at every width. Below 360px it drops to `w-36` and the Menu button loses its icon, which is what makes both fit; with seven tabs the desktop nav needs 1152px, so it starts at the `nav:` breakpoint (72rem, set in `globals.css`), not `lg`. Below that the Menu button shows. From `nav` to `xl` the logo steps down to `w-44` and the tab and button padding tighten, so "Get a Free Quote" stays on one line. An eighth tab will not fit. `mobile-nav.tsx` repeats the 72rem in a media query; change both. Re-run the responsive overflow audit after changing the logo, header gaps, or the Menu button.
+The full logo shows at every width. Below 360px it drops to `w-36` and the Menu button loses its icon, which is what makes both fit; with seven tabs the desktop nav needs 1152px, so it starts at the `nav:` breakpoint (72rem, set in `globals.css`), not `lg`. Below that the Menu button shows. From `nav` to `xl` the logo steps down to `w-44` and the tab and button padding tighten, so "Get a Free Quote" stays on one line. An eighth tab will not fit. On desktop a tab with a menu is a link plus a chevron button, as on the Liberty site (user request, 31 Dec 2026): a click opens the page, hover or the chevron opens the menu. In the drawer the whole row toggles. `mobile-nav.tsx` repeats the 72rem in a media query; change both. Re-run the responsive overflow audit after changing the logo, header gaps, or the Menu button.
 
 ## American English — audited clean 7 Aug 2026
 

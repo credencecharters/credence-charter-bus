@@ -8,6 +8,11 @@ import { ChevronDown } from "lucide-react"
 import { mainNav } from "@/config/nav"
 import { cn } from "@/lib/utils"
 
+const OPEN_DELAY = 90
+const CLOSE_DELAY = 220
+
+type OpenMenu = { label: string; pinned: boolean }
+
 function NavLinks({
   className,
   linkClassName,
@@ -20,26 +25,31 @@ function NavLinks({
   onNavigate?: () => void
 }) {
   const pathname = usePathname()
-  const [openLabel, setOpenLabel] = React.useState<string | null>(null)
+  const [menu, setMenu] = React.useState<OpenMenu | null>(null)
   const [prevPathname, setPrevPathname] = React.useState(pathname)
   const listRef = React.useRef<HTMLUListElement>(null)
+  const hoverTimer = React.useRef<number>(undefined)
+  const horizontal = orientation === "horizontal"
 
   if (prevPathname !== pathname) {
     setPrevPathname(pathname)
-    setOpenLabel(null)
+    setMenu(null)
   }
 
   React.useEffect(() => {
-    if (!openLabel || orientation !== "horizontal") return
+    if (!menu || !horizontal) return
     function onPointerDown(event: PointerEvent) {
-      if (!listRef.current?.contains(event.target as Node)) setOpenLabel(null)
+      if (!listRef.current?.contains(event.target as Node)) setMenu(null)
     }
     function onKeyDown(event: KeyboardEvent) {
       if (event.key !== "Escape") return
-      listRef.current
-        ?.querySelector<HTMLElement>('button[aria-expanded="true"]')
-        ?.focus()
-      setOpenLabel(null)
+      const list = listRef.current
+      if (list?.contains(document.activeElement)) {
+        list
+          .querySelector<HTMLElement>('button[aria-expanded="true"]')
+          ?.focus()
+      }
+      setMenu(null)
     }
     document.addEventListener("pointerdown", onPointerDown)
     document.addEventListener("keydown", onKeyDown)
@@ -47,7 +57,30 @@ function NavLinks({
       document.removeEventListener("pointerdown", onPointerDown)
       document.removeEventListener("keydown", onKeyDown)
     }
-  }, [openLabel, orientation])
+  }, [menu, horizontal])
+
+  function show(next: OpenMenu | null) {
+    window.clearTimeout(hoverTimer.current)
+    setMenu(next)
+  }
+
+  function hover(event: React.PointerEvent, label: string | null) {
+    if (!horizontal || event.pointerType !== "mouse") return
+    window.clearTimeout(hoverTimer.current)
+    hoverTimer.current = window.setTimeout(
+      () =>
+        setMenu((current) => {
+          if (!label) return current?.pinned ? current : null
+          return current?.label === label ? current : { label, pinned: false }
+        }),
+      label ? OPEN_DELAY : CLOSE_DELAY
+    )
+  }
+
+  function toggle(label: string) {
+    const pinnedOpen = menu?.label === label && menu.pinned
+    show(pinnedOpen ? null : { label, pinned: true })
+  }
 
   const itemClass = (active: boolean) =>
     cn(
@@ -74,7 +107,7 @@ function NavLinks({
             </li>
           )
         }
-        const open = openLabel === item.label
+        const open = menu?.label === item.label
         const childActive = item.children.some(
           (child) =>
             pathname === child.href ||
@@ -83,33 +116,63 @@ function NavLinks({
         const submenuId = `nav-submenu-${item.label
           .toLowerCase()
           .replace(/\s+/g, "-")}`
+        const chevron = (
+          <ChevronDown
+            aria-hidden="true"
+            className={cn(
+              "size-4 shrink-0 transition-transform duration-150",
+              open && "rotate-180"
+            )}
+          />
+        )
         return (
           <li
             key={item.href}
-            className={orientation === "horizontal" ? "relative" : undefined}
+            className={horizontal ? "relative" : undefined}
+            onPointerEnter={(event) => hover(event, item.label)}
+            onPointerLeave={(event) => hover(event, null)}
           >
-            <button
-              type="button"
-              aria-expanded={open}
-              aria-controls={submenuId}
-              onClick={() => setOpenLabel(open ? null : item.label)}
-              className={cn(itemClass(active || childActive), "w-full gap-1")}
-            >
-              {item.label}
-              <ChevronDown
-                aria-hidden="true"
+            {horizontal ? (
+              <div className="flex">
+                <Link
+                  href={item.href}
+                  onClick={() => show(null)}
+                  aria-current={active ? "page" : undefined}
+                  className={cn(itemClass(active || childActive), "pr-0 xl:pr-0")}
+                >
+                  {item.label}
+                </Link>
+                <button
+                  type="button"
+                  aria-label={`${item.label} menu`}
+                  aria-expanded={open}
+                  aria-controls={submenuId}
+                  onClick={() => toggle(item.label)}
+                  className="flex w-8 items-center justify-center rounded-md hover:bg-muted"
+                >
+                  {chevron}
+                </button>
+              </div>
+            ) : (
+              <button
+                type="button"
+                aria-expanded={open}
+                aria-controls={submenuId}
+                onClick={() => toggle(item.label)}
                 className={cn(
-                  "size-4 shrink-0 transition-transform duration-150",
-                  open && "rotate-180",
-                  orientation === "vertical" && "ml-auto"
+                  itemClass(active || childActive),
+                  "w-full justify-between"
                 )}
-              />
-            </button>
+              >
+                {item.label}
+                {chevron}
+              </button>
+            )}
             {open && (
               <ul
                 id={submenuId}
                 className={
-                  orientation === "horizontal"
+                  horizontal
                     ? "absolute left-0 top-full z-50 mt-1 max-h-[70vh] w-64 overflow-y-auto rounded-md border bg-card p-2 shadow-lg"
                     : "mt-1 mb-2 flex flex-col border-l-2 border-border pl-3"
                 }
@@ -124,7 +187,7 @@ function NavLinks({
                       <Anchor
                         href={child.href}
                         onClick={() => {
-                          setOpenLabel(null)
+                          show(null)
                           onNavigate?.()
                         }}
                         aria-current={pathname === child.href ? "page" : undefined}
