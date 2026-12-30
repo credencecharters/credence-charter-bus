@@ -72,18 +72,18 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - **No USDOT/SAFER/DOT-number references anywhere (7 Aug 2026).** The owner does not want the site telling customers to verify operators via federal registries ("we don't provide this"). Removed from `how-to-rent-a-charter-bus` (verification paragraph rewritten around practical questions), `planning-a-school-trip-by-charter-bus` (USDOT dropped, insurance/CDL kept), and the affiliates page ("Valid DOT number"/"Valid MC number" requirement rows deleted). Do not re-add operator-verification copy.
 - **No social media links anywhere.** `siteConfig.social` was REMOVED; JSON-LD has no `sameAs`. Do not re-add.
 - **Reviews are live again.** The July 2026 "no reviews" note was reversed when the owner's reviews were added on 26 Aug 2026 (`src/data/reviews.ts`, `/reviews`, home section). The owner confirmed on 18 Dec 2026 that they are real. Never write or edit a review.
-- **Neutral palette only — no orange, green, yellow.** The Coast Road redesign (29 Dec 2026) swaps navy/bronze/cream for petrol, fog and white; it stays inside this rule. The same client owns Liberty Charter Bus, so Credence must never pick up its burgundy/ivory/gold palette, torch mark, or Archivo + Cormorant type.
+- **Neutral palette only — no orange, green, yellow.** The Coast Road redesign (29 Dec 2026) drops bronze and cream for royal navy, pale blue and white; it stays inside this rule. The user picked the blue `#0B2C74` on 31 Dec 2026, replacing the teal the layout was first built in. The same client owns Liberty Charter Bus, so Credence must never pick up its burgundy/ivory/gold palette, torch mark, or Archivo + Cormorant type.
 - **No business age anywhere (18 Dec 2026).** The owner does not want the site to say how long the company has operated. `siteConfig.established`, the "12+ years" stat and the JSON-LD `foundingDate` were removed. Do not re-add "since 2013" or similar.
 - **Locations = "exactly same as vanguard"** — all states/cities/connecting pages. Current engine covers this; needs the owner's full city CSV via the ingestion script.
 - **Fleet/services/blogs/about copy:** must be reworded away from the model site (already written fresh here, not copied). Blog + fleet imagery must be non-copyright — the 18 supplied PNGs are owner-provided and OK.
 - **Still open / needs owner input:** "different stats animation" (stats currently render static — a count-up on scroll would need to respect prefers-reduced-motion); driver + affiliate forms not yet built; tour-bus form intentionally folded into `/quote`.
 
 ## Design system — "Coast Road" (29 Dec 2026)
-- Tokens live in `src/app/globals.css` (`:root` vars + `@theme inline` mapping, shadcn semantic names): white background and cards, foreground `#13262E`, primary petrol `#0F3D50`, `--primary-deep #0A2C3A` (footer, hover, photo scrims), fog `#E9F0F2` for alternating sections (`bg-secondary`), muted-foreground `#41545C`, border `#C9D6DB`, input border `#7B9099` (3:1 non-text), destructive muted brick `#9B3B34`, radius 0.5rem.
-- **Accents:** `--accent #A9CBD6` (pale petrol) is for petrol grounds only, it disappears on white; `--accent-deep #2C6A80` is the accent on light grounds. There is no accent-colored button.
+- Tokens live in `src/app/globals.css` (`:root` vars + `@theme inline` mapping, shadcn semantic names): white background and cards, foreground `#0A1430`, primary navy `#0B2C74`, `--primary-deep #071F55` (footer, hover, photo scrims), pale blue `#EFF3FA` for alternating sections (`bg-secondary`), muted-foreground `#414E6B`, border `#CBD5E8`, input border `#7584A3` (3:1 non-text), destructive muted brick `#9B3B34`, radius 0.5rem.
+- **Accents:** `--accent #C9D6F3` (pale blue) is for navy grounds only, it disappears on white; `--accent-deep #2A56B0` is the accent on light grounds. There is no accent-colored button.
 - Type: Libre Caslon Display (`font-display`, headings and large numerals from about 30px), Libre Caslon Text (`font-heading`, card titles, h3s), Public Sans (`font-sans`, body). Both Caslons ship one weight, so never add `font-semibold`/`font-bold` to a heading; `font-synthesis-weight: none` stops the browser faking it. 18px base via `html { font-size: 112.5% }`.
 - No eyebrows and no `<RouteLine />`: both were removed site-wide. `SectionHeading` still takes `eyebrow` for real information only (a blog date), never decoration.
-- Buttons are pills: `default` (petrol), `outline`, `ghost`, and for photo or petrol grounds `light` and `outline-light`. Sizes default `min-h-11`, lg `min-h-12`.
+- Buttons are pills: `default` (navy), `outline`, `ghost`, and for photo or navy grounds `light` and `outline-light`. Sizes default `min-h-11`, lg `min-h-12`.
 - Primitives: `ui/` button, card (`ring-1`, no shadow), container (max-w-6xl), section (`Section`, `SectionHeading` with `size="default|display"`), check-list, bullet-list. Shell in `components/site/`: `contact-bar` (phone left, email right, above the header on every page, **required by the owner**), logo, header, nav-links, mobile-nav, footer, call-bar (fixed bottom <md; body has pb-24 md:pb-0 to compensate), cta-band (coast photo + scrim), back-link, detail-page-header.
 - `photo-card` is the one photo tile (2:1 photo, title, optional note and summary) behind `fleet-grid`, `service-grid` and `destination-guides-section`. `services-panel`, `home-faq-section`, `how-it-works-section`, `featured-fleet-section` and `reviews-section` are whole sections.
 - **The owner wants vehicles and people on show.** Every service has an `image` in `src/data/services.ts`; keep a real vehicle or a group in each one.
@@ -159,11 +159,11 @@ Six forms → five API routes → two sender interfaces → one Resend call. Eve
 
 ## Home hero — photo beside a trip starter (29 Dec 2026)
 
-Photo with the h1 on the left, petrol panel with a five-field trip starter on the right; stacked below `lg`. This is the layout the owner picked from the design canvas. It reverses the 9 Aug 2026 "remove the form from landing page" note, so confirm before removing or growing the form.
+Photo with the h1 on the left, navy panel with a five-field trip starter on the right; stacked below `lg`. This is the layout the owner picked from the design canvas. It reverses the 9 Aug 2026 "remove the form from landing page" note, so confirm before removing or growing the form.
 - **The starter does not submit anything.** `trip-starter-form.tsx` saves its answers to `src/lib/quote-draft.ts` (module state) and routes to `/quote`, where `quote-form.tsx` seeds from `readQuoteDraft()`. Nothing goes in the URL, and a full reload starts blank. `/quote` stays the only form that sends, so `validateQuote` still has one path.
 - The left photo is absolutely positioned out to the viewport edge while the copy stays on the `Container` line; the `lg:right-[calc(…)]` value encodes the 22rem panel plus the grid gap. Change the grid columns and that value together.
 - The slideshow, video support, `hero-media.tsx` and `hero-video.tsx` were removed.
-- Contrast over the two photos, measured 29 Dec 2026 at 390 to 1920px: hero h1 5.4:1 or better, hero copy 10:1 or better, CTA band 4.69:1 at the lowest (outline button label at 1920px). Re-measure after any photo, scrim or copy change.
+- Contrast over the two photos, measured 31 Dec 2026 at 390 to 1920px: hero h1 5.8:1 or better, hero copy 11.6:1 or better, CTA band 4.64:1 at the lowest (outline button label at 1920px). The CTA photo has a navy `mix-blend-color` layer under its scrim; without it the ocean reads teal against the navy footer. Re-measure after any photo, scrim or copy change.
 
 ### US-audience screening for hero photography
 The site says it is American and sells only to US groups, so a foreign scene in the hero is a credibility problem, not a taste one. Of 17 stock photos supplied across two rounds, **15 were rejected**: German coach livery, São Paulo municipal buses (×2), Japanese expressway signage, Italian transit livery, a US school bus in Ukraine (Cyrillic plate), European midibuses, a Mexican `Gobierno de Baja California Sur` bus, and a Maryland school bus wearing a **Dutch** plate.
@@ -217,7 +217,7 @@ A solid shield holding a 1960s highway coach, with "CREDENCE" in Clarendon capit
 
 Hand-kept sources in `public/brand/`, with the name as outlines (Besley, OFL), so no logo font loads:
 - `credence-logo.svg` — header and mobile drawer
-- `credence-logo-light.svg` — footer. Not a color swap: the shield becomes a white outline so the coach stays white
+- `credence-logo-light.svg` — footer. Not a color swap: the shield becomes a white outline so the coach stays white, and its inner fill must equal `--primary-deep`
 - `credence-logo-stacked.svg` — source of `logo-square.png`
 - `credence-mark.svg` — simplified shield and coach for icon sizes; the full drawing blurs below about 30px
 
@@ -291,8 +291,8 @@ The written brief asked for 20–30 company hubs; the owner revised the split tw
 **7 Aug 2026 — owner added 10 company hubs** (company 40 → 50, total 114 → 124): Bozeman, Rapid City, Santa Fe, Huntsville, Corpus Christi, **Greenville NC**, Fayetteville AR, Duluth, Amarillo, Lubbock. Six of these were in the rejected gap-fill pass and are now owner-sanctioned as *company*, not partner — coverage rose 84.9% → 86.5%. **`north-carolina/greenville` is a distinct hub from the existing partner `south-carolina/greenville`**; both render, so "Greenville" appears twice on the map by design. Slug gotchas: `arkansas/fayetteville` (not the NC one), `montana/bozeman`.
 
 ### Palette: red company hubs, and the green the references wanted
-- **Company hubs are `--map-company: #a82c31`** (deep crimson), dot radius 5 vs the partner 3.4, so they read first. Chosen over a pure red because the design system bans saturated red; over `--destructive` because that token stays semantic for error states. Their coverage **rings stay petrol** — translucent red over the blue partner field turns purple where they overlap, and the coverage wash has to stay one coherent colour. Hub *labels* also stay petrol: 40 red labels at 9.6px would read as alarm, not emphasis.
-- The references use **green** for partner hubs. Green is banned by the owner's palette note, so partner hubs are `--accent-deep` dots with `--map-coverage: #3d7386` coverage. Still worth confirming with the owner — it is the one place the design departs from the supplied references.
+- **Company hubs are `--map-company: #a82c31`** (deep crimson), dot radius 5 vs the partner 3.4, so they read first. Chosen over a pure red because the design system bans saturated red; over `--destructive` because that token stays semantic for error states. Their coverage **rings stay navy** — translucent red over the blue partner field turns purple where they overlap, and the coverage wash has to stay one coherent colour. Hub *labels* also stay navy: 40 red labels at 9.6px would read as alarm, not emphasis.
+- The references use **green** for partner hubs. Green is banned by the owner's palette note, so partner hubs are `--accent-deep` dots with `--map-coverage: #4468ad` coverage. Still worth confirming with the owner — it is the one place the design departs from the supplied references.
 
 ## Phase checklist
 - [x] Phase 0 — Recon & baseline (scaffold, siteConfig, CLAUDE.md, smoke test, route/data plan)

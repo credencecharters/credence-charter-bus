@@ -182,15 +182,15 @@ function largestRingCentroid(geometry, project) {
 // by design, so baking the values in is safe.
 const COLOR = {
   card: "#ffffff",
-  land: "#e9f0f2",
-  border: "#7b9099",
-  primary: "#0f3d50",
-  accent: "#2c6a80",
-  coverage: "#3d7386",
-  coverageAlt: "#4a7f9c",
+  land: "#eff3fa",
+  border: "#7584a3",
+  primary: "#0b2c74",
+  accent: "#2a56b0",
+  coverage: "#4468ad",
+  coverageAlt: "#5b7fc4",
   company: "#a82c31",
-  ink: "#13262e",
-  slate: "#41545c",
+  ink: "#0a1430",
+  slate: "#414e6b",
 }
 
 const HUB_BLINK_SECONDS = 2.6
