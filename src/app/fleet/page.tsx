@@ -1,13 +1,17 @@
 import Link from "next/link";
 
 import { fleetCategories } from "@/data/fleet";
+import { touringVehicles } from "@/data/touring";
 import { breadcrumbJsonLd, itemListJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
-import { FleetGrid } from "@/components/site/fleet-grid";
-import { TouringGrid } from "@/components/site/touring-grid";
+import {
+  FleetVehicleCard,
+  TouringVehicleCard,
+} from "@/components/site/vehicle-card";
+import { VehicleFilter } from "@/components/site/vehicle-filter";
 
 export const metadata = pageMetadata({
   title: "Charter Bus Rental Fleet — Coaches, Mini Buses & Vans",
@@ -15,6 +19,39 @@ export const metadata = pageMetadata({
     "Motor coaches, coach buses, mini buses, sprinter vans, party buses, limousines, SUVs, and sedans — every charter bus rental includes a professional driver and a clear, itemized quote.",
   path: "/fleet",
 });
+
+const seatedGroups = [
+  {
+    title: "Coaches and buses",
+    slugs: ["motor-coaches", "coach-buses", "mini-buses", "school-buses"],
+  },
+  { title: "Vans and party buses", slugs: ["sprinter-vans", "party-buses"] },
+  { title: "Limos and cars", slugs: ["limousines", "suvs", "sedans"] },
+];
+
+const groups = [
+  ...seatedGroups.map(({ title, slugs }, groupIndex) => ({
+    title,
+    cards: fleetCategories
+      .filter((category) => slugs.includes(category.slug))
+      .map((category, index) => ({
+        key: category.slug,
+        card: (
+          <FleetVehicleCard
+            category={category}
+            eager={groupIndex === 0 && index < 2}
+          />
+        ),
+      })),
+  })),
+  {
+    title: "Touring vehicles",
+    cards: touringVehicles.map((vehicle) => ({
+      key: vehicle.slug,
+      card: <TouringVehicleCard vehicle={vehicle} />,
+    })),
+  },
+];
 
 export default function FleetPage() {
   return (
@@ -37,10 +74,16 @@ export default function FleetPage() {
       />
       <JsonLd
         data={itemListJsonLd(
-          fleetCategories.map((category) => ({
-            name: category.name,
-            path: `/fleet/${category.slug}`,
-          })),
+          [
+            ...fleetCategories.map((category) => ({
+              name: category.name,
+              path: `/fleet/${category.slug}`,
+            })),
+            ...touringVehicles.map((vehicle) => ({
+              name: vehicle.name,
+              path: `/touring/${vehicle.slug}`,
+            })),
+          ],
         )}
       />
       <Section>
@@ -48,15 +91,9 @@ export default function FleetPage() {
           <SectionHeading
             as="h1"
             title="Vehicles for every group size"
-            lede="Nine vehicle types, one standard: clean, safe, and on time. Every rental includes a licensed professional driver and a clear, itemized quote."
+            lede="Buses, vans, and cars with a licensed professional driver, plus sleeper coaches and RVs for life on tour. Every quote is itemized."
           />
-          <FleetGrid categories={fleetCategories} cardHeading="h2" />
-          <SectionHeading
-            className="mt-20"
-            title="Touring vehicles"
-            lede="Sleeper coaches, RVs, and equipment trailers for artists, bands, and crews."
-          />
-          <TouringGrid />
+          <VehicleFilter groups={groups} />
           <div className="mt-16 rounded-xl bg-secondary p-6 sm:p-8">
             <p>
               When you search for <strong>charter bus rental near me</strong>,

@@ -15,10 +15,7 @@ const coaches = [
       title: category.name,
       meta: category.capacity,
       summary: category.short,
-      image: {
-        src: "/fleet/charter-bus-exterior.webp",
-        alt: "White motor coach parked in front of palm trees",
-      },
+      image: category.images.exterior,
     })),
   ...touringVehicles
     .filter((vehicle) => vehicle.featured)

@@ -87,6 +87,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - No eyebrows and no `<RouteLine />`: both were removed site-wide. `SectionHeading` still takes `eyebrow` for real information only (a blog date), never decoration.
 - Buttons are pills: `default` (navy), `outline`, `ghost`, and for photo or navy grounds `light` and `outline-light`. Sizes default `min-h-11`, lg `min-h-12`.
 - Primitives: `ui/` button, card (`ring-1`, no shadow), container (max-w-6xl), section (`Section`, `SectionHeading` with `size="default|display"`), check-list, bullet-list. Shell in `components/site/`: `contact-bar` (phone left, email right, above the header on every page, **required by the owner**; 44px tall, 40px from `lg`, matching the Liberty site at the user's request), logo, header, nav-links, mobile-nav, footer, call-bar (fixed bottom <md; body has pb-24 md:pb-0 to compensate), cta-band (coast photo + scrim), back-link, detail-page-header.
+- `vehicle-card` is the large two-column card on `/fleet` and `/touring` (user request, 31 Dec 2026: "like fleet in Liberty"): 16:9 photo, capacity, icon tags, "Get a Quote" and "See details". `vehicle-filter` holds the type buttons above it, and every fleet category must be in one of the groups in `app/fleet/page.tsx` or it disappears from the page. "Get a Quote" preselects the vehicle through `quote-draft`.
 - `photo-card` is the one photo tile (2:1 photo, title, optional note and summary) behind `fleet-grid`, `service-grid`, `destination-guides-section` and `/touring` (3:2 there, the shape of those photos). `spec-card` and `faq-grid` are shared by fleet, touring and city pages. `home-coaches-section` (home page only: Motor Coaches and the touring vehicles marked `featured`, then "See All Vehicles"; the user does not want the whole fleet on the home page), `services-panel`, `home-faq-section`, `how-it-works-section`, `featured-fleet-section` and `reviews-section` are whole sections.
 - **The owner wants vehicles and people on show.** Every service has an `image` in `src/data/services.ts`; keep a real vehicle or a group in each one.
 - No dark mode by design (light-only trust site). No neon, no saturated red/green.
@@ -164,7 +165,7 @@ Seven forms → six API routes → two sender interfaces → one Resend call. Ev
 - The form (`lib/touring-request.ts`, `touring-form.tsx`, `/api/touring`) needs only name, phone and email. `withoutHiddenAnswers` clears questions a trailer-only or no-trailer request never shows. It runs on the server too, so keep new conditional fields in it.
 - `#touring-quote` is the form's anchor on all five pages. A hash link does not change the pathname, so `NavLinks` closes its menu on click and tells the drawer through `onNavigate`. On `/touring` itself the menu uses a plain `<a>`, because `next/link` does not scroll again to a hash that is already in the URL.
 - Liberty sells seven music services as separate pages. Here they are the "Who we take on tour" list on `/touring`, not service pages.
-- `/fleet` shows the touring vehicles too (`touring-grid`, shared with `/touring`), because the home page sends "See All Vehicles" there.
+- `/fleet` shows the touring vehicles too, because the home page sends "See All Vehicles" there.
 - Trailers are for cargo only. Never write copy that suggests people ride in one.
 
 ## Assets

@@ -56,4 +56,4 @@ function PhotoCard({
   )
 }
 
-export { PhotoCard, type PhotoCardHeading }
+export { PhotoCard }

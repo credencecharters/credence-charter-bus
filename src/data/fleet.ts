@@ -85,13 +85,19 @@ export const fleetCategories: FleetCategory[] = [
     ],
     images: {
       exterior: {
-        src: "/fleet/motor-coach-exterior.webp",
-        alt: "Motor coach exterior parked and ready for a long-distance trip",
+        src: "/fleet/charter-bus-exterior.webp",
+        alt: "White motor coach parked in front of palm trees",
       },
       interior: {
         src: "/fleet/motor-coach-interior.webp",
         alt: "Motor coach interior with high-back reclining seats",
       },
+      extra: [
+        {
+          src: "/fleet/motor-coach-exterior.webp",
+          alt: "Motor coach exterior parked and ready for a long-distance trip",
+        },
+      ],
     },
     featured: true,
     seo: {

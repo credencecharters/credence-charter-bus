@@ -1,4 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card"
+import { AmenityTags } from "@/components/site/amenity-tags"
 
 function SpecCard({
   title,
@@ -28,15 +29,8 @@ function SpecCard({
           {tagGroups.map((group) => (
             <div key={group.label} className="py-3">
               <dt className="text-muted-foreground">{group.label}</dt>
-              <dd className="mt-2 flex flex-wrap gap-2">
-                {group.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="rounded-md bg-secondary px-3 py-1 text-sm font-medium text-primary"
-                  >
-                    {tag}
-                  </span>
-                ))}
+              <dd className="mt-2">
+                <AmenityTags tags={group.tags} />
               </dd>
             </div>
           ))}
