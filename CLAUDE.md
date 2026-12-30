@@ -65,7 +65,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - **Address is back (18 Dec 2026)** — 7901 4th St N, Ste 31686, St. Petersburg, FL 33702. Owner re-supplied it so the bank can verify the business; this replaces the 16 Nov removal. It appears in the footer, the contact page and the JSON-LD, labelled "Business address", never "office".
 - **`operationsPhone` (772) 255-0716** — footer only, labelled "Operations number". It is not a customer contact line. Do not use it in CTAs or describe its purpose.
 - **`stateRegistrationNumber` L26000318019** — footer legal line, labelled "State Registration Number". The owner does not want "Florida" in that label.
-- Stats: 250K+ passengers, 10K+ trips, 7.5M+ miles (owner's revision, 26 Aug 2026)
+- Stats: 250K+ passengers, 10K+ trips, 7.5M+ miles (owner's revision, 26 Aug 2026). **Hidden site-wide since 31 Dec 2026** through `stats.visible: false` in `src/config/site.ts`; the user will say when to show them again. Do not write the numbers into any copy meanwhile.
 - 18 vehicle photos in `public/fleet/` (owner-supplied)
 
 ## Client directives (from owner's notes, 31 Jul 2026) — treat as binding

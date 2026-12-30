@@ -34,6 +34,7 @@ export const siteConfig = {
       "Charter buses and coaches for school groups, teams, churches, companies, and weddings, in all 50 states.",
   },
   stats: {
+    visible: false,
     passengersTransported: "250K+",
     tripsCompleted: "10K+",
     milesTraveled: "7.5M+",

@@ -152,12 +152,11 @@ export default async function FleetCategoryPage({ params }: Props) {
                       Booking with Credence
                     </h3>
                     <p className="mt-3 text-muted-foreground">
-                      Credence Charter Bus has carried{" "}
-                      {siteConfig.stats.passengersTransported} passengers across{" "}
-                      {siteConfig.stats.milesTraveled} miles and{" "}
-                      {siteConfig.stats.tripsCompleted} completed trips. Every
-                      rental includes a professional driver and a free, itemized
-                      quote, with service available in all 50 states.
+                      {siteConfig.stats.visible
+                        ? `${siteConfig.name} has carried ${siteConfig.stats.passengersTransported} passengers across ${siteConfig.stats.milesTraveled} miles and ${siteConfig.stats.tripsCompleted} completed trips. `
+                        : null}
+                      Every rental includes a professional driver and a free,
+                      itemized quote, with service available in all 50 states.
                     </p>
                     <p className="mt-3 text-muted-foreground">
                       Tell us your dates, passenger count, and itinerary, and a
