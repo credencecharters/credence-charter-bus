@@ -12,10 +12,12 @@ function NavLinks({
   className,
   linkClassName,
   orientation = "horizontal",
+  onNavigate,
 }: {
   className?: string
   linkClassName?: string
   orientation?: "horizontal" | "vertical"
+  onNavigate?: () => void
 }) {
   const pathname = usePathname()
   const [openLabel, setOpenLabel] = React.useState<string | null>(null)
@@ -49,7 +51,7 @@ function NavLinks({
 
   const itemClass = (active: boolean) =>
     cn(
-      "flex min-h-11 items-center px-2 text-base font-medium text-foreground decoration-primary decoration-2 underline-offset-8 hover:underline xl:px-3.5",
+      "flex min-h-11 items-center px-2 text-base font-medium text-foreground decoration-primary decoration-2 underline-offset-8 hover:underline xl:px-2.5",
       active && "text-primary underline",
       linkClassName
     )
@@ -112,21 +114,36 @@ function NavLinks({
                     : "mt-1 mb-2 flex flex-col border-l-2 border-border pl-3"
                 }
               >
-                {item.children.map((child) => (
-                  <li key={child.href}>
-                    <Link
-                      href={child.href}
-                      aria-current={pathname === child.href ? "page" : undefined}
-                      className={cn(
-                        "flex min-h-11 items-center rounded-md px-3 text-base text-foreground transition-colors duration-150 hover:bg-muted",
-                        pathname === child.href &&
-                          "font-semibold text-primary"
-                      )}
-                    >
-                      {child.label}
-                    </Link>
-                  </li>
-                ))}
+                {item.children.map((child) => {
+                  /* next/link skips the scroll when the hash is already in the URL. */
+                  const Anchor = child.href.startsWith(`${pathname}#`)
+                    ? "a"
+                    : Link
+                  return (
+                    <li key={child.href}>
+                      <Anchor
+                        href={child.href}
+                        onClick={() => {
+                          setOpenLabel(null)
+                          onNavigate?.()
+                        }}
+                        aria-current={pathname === child.href ? "page" : undefined}
+                        className={cn(
+                          "flex min-h-11 flex-col justify-center rounded-md px-3 py-1.5 text-base leading-snug text-foreground transition-colors duration-150 hover:bg-muted",
+                          pathname === child.href &&
+                            "font-semibold text-primary"
+                        )}
+                      >
+                        {child.label}
+                        {child.note ? (
+                          <span className="text-sm font-normal text-muted-foreground">
+                            {child.note}
+                          </span>
+                        ) : null}
+                      </Anchor>
+                    </li>
+                  )
+                })}
               </ul>
             )}
           </li>

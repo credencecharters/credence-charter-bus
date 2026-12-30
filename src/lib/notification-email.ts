@@ -122,6 +122,38 @@ export function submissionEmail(submission: Submission): NotificationEmail {
         replyTo: data.email,
       }
     }
+    case "touring": {
+      const { data } = submission
+      const heading = `New touring request from ${data.name}`
+      return {
+        subject: `${heading} — ${data.vehicle || "vehicle not chosen"}`,
+        ...compose(heading, [
+          ["Name", data.name],
+          ["Phone", data.phone],
+          ["Email", data.email],
+          ["Vehicle", data.vehicle],
+          ["Trailer", data.trailer],
+          ["Artist, band, or company", data.organization],
+          ["Tour manager", data.tourManager],
+          ["Artists, band, and crew", data.party],
+          ["People who need a bed", data.sleeping],
+          ["People who ride", data.riders],
+          ["Tour starts", data.startDate],
+          ["Tour ends", data.endDate],
+          ["First city", data.pickup],
+          ["Last city", data.destination],
+          ["Number of stops", data.stops],
+          ["Overnight travel", data.overnight],
+          ["Itinerary", data.itinerary],
+          ["Cargo", data.cargo],
+          ["Largest items", data.cargoSize],
+          ["Total weight", data.cargoWeight],
+          ["Requested on board", data.amenities],
+          ["Special requests", data.requests],
+        ]),
+        replyTo: data.email,
+      }
+    }
     case "newsletter": {
       const { data } = submission
       const heading = "New newsletter signup"

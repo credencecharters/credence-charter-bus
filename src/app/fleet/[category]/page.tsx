@@ -10,7 +10,7 @@ import {
   vehicleArticle,
   vehicleTitle,
 } from "@/data/fleet";
-import { breadcrumbJsonLd, JsonLd, serviceJsonLd } from "@/lib/jsonld";
+import { breadcrumbJsonLd, faqJsonLd, JsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { BulletDot, BulletList } from "@/components/ui/bullet-list";
 import { Button } from "@/components/ui/button";
@@ -20,6 +20,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
 import { DetailPageHeader } from "@/components/site/detail-page-header";
+import { FaqGrid } from "@/components/site/faq-grid";
 import { FleetGallery } from "@/components/site/fleet-gallery";
 import { HowItWorksSection } from "@/components/site/how-it-works-section";
 import { FleetSpecs } from "@/components/site/fleet-specs";
@@ -81,18 +82,7 @@ export default async function FleetCategoryPage({ params }: Props) {
         })}
       />
       {seo ? (
-        <JsonLd
-          data={{
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "@id": `${siteConfig.url}/fleet/${category.slug}#faq`,
-            mainEntity: seo.faqs.map((faq) => ({
-              "@type": "Question",
-              name: faq.question,
-              acceptedAnswer: { "@type": "Answer", text: faq.answer },
-            })),
-          }}
-        />
+        <JsonLd data={faqJsonLd(`/fleet/${category.slug}`, seo.faqs)} />
       ) : null}
       <Section>
         <Container>
@@ -334,19 +324,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                 title={`${category.name} rental FAQs`}
                 lede="Answers about capacity, drivers, amenities, and requesting a quote."
               />
-              <dl className="mt-10 grid max-w-5xl gap-8 md:grid-cols-2">
-                {seo.faqs.map((faq) => (
-                  <div
-                    key={faq.question}
-                    className="border-l-2 border-border pl-5"
-                  >
-                    <dt className="font-heading text-xl text-primary">
-                      {faq.question}
-                    </dt>
-                    <dd className="mt-3 text-muted-foreground">{faq.answer}</dd>
-                  </div>
-                ))}
-              </dl>
+              <FaqGrid faqs={seo.faqs} />
             </Container>
           </Section>
         </>

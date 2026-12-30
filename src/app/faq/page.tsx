@@ -1,5 +1,5 @@
 import { faqCategories, faqItems } from "@/data/faq";
-import { breadcrumbJsonLd, JsonLd } from "@/lib/jsonld";
+import { breadcrumbJsonLd, faqJsonLd, JsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
@@ -12,20 +12,10 @@ export const metadata = pageMetadata({
   path: "/faq",
 });
 
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqItems.map((item) => ({
-    "@type": "Question",
-    name: item.question,
-    acceptedAnswer: { "@type": "Answer", text: item.answer },
-  })),
-};
-
 export default function FaqPage() {
   return (
     <>
-      <JsonLd data={faqJsonLd} />
+      <JsonLd data={faqJsonLd("/faq", faqItems)} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },

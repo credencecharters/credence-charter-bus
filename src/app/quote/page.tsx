@@ -1,3 +1,6 @@
+import Link from "next/link";
+
+import { touringQuoteLink } from "@/config/nav";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { CheckList } from "@/components/ui/check-list";
@@ -46,6 +49,15 @@ export default function QuotePage() {
           items={reassurances}
           className="mt-6 flex max-w-2xl flex-col gap-2"
         />
+        <p className="mt-6">
+          Touring with a band or crew?{" "}
+          <Link
+            href={touringQuoteLink.href}
+            className="font-semibold text-primary underline underline-offset-4 hover:text-accent-deep"
+          >
+            Use the touring quote form
+          </Link>
+        </p>
         <div className="mt-10 max-w-3xl">
           <QuoteForm />
         </div>

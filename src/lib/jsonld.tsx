@@ -107,6 +107,22 @@ export function webPageJsonLd({
   }
 }
 
+export function faqJsonLd(
+  path: string,
+  faqs: { question: string; answer: string }[]
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${siteConfig.url}${path}#faq`,
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
+  }
+}
+
 export const blogId = `${siteConfig.url}/blogs#blog`
 
 export function blogJsonLd({

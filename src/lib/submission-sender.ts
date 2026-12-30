@@ -6,12 +6,14 @@ import type {
   DriverApplication,
   NewsletterSignup,
 } from "@/lib/submissions"
+import type { TouringRequest } from "@/lib/touring-request"
 
 export type Submission =
   | { kind: "contact"; data: ContactMessage }
   | { kind: "driver"; data: DriverApplication }
   | { kind: "affiliate"; data: AffiliateInquiry }
   | { kind: "newsletter"; data: NewsletterSignup }
+  | { kind: "touring"; data: TouringRequest }
 
 export interface SubmissionSender {
   send(submission: Submission): Promise<void>

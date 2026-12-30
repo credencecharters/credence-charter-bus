@@ -13,11 +13,11 @@ function Header() {
         <Link href="/" className="flex min-h-11 shrink-0 items-center">
           <Logo />
         </Link>
-        <nav aria-label="Main" className="hidden lg:block">
-          <NavLinks className="flex items-center xl:gap-1" />
+        <nav aria-label="Main" className="hidden nav:block">
+          <NavLinks className="flex items-center" />
         </nav>
         <div className="flex items-center gap-3 sm:gap-4">
-          <Button asChild className="hidden sm:inline-flex lg:max-xl:px-4">
+          <Button asChild className="hidden sm:inline-flex nav:max-xl:px-4">
             <Link href="/quote">Get a Free Quote</Link>
           </Button>
           <MobileNav brand={<Logo />} />

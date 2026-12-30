@@ -50,6 +50,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - **ADA/wheelchair-lift vehicles on request** — `data/faq.ts`
 - **Wi-Fi, power outlets, restrooms, seat capacities per vehicle** — `data/fleet.ts` (`capacity`, `amenities`)
 - **Cancellation policy + deposit terms** — `data/faq.ts`
+- **Everything on `/touring`** — bed counts, equipment lists, trailer sizes and "All 50 states" in `data/touring.ts` came from the owner's Liberty site. Confirm that Credence offers the same vehicles.
 - **Booking lead time "4–8 weeks"** — `data/faq.ts`, `data/blogs.ts`
 
 ### 3. Placeholder content — REVIEW
@@ -58,8 +59,9 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - **Locations dataset** (`data/locations/locations.json`) — now the full national set: 16,397 cities / 50 states + DC, built from GeoNames on 1 Aug 2026. **Attribution is a licence condition** (see SEO rules below) and is not yet on the site.
 - **Fleet + service descriptions** — original copy written for this site (intentionally not copied from the model site); owner should approve wording.
 - **Logo** — shield-and-coach logo drawn for the Coast Road redesign (29 Dec 2026), replacing the owner-supplied bus mark (see "Brand logo" below). Owner has not signed it off yet.
+- **Touring photos** (`public/touring/`) — the same photos as the Liberty site. The Liberty logo was painted out of the seven trailer exteriors, so the real trailers still carry it. Replace them with photos of unbranded or Credence trailers when the owner has some.
 - **Two generated photos** — `public/services/team-boarding-motor-coach.webp` and `colleagues-boarding-mini-bus.webp` are AI-generated scenes of people boarding unbranded vehicles. Replace them with real trip photos when the owner has some.
-- **Quote delivery — wired to Resend 8 Aug 2026, verified end-to-end.** All six forms email `siteConfig.email`; all six confirmed `delivered` by the Resend API, so `info@credencecharterbus.com` is a live mailbox (it accepted the mail), not just a placeholder. **`RESEND_API_KEY` must be set in the environment** (`.env.local` locally, host env vars in production) or submissions silently fall back to a console log — see "Form delivery" below.
+- **Quote delivery — wired to Resend 8 Aug 2026, verified end-to-end.** All seven forms email `siteConfig.email`; the first six confirmed `delivered` by the Resend API, the touring form not yet sent for real, so `info@credencecharterbus.com` is a live mailbox (it accepted the mail), not just a placeholder. **`RESEND_API_KEY` must be set in the environment** (`.env.local` locally, host env vars in production) or submissions silently fall back to a console log — see "Form delivery" below.
 
 ### 4. Confirmed real client data ✅ (do not change without owner)
 - **Address is back (18 Dec 2026)** — 7901 4th St N, Ste 31686, St. Petersburg, FL 33702. Owner re-supplied it so the bank can verify the business; this replaces the 16 Nov removal. It appears in the footer, the contact page and the JSON-LD, labelled "Business address", never "office".
@@ -85,7 +87,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - No eyebrows and no `<RouteLine />`: both were removed site-wide. `SectionHeading` still takes `eyebrow` for real information only (a blog date), never decoration.
 - Buttons are pills: `default` (navy), `outline`, `ghost`, and for photo or navy grounds `light` and `outline-light`. Sizes default `min-h-11`, lg `min-h-12`.
 - Primitives: `ui/` button, card (`ring-1`, no shadow), container (max-w-6xl), section (`Section`, `SectionHeading` with `size="default|display"`), check-list, bullet-list. Shell in `components/site/`: `contact-bar` (phone left, email right, above the header on every page, **required by the owner**; 44px tall, 40px from `lg`, matching the Liberty site at the user's request), logo, header, nav-links, mobile-nav, footer, call-bar (fixed bottom <md; body has pb-24 md:pb-0 to compensate), cta-band (coast photo + scrim), back-link, detail-page-header.
-- `photo-card` is the one photo tile (2:1 photo, title, optional note and summary) behind `fleet-grid`, `service-grid` and `destination-guides-section`. `services-panel`, `home-faq-section`, `how-it-works-section`, `featured-fleet-section` and `reviews-section` are whole sections.
+- `photo-card` is the one photo tile (2:1 photo, title, optional note and summary) behind `fleet-grid`, `service-grid`, `destination-guides-section` and `/touring` (3:2 there, the shape of those photos). `spec-card` and `faq-grid` are shared by fleet, touring and city pages. `services-panel`, `home-faq-section`, `how-it-works-section`, `featured-fleet-section` and `reviews-section` are whole sections.
 - **The owner wants vehicles and people on show.** Every service has an `image` in `src/data/services.ts`; keep a real vehicle or a group in each one.
 - No dark mode by design (light-only trust site). No neon, no saturated red/green.
 - **Tailwind v4 gotcha:** v4's preflight does NOT give `<button>` `cursor: pointer` (v3 did). `globals.css` restores it once via `:where(button, [role="button"]):not(:disabled)` — zero specificity so utilities still win, and disabled controls correctly keep the default arrow. Don't sprinkle `cursor-pointer` on individual buttons.
@@ -110,6 +112,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - `src/config/site.ts` — siteConfig (business info placeholders, hero photo and copy)
 - `src/config/nav.ts` — main nav items (header, mobile, footer all read this)
 - `src/data/fleet.ts` — 9 FleetCategory entries (charter-buses removed 6 Aug 2026, see "Charter Buses category removed" below); images point to `public/fleet/*.webp` (kebab-case, renamed from originals). Featured trio on home + city pages: motor-coaches, mini-buses, sprinter-vans.
+- `src/data/touring.ts` — 4 touring vehicles (see "Touring")
 - `src/data/services.ts` — 8 services (corporate, event, airport, sports, wedding, city tours, long-distance, school)
 - `src/data/testimonials.ts`, `src/data/faq.ts` — home/FAQ content
 - `src/data/blogs.ts` — blog preview stub (3 posts); Phase 4 replaces with full content layer
@@ -125,7 +128,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 
 ## Form delivery — Resend (wired 8 Aug 2026)
 
-Six forms → five API routes → two sender interfaces → one Resend call. Every submission emails `siteConfig.email`.
+Seven forms → six API routes → two sender interfaces → one Resend call. Every submission emails `siteConfig.email`.
 
 - `src/lib/resend-client.ts` — the ONLY place that talks to Resend. Sends **from `siteConfig.email`** (`info@credencecharterbus.com`, owner's choice 7 Aug 2026) to that same address; `replyTo` carries the customer, so replying from the inbox still reaches them. Overridable via `RESEND_FROM` / `SUBMISSIONS_TO`.
 - **The from-domain must be the bare `credencecharterbus.com`, never `www.`** — Resend treats `www.credencecharterbus.com` as a separate, unverified domain and 403s it. Deriving the sender from `siteConfig.url` (which has the `www.`) is exactly the trap; that cost a wrong diagnosis on the first production test. Sending from `siteConfig.email` sidesteps it, so don't "improve" it back to a URL-derived host.
@@ -139,9 +142,9 @@ Six forms → five API routes → two sender interfaces → one Resend call. Eve
 
 ## Forms share behavior, not layout
 
-`src/hooks/use-form-submission.ts` holds the state machine all five forms used to duplicate (data/errors/status/honeypot state, `set`/`ariaProps`/`fieldProps` factories, validate → focus first invalid → POST → status). `src/components/site/form-status.tsx` holds `FormSuccessCard` + `FormErrorBanner`.
+`src/hooks/use-form-submission.ts` holds the state machine every form shares (data/errors/status/honeypot state, `set`/`ariaProps`/`fieldProps` factories, validate → focus first invalid → POST → status). `src/components/site/form-status.tsx` holds `FormSuccessCard` + `FormErrorBanner`.
 - **Field layout deliberately stays per-form.** A generic schema-driven renderer would have to encode four different grid shapes and a navy inline bar — that abstraction costs more than it saves.
-- `idPrefix` reproduces each form's existing id scheme (`contact-*`, `driver-*`, `affiliate-*`, `newsletter-*`, and **bare ids on `/quote`** — it has no prefix). Ids feed `label for=`, `aria-describedby`, and focus-on-error, so changing a prefix silently breaks all three.
+- `idPrefix` reproduces each form's existing id scheme (`contact-*`, `driver-*`, `affiliate-*`, `newsletter-*`, `touring-*`, and **bare ids on `/quote`** — it has no prefix). Ids feed `label for=`, `aria-describedby`, and focus-on-error, so changing a prefix silently breaks all three.
 - `FormErrorBanner`'s base is `font-medium text-destructive`; the newsletter passes `text-accent` (navy background) and tailwind-merge resolves it. That merge is load-bearing — verified, not assumed.
 - `patch(values)` sets several fields at once; `set(key)` is the single-field change handler built on it. Needed because one field can clear others (see trip type below).
 
@@ -152,6 +155,16 @@ Six forms → five API routes → two sender interfaces → one Resend call. Eve
 - `other` additionally makes `notes` required and relabels it "Please describe your trip". It reuses `notes` rather than adding a second free-text field. A stale description is deliberately kept when switching away from Other (unlike a stale return date, it is still true information about the trip).
 - `validateQuote` rejects any `tripType` outside the list, so the "does this trip need a return leg" rule can't be bypassed by a crafted payload.
 - Departure time is required. That is the literal reading of the owner's field list; if it costs conversions, relax it in `validateQuote` — the field can stay.
+
+## Touring (31 Dec 2026)
+
+`/touring` and `/touring/[vehicle]`, added at the user's request from the owner's Liberty site. Both sites stay live, so facts and lists match Liberty but the sentences are written for Credence. Never paste Liberty copy in.
+- `src/data/touring.ts` holds the four vehicles, trip types, booking options and FAQs. Slugs are plural like the fleet's: `entertainer-coaches`, `star-coaches`, `touring-rvs`, `equipment-trailers`. The Touring menu in `config/nav.ts` is hand-listed, so change both.
+- Touring vehicles are not in `fleetCategories`: they are counted in beds, not seats, and have their own form.
+- The form (`lib/touring-request.ts`, `touring-form.tsx`, `/api/touring`) needs only name, phone and email. `withoutHiddenAnswers` clears questions a trailer-only or no-trailer request never shows. It runs on the server too, so keep new conditional fields in it.
+- `#touring-quote` is the form's anchor on all five pages. A hash link does not change the pathname, so `NavLinks` closes its menu on click and tells the drawer through `onNavigate`. On `/touring` itself the menu uses a plain `<a>`, because `next/link` does not scroll again to a hash that is already in the URL.
+- Liberty sells seven music services as separate pages. Here they are the "Who we take on tour" list on `/touring`, not service pages.
+- Trailers are for cargo only. Never write copy that suggests people ride in one.
 
 ## Assets
 - Vehicle images arrived during Phase 1: 18 PNGs in `public/` root, 9 types × ext/int (charter bus, motor coach, mini bus, sprinter van, party bus, school bus, stretch limo — filename typo "strecth", SUV, sedan). ~2MB+ each, ~1536×1024. Phase 2: move to `public/fleet/` with kebab-case names, map into fleet data model, serve via next/image (never raw — too heavy). Motor coach folds into the Charter/Coach category.
@@ -231,7 +244,7 @@ Google only accepts a search-results favicon whose edge is a **multiple of 48px*
 Google stores its **own** copy of a crawled favicon on `t2.gstatic.com` and serves that in results for weeks — deploying a new file changes nothing until Google recrawls the home page. Inspect what Google actually holds with `https://www.google.com/s2/favicons?domain=<domain>&sz=128`; it renders server-side, so no local cache is involved and switching browsers proves nothing. Measured 26 Aug 2026: still the pre-23-Aug art, three days after the new mark went live. Budget 1–4 weeks and set expectations with the owner up front — this reliably reads as "the fix didn't work".
 
 ### Lockup + the 320px constraint
-The full logo shows at every width. Below 360px it drops to `w-36` and the Menu button loses its icon, which is what makes both fit; at exactly 1024px the logo steps down to `w-44`, and nav gap and button padding step down below `xl`, so "Get a Free Quote" stays on one line. Re-run the responsive overflow audit after changing the logo, header gaps, or the Menu button.
+The full logo shows at every width. Below 360px it drops to `w-36` and the Menu button loses its icon, which is what makes both fit; with seven tabs the desktop nav needs 1152px, so it starts at the `nav:` breakpoint (72rem, set in `globals.css`), not `lg`. Below that the Menu button shows. From `nav` to `xl` the logo steps down to `w-44` and the tab and button padding tighten, so "Get a Free Quote" stays on one line. An eighth tab will not fit. `mobile-nav.tsx` repeats the 72rem in a media query; change both. Re-run the responsive overflow audit after changing the logo, header gaps, or the Menu button.
 
 ## American English — audited clean 7 Aug 2026
 
@@ -389,7 +402,7 @@ The owner supplied a keyword document (SEO.pdf: primary / services / vehicle / v
 - **5 new original posts, all `reviewed: true` and passing the full SEO gate** (SEO complete is now 51/188): `how-much-does-it-cost-to-rent-a-charter-bus` (pricing/cost cluster — dollar figures are deliberately illustrative, no invented rate card, "itemized" not "all-in" per the open owner question), `how-to-rent-a-charter-bus` (rent/book/hire cluster), `charter-bus-sizes-seating-capacity-guide` (56-passenger/capacity + Wi-Fi/restroom/reclining amenity clusters — capacities match `fleet.ts` verbatim; restroom claimed only for motor coaches because the coach-bus amenity list has none), `wheelchair-accessible-charter-bus-rental` (ADA cluster — mirrors the FAQ's "available on request" wording, no stronger promise), `church-group-transportation-guide` (church cluster, previously zero coverage site-wide). Dates 22 Jul–5 Aug 2026, so they are the 3 home-page blog previews. The 6 older originals' `relatedPostSlugs` were reshuffled to link the new posts reciprocally.
 - **Metadata keyword pass on core pages** (visible copy untouched): fleet index title "Our Fleet" → "Charter Bus Rental Fleet — Coaches, Mini Buses & Vans"; fleet category titles are now `{Vehicle Name} Rental — {capacity}` with a templated "Rent a/an {vehicle}…" description (derived in `generateMetadata`, no data change); `services.ts` gained a required `seoTitle` per service (e.g. "Airport Shuttle Service & Group Airport Transfers", "School Bus Rental for Field Trips & Student Travel") used only in the `<title>` — `name` still drives the h1/JSON-LD; quote page → "Get a Free Charter Bus Quote" (description now says "itemized", dropping "all-in" in line with the fleet-page precedent); FAQ → "Charter Bus Rental FAQs".
 - `check-blogs.mjs` `staticPaths` gained `/how-to-book` (page existed but predated the checker; the how-to-rent post links it).
-- Remaining unplaced clusters (deliberate): "entertainer/sleeper coach" (fleet doesn't offer them — do not add copy for vehicles we can't supply), government/military/nonprofit/senior service niches (candidates for future posts or services), "cheap/affordable" beyond the cost post (kept minimal — discount language conflicts with the trust brief).
+- Remaining unplaced clusters (deliberate): government/military/nonprofit/senior service niches (candidates for future posts or services), "cheap/affordable" beyond the cost post (kept minimal — discount language conflicts with the trust brief).
 
 ### Destination gaps + blog imagery (7 Aug 2026)
 

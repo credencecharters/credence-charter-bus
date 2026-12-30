@@ -19,7 +19,7 @@ const legalLinks = [
 
 const childrenOf = (href: string) =>
   mainNav.find((item) => item.href === href)?.children?.filter(
-    (child) => child.href !== href
+    (child) => child.href.split("#")[0] !== href
   ) ?? []
 
 /**
@@ -27,7 +27,7 @@ const childrenOf = (href: string) =>
  * six of the nine vehicle pages plus /how-to-book, /drivers and /affiliates
  * have no crawlable link from any page.
  */
-const vehicleLinks = childrenOf("/fleet")
+const vehicleLinks = [...childrenOf("/fleet"), ...childrenOf("/touring")]
 const aboutLinks = childrenOf("/about")
 
 function Footer() {

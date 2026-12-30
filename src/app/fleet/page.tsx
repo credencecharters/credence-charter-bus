@@ -50,6 +50,15 @@ export default function FleetPage() {
             lede="Nine vehicle types, one standard: clean, safe, and on time. Every rental includes a licensed professional driver and a clear, itemized quote."
           />
           <FleetGrid categories={fleetCategories} cardHeading="h2" />
+          <p className="mt-10 text-lg">
+            Need to sleep on board?{" "}
+            <Link
+              href="/touring"
+              className="font-semibold text-primary underline underline-offset-4 hover:text-accent-deep"
+            >
+              See the touring coaches, RVs, and trailers
+            </Link>
+          </p>
           <div className="mt-10 rounded-xl bg-secondary p-6 sm:p-8">
             <p>
               When you search for <strong>charter bus rental near me</strong>,

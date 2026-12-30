@@ -50,10 +50,10 @@ export const contactSubjects = [
   "Something else",
 ]
 
-const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
-const datePattern = /^\d{4}-\d{2}-\d{2}$/
+export const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+export const datePattern = /^\d{4}-\d{2}-\d{2}$/
 
-function readStrings<T extends Record<string, string>>(
+export function readStrings<T extends Record<string, string>>(
   payload: unknown,
   keys: (keyof T)[]
 ): T {

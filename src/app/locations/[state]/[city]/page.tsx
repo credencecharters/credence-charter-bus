@@ -15,7 +15,7 @@ import {
   topCities,
 } from "@/data/locations";
 import { services } from "@/data/services";
-import { breadcrumbJsonLd, JsonLd, organizationId } from "@/lib/jsonld";
+import { breadcrumbJsonLd, faqJsonLd, JsonLd, organizationId } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { buildCityCopy } from "@/lib/variation";
 import { BulletDot } from "@/components/ui/bullet-list";
@@ -24,6 +24,7 @@ import { Container } from "@/components/ui/container";
 import { InlineText } from "@/components/ui/inline-text";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
+import { FaqGrid } from "@/components/site/faq-grid";
 import { FeaturedFleetSection } from "@/components/site/featured-fleet-section";
 import { HowItWorksSection } from "@/components/site/how-it-works-section";
 
@@ -159,21 +160,10 @@ export default async function CityPage({ params }: Props) {
     provider: { "@id": organizationId },
   };
 
-  const faqJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "@id": `${pageUrl}#faq`,
-    mainEntity: faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: { "@type": "Answer", text: faq.answer },
-    })),
-  };
-
   return (
     <>
       <JsonLd data={jsonLd} />
-      <JsonLd data={faqJsonLd} />
+      <JsonLd data={faqJsonLd(`/locations/${state.slug}/${city.slug}`, faqs)} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
@@ -416,16 +406,7 @@ export default async function CityPage({ params }: Props) {
             title={`${city.name} charter bus rental FAQs`}
             lede="Answers about pricing, vehicles, drivers, services, and requesting group transportation."
           />
-          <dl className="mt-10 grid max-w-5xl gap-8 md:grid-cols-2">
-            {faqs.map((faq) => (
-              <div key={faq.question} className="border-l-2 border-border pl-5">
-                <dt className="font-heading text-xl text-primary">
-                  {faq.question}
-                </dt>
-                <dd className="mt-3 text-muted-foreground">{faq.answer}</dd>
-              </div>
-            ))}
-          </dl>
+          <FaqGrid faqs={faqs} />
         </Container>
       </Section>
 

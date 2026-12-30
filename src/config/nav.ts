@@ -1,9 +1,15 @@
-export type NavChild = { label: string; href: string }
+export type NavChild = { label: string; href: string; note?: string }
 
 export type NavItem = {
   label: string
   href: string
   children?: NavChild[]
+}
+
+export const touringQuoteLink = {
+  id: "touring-quote",
+  label: "Request a Touring Quote",
+  href: "/touring#touring-quote",
 }
 
 /**
@@ -27,6 +33,34 @@ export const mainNav: NavItem[] = [
       { label: "Limousines", href: "/fleet/limousines" },
       { label: "SUVs", href: "/fleet/suvs" },
       { label: "Sedans", href: "/fleet/sedans" },
+    ],
+  },
+  {
+    label: "Touring",
+    href: "/touring",
+    children: [
+      { label: "All Touring Vehicles", href: "/touring" },
+      {
+        label: "Entertainer Coaches",
+        href: "/touring/entertainer-coaches",
+        note: "Sleeps 12–16",
+      },
+      {
+        label: "Star Coaches",
+        href: "/touring/star-coaches",
+        note: "Sleeps 4–8",
+      },
+      {
+        label: "Touring RVs",
+        href: "/touring/touring-rvs",
+        note: "Sleeps 2–10",
+      },
+      {
+        label: "Equipment Trailers",
+        href: "/touring/equipment-trailers",
+        note: "7 × 14 and 6 × 12",
+      },
+      { label: touringQuoteLink.label, href: touringQuoteLink.href },
     ],
   },
   {

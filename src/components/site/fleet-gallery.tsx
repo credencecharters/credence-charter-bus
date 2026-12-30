@@ -8,15 +8,24 @@ import type { FleetImage } from "@/data/fleet"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
-const frameClass = "aspect-2/1 w-full object-cover"
+const frames = {
+  wide: { className: "aspect-2/1", height: 800 },
+  standard: { className: "aspect-3/2", height: 1065 },
+}
 
 function FleetGallery({
   images,
   label,
+  frame = "wide",
+  sizes = "(min-width: 1200px) 1200px, 100vw",
 }: {
   images: FleetImage[]
   label: string
+  frame?: keyof typeof frames
+  sizes?: string
 }) {
+  const { className: aspect, height } = frames[frame]
+  const frameClass = cn("w-full object-cover", aspect)
   const trackRef = React.useRef<HTMLDivElement>(null)
   const [index, setIndex] = React.useState(0)
 
@@ -51,9 +60,9 @@ function FleetGallery({
         src={images[0].src}
         alt={images[0].alt}
         width={1600}
-        height={800}
+        height={height}
         priority
-        sizes="(min-width: 1200px) 1200px, 100vw"
+        sizes={sizes}
         className={cn(frameClass, "rounded-xl ring-1 ring-foreground/10")}
       />
     )
@@ -78,9 +87,9 @@ function FleetGallery({
               src={image.src}
               alt={image.alt}
               width={1600}
-              height={800}
+              height={height}
               priority={position === 0}
-              sizes="(min-width: 1200px) 1200px, 100vw"
+              sizes={sizes}
               className={cn(frameClass, "shrink-0 snap-center")}
             />
           ))}
@@ -133,9 +142,9 @@ function FleetGallery({
                 src={image.src}
                 alt=""
                 width={320}
-                height={160}
+                height={height / 5}
                 sizes="160px"
-                className="aspect-2/1 w-20 object-cover sm:w-28"
+                className={cn("w-20 object-cover sm:w-28", aspect)}
               />
             </button>
           </li>
