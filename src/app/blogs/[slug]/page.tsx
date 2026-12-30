@@ -134,7 +134,7 @@ export default async function BlogPostPage({ params }: Props) {
             <p className="text-base font-medium text-muted-foreground">
               {formatBlogDate(post.date)} · {readingMinutes(post.body)} min read
             </p>
-            <h1 className="mt-3 font-display text-4xl leading-[1.06] tracking-[-0.015em] text-primary sm:text-5xl lg:text-6xl">
+            <h1 className="mt-3 text-[2rem] leading-[1.08] text-primary sm:text-4xl lg:text-[2.75rem]">
               {post.title}
             </h1>
             <p className="mt-4 text-lg text-muted-foreground">
@@ -205,7 +205,7 @@ export default async function BlogPostPage({ params }: Props) {
                         <p className="text-sm text-muted-foreground">
                           {formatBlogDate(entry.date)}
                         </p>
-                        <h3 className="mt-2 font-heading text-lg text-primary">
+                        <h3 className="mt-2 text-lg text-primary">
                           <Link
                             href={`/blogs/${entry.slug}`}
                             className="after:absolute after:inset-0 group-hover/card:underline"

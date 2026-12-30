@@ -21,7 +21,7 @@ function ServicesPanel() {
         ) : null}
       </div>
       <div className="px-4 py-14 sm:px-6 sm:py-16 lg:py-20 lg:pr-[max(2rem,calc(100%-34rem))] lg:pl-16">
-        <h2 className="font-display text-4xl leading-[1.05] tracking-[-0.015em] sm:text-5xl lg:text-6xl">
+        <h2 className="text-[2rem] leading-[1.08] sm:text-4xl lg:text-[2.75rem]">
           What brings you together?
         </h2>
         <ul className="mt-8">
@@ -32,7 +32,7 @@ function ServicesPanel() {
             >
               <Link
                 href={`/services/${service.slug}`}
-                className="group flex min-h-14 items-center justify-between gap-5 py-2 font-heading text-xl leading-tight sm:text-2xl"
+                className="group flex min-h-14 items-center justify-between gap-5 py-2 font-heading text-lg leading-tight sm:text-xl"
               >
                 {service.name}
                 <ArrowRight

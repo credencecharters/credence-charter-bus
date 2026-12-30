@@ -12,7 +12,7 @@ function FleetSpecs({ category }: { category: FleetCategory }) {
   return (
     <Card>
       <CardContent>
-        <h2 className="font-heading text-xl text-primary">
+        <h2 className="text-xl text-primary">
           Specifications
         </h2>
         <dl className="mt-4 divide-y divide-border">

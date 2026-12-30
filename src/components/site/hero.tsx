@@ -27,14 +27,14 @@ function Hero() {
             <div className="absolute inset-x-0 bottom-0 h-3/4 bg-linear-to-t from-primary-deep/95 via-primary-deep/75 to-transparent" />
           </div>
           <div className="relative">
-            <h1 className="font-display text-5xl leading-[0.98] tracking-[-0.02em] sm:text-6xl lg:text-7xl xl:text-[5.4rem]">
+            <h1 className="text-4xl leading-[1.04] sm:text-5xl xl:text-[3.3rem]">
               {headline}
             </h1>
             <p className="mt-5 max-w-lg text-base sm:text-lg">{subheadline}</p>
           </div>
         </div>
         <div className="flex flex-col justify-center py-10 sm:py-14">
-          <h2 className="font-heading text-3xl">Get a free quote</h2>
+          <h2 className="text-2xl">Get a free quote</h2>
           <div className="mt-6">
             <TripStarterForm vehicles={vehicles} />
           </div>

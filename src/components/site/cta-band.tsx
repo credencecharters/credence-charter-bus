@@ -25,7 +25,7 @@ function CtaBand({
       <div className="absolute inset-0 bg-primary/75 mix-blend-color" />
       <div className="absolute inset-0 bg-primary-deep/60" />
       <Container className="relative flex flex-col items-start justify-center py-16 sm:py-20 lg:min-h-[32rem]">
-        <h2 className="max-w-4xl font-display text-4xl leading-[1.04] tracking-[-0.015em] text-primary-foreground sm:text-5xl lg:text-7xl">
+        <h2 className="max-w-4xl text-[2rem] leading-[1.08] text-primary-foreground sm:text-4xl lg:text-5xl">
           {title}
         </h2>
         <p className="mt-5 max-w-xl text-base text-pretty text-primary-foreground sm:text-lg">

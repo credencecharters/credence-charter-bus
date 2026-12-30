@@ -148,7 +148,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                 />
                 <Card>
                   <CardContent className="flex h-full flex-col">
-                    <h3 className="font-heading text-xl text-primary">
+                    <h3 className="text-xl text-primary">
                       Booking with Credence
                     </h3>
                     <p className="mt-3 text-muted-foreground">

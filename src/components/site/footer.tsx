@@ -43,7 +43,7 @@ function Footer() {
             50 states.
           </p>
           <div className="mt-2 w-full max-w-sm">
-            <h2 className="font-heading text-lg">
+            <h2 className="text-lg">
               Newsletter
             </h2>
             <div className="mt-3">
@@ -52,7 +52,7 @@ function Footer() {
           </div>
         </div>
         <nav aria-label="Footer">
-          <h2 className="font-heading text-lg">
+          <h2 className="text-lg">
             Explore
           </h2>
           <ul className="mt-3 flex flex-col">
@@ -83,7 +83,7 @@ function Footer() {
           </ul>
         </nav>
         <nav aria-label="Vehicles">
-          <h2 className="font-heading text-lg">
+          <h2 className="text-lg">
             Vehicles
           </h2>
           <ul className="mt-3 flex flex-col">
@@ -97,7 +97,7 @@ function Footer() {
           </ul>
         </nav>
         <div>
-          <h2 className="font-heading text-lg">
+          <h2 className="text-lg">
             Contact
           </h2>
           <ul className="mt-3 flex flex-col">

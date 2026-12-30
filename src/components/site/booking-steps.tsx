@@ -23,12 +23,12 @@ function BookingSteps() {
         >
           <span
             aria-hidden="true"
-            className="font-display text-5xl leading-[0.9] text-primary sm:text-6xl"
+            className="font-heading text-4xl leading-none text-primary sm:text-5xl"
           >
             {index + 1}
           </span>
           <div>
-            <h3 className="text-2xl leading-tight">{step.title}</h3>
+            <h3 className="text-xl leading-tight">{step.title}</h3>
             <p className="mt-2 text-lg text-muted-foreground">{step.body}</p>
           </div>
         </li>

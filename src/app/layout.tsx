@@ -1,9 +1,5 @@
 import type { Metadata } from "next";
-import {
-  Libre_Caslon_Display,
-  Libre_Caslon_Text,
-  Public_Sans,
-} from "next/font/google";
+import { Archivo, DM_Sans } from "next/font/google";
 import "./globals.css";
 
 import { siteConfig } from "@/config/site";
@@ -13,19 +9,15 @@ import { ContactBar } from "@/components/site/contact-bar";
 import { Footer } from "@/components/site/footer";
 import { Header } from "@/components/site/header";
 
-const caslonDisplay = Libre_Caslon_Display({
+const archivo = Archivo({
   subsets: ["latin"],
-  weight: "400",
-  variable: "--font-caslon-display",
+  axes: ["wdth"],
+  variable: "--font-archivo",
 });
-const caslonText = Libre_Caslon_Text({
+const dmSans = DM_Sans({
   subsets: ["latin"],
-  weight: "400",
-  variable: "--font-caslon-text",
-});
-const publicSans = Public_Sans({
-  subsets: ["latin"],
-  variable: "--font-public-sans",
+  axes: ["opsz"],
+  variable: "--font-dm-sans",
 });
 
 export const metadata: Metadata = {
@@ -44,10 +36,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${caslonDisplay.variable} ${caslonText.variable} ${publicSans.variable}`}
-    >
+    <html lang="en" className={`${archivo.variable} ${dmSans.variable}`}>
       <body className="flex min-h-svh flex-col pb-24 antialiased md:pb-0">
         <JsonLd data={organizationJsonLd} />
         <JsonLd data={websiteJsonLd} />

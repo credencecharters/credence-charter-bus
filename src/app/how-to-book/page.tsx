@@ -95,7 +95,7 @@ export default function HowToBookPage() {
                 <li key={step.title} className="flex items-start gap-4">
                   <span
                     aria-hidden="true"
-                    className="w-8 shrink-0 font-display text-4xl leading-none text-primary"
+                    className="w-8 shrink-0 font-heading text-4xl leading-none text-primary"
                   >
                     {index + 1}
                   </span>

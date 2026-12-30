@@ -32,10 +32,11 @@ function SectionHeading({
       ) : null}
       <Heading
         className={cn(
-          "font-display leading-[1.06] tracking-[-0.015em] text-primary",
+          "text-primary",
           Heading === "h1" || size === "display"
-            ? "text-4xl sm:text-5xl lg:text-6xl"
-            : "text-3xl sm:text-4xl lg:text-5xl"
+            ? "text-[2rem] sm:text-4xl lg:text-[2.75rem]"
+            : "text-[1.75rem] sm:text-3xl lg:text-4xl",
+          "leading-[1.08]"
         )}
       >
         {title}

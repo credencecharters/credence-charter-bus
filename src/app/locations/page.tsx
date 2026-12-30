@@ -92,7 +92,7 @@ export default function LocationsPage() {
                         }
                       >
                         <CardContent>
-                          <h4 className="font-heading text-lg text-primary">
+                          <h4 className="text-lg text-primary">
                             <Link
                               href={`/locations/${state.slug}`}
                               className="hover:underline"

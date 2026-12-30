@@ -41,7 +41,7 @@ function PhotoCard({
         />
       </div>
       <div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
-        <Heading className="text-[1.35rem] leading-tight sm:text-2xl">
+        <Heading className="text-xl leading-tight">
           <Link
             href={href}
             className="decoration-1 underline-offset-4 group-hover/photo:underline after:absolute after:inset-0"

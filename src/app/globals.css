@@ -5,9 +5,8 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-public-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-caslon-text), Georgia, serif;
-  --font-display: var(--font-caslon-display), Georgia, serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -71,13 +70,26 @@
   body {
     @apply bg-background text-foreground leading-relaxed;
     overflow-wrap: break-word;
-    font-synthesis-weight: none;
   }
   h1,
   h2,
   h3,
   h4 {
     @apply font-heading text-balance;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-heading {
+    font-stretch: 112%;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  h1,
+  h2 {
+    font-weight: 720;
+    letter-spacing: -0.018em;
   }
   :where(button, [role="button"]):not(:disabled) {
     cursor: pointer;
