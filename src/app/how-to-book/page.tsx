@@ -62,7 +62,7 @@ export default function HowToBookPage() {
       <PageHero
         title="How to book a charter bus"
         lede="From first quote to final confirmation, the process is three steps — and the first one takes about two minutes."
-        image={scenery.redRockCanyon}
+        image={scenery.valleyOverlook}
       >
         <QuoteActions />
       </PageHero>

@@ -181,7 +181,7 @@ export default async function CityPage({ params }: Props) {
           { label: state.name, href: `/locations/${state.slug}` },
         ]}
         title={`Charter Bus in ${city.name}, ${state.abbr}`}
-        image={scenery.friendsAtSunset}
+        image={scenery.treeLinedStreet}
       >
         <QuoteActions />
       </PageHero>

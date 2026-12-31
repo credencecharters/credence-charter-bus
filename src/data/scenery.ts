@@ -64,64 +64,13 @@ export const scenery = {
     alt: "Two sound engineers at a mixing desk facing a concert stage",
     position: "50% 30%",
   },
-  riverGorge: {
-    src: "/scenery/river-gorge.webp",
-    alt: "Wide river between wooded hills with a snowy peak in the distance",
-    position: "50% 40%",
-  },
-  redRockCanyon: {
-    src: "/scenery/red-rock-canyon.webp",
-    alt: "River running through a canyon of red rock cliffs",
-  },
-  rockyHarbor: {
-    src: "/scenery/rocky-harbor.webp",
-    alt: "Small harbor town below a green mountain",
-  },
-  riverboatSkyline: {
-    src: "/scenery/riverboat-skyline.webp",
-    alt: "Paddle steamer passing a city at sunset",
-  },
-  goldenGate: {
-    src: "/scenery/golden-gate.webp",
-    alt: "Red suspension bridge across a wide bay",
-    position: "0% 60%",
-  },
-  mountainLake: {
-    src: "/scenery/mountain-lake.webp",
-    alt: "Tour boat on a clear blue lake between pine-covered mountains",
-    position: "30% 50%",
-  },
-  tropicalBeach: {
-    src: "/scenery/tropical-beach.webp",
-    alt: "Curved sandy beach with a waterfall in the green hills behind it",
-    position: "50% 40%",
-  },
   woodedHighway: {
     src: "/scenery/wooded-highway.webp",
     alt: "Highway winding through wooded hills in fall",
   },
-  islandHarbor: {
-    src: "/scenery/island-harbor.webp",
-    alt: "Sailboats and ferries among green islands",
-  },
-  lakeshoreCliffs: {
-    src: "/scenery/lakeshore-cliffs.webp",
-    alt: "Group on a sightseeing boat below striped sandstone cliffs",
-    position: "60% 70%",
-  },
   cityHighway: {
     src: "/scenery/city-highway.webp",
     alt: "Highway bridge leading into a city at dusk",
-  },
-  graniteValley: {
-    src: "/scenery/granite-valley.webp",
-    alt: "Meadow and forest between tall granite cliffs",
-    position: "50% 40%",
-  },
-  alpineTown: {
-    src: "/scenery/alpine-town.webp",
-    alt: "Mountain town among golden aspens below snowy peaks",
-    position: "50% 30%",
   },
   riverRoad: {
     src: "/scenery/river-road.webp",
@@ -131,8 +80,8 @@ export const scenery = {
     src: "/scenery/desert-road.webp",
     alt: "Road through a desert of boulders and Joshua trees at sunset",
   },
-  musicCity: {
-    src: "/scenery/music-city.webp",
+  musicCitySkyline: {
+    src: "/scenery/music-city-skyline.webp",
     alt: "Riverfront city skyline at sunset",
     position: "10% 50%",
   },
@@ -140,22 +89,82 @@ export const scenery = {
     src: "/scenery/desert-city.webp",
     alt: "Resort hotels in a desert city at sunset",
   },
-  craterLake: {
-    src: "/scenery/crater-lake.webp",
-    alt: "Group at an overlook above a deep blue mountain lake",
+  mountainOverlook: {
+    src: "/scenery/mountain-overlook.webp",
+    alt: "Travelers beside their coach at an overlook above wooded mountains",
+    position: "60% 100%",
   },
-  riverCity: {
-    src: "/scenery/river-city.webp",
-    alt: "Riverboat passing the downtown of a river city",
+  redwoodRoad: {
+    src: "/scenery/redwood-road.webp",
+    alt: "Visitors looking up at a giant redwood as a coach passes on the forest road",
+    position: "40% 50%",
+  },
+  valleyFarm: {
+    src: "/scenery/valley-farm.webp",
+    alt: "Coach on a country road above old barns in a green mountain valley",
+    position: "50% 80%",
+  },
+  desertGarden: {
+    src: "/scenery/desert-garden.webp",
+    alt: "Group walking to their coach among tall saguaro cactus",
+    position: "80% 50%",
+  },
+  badlandsRoad: {
+    src: "/scenery/badlands-road.webp",
+    alt: "Coach and its passengers at a roadside stop in striped badlands",
+    position: "75% 60%",
+  },
+  redRockRoad: {
+    src: "/scenery/red-rock-road.webp",
+    alt: "Coaches and tour groups on a desert road below red rock peaks",
+  },
+  sandstoneArches: {
+    src: "/scenery/sandstone-arches.webp",
+    alt: "Travelers near a curved desert road below two sandstone arches",
+    position: "30% 60%",
+  },
+  valleyOverlook: {
+    src: "/scenery/valley-overlook.webp",
+    alt: "Travelers photographing a valley of granite cliffs as a coach passes",
+    position: "70% 90%",
+  },
+  treeLinedStreet: {
+    src: "/scenery/tree-lined-street.webp",
+    alt: "Coaches parked along a tree-lined downtown street",
+    position: "55% 80%",
+  },
+  valleyHighway: {
+    src: "/scenery/valley-highway.webp",
+    alt: "Coaches on a highway leading into a mountain resort town",
+    position: "50% 60%",
+  },
+  duskCanyonRoad: {
+    src: "/scenery/dusk-canyon-road.webp",
+    alt: "Coaches following a winding canyon road at dusk",
+    position: "50% 60%",
+  },
+  mountainRoad: {
+    src: "/scenery/mountain-road.webp",
+    alt: "Coach on a mountain road through bright fall trees",
+    position: "80% 50%",
+  },
+  fallLakeRoad: {
+    src: "/scenery/fall-lake-road.webp",
+    alt: "Coach on a winding road through fall woods beside a small lake",
+    position: "50% 80%",
+  },
+  hillTown: {
+    src: "/scenery/hill-town.webp",
+    alt: "Road into a white-steepled town below wooded hills",
     position: "20% 50%",
   },
-  lighthouse: {
-    src: "/scenery/lighthouse.webp",
-    alt: "White lighthouse above a long sandy beach",
-    position: "100% 10%",
+  mountainCity: {
+    src: "/scenery/mountain-city.webp",
+    alt: "City skyline below a line of mountains at sunset",
   },
-  woodedRidges: {
-    src: "/scenery/wooded-ridges.webp",
-    alt: "Layers of wooded ridges under a wide sky",
+  prairieRoad: {
+    src: "/scenery/prairie-road.webp",
+    alt: "Road winding across open grassland between rocky hills",
+    position: "50% 40%",
   },
 } satisfies Record<string, FleetImage>

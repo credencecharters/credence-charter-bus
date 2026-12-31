@@ -97,7 +97,7 @@ export default function TouringPage() {
       <PageHero
         title="Tour buses for artists, bands, and crews"
         lede="Coaches you can sleep in, RVs for small crews, and trailers for the gear. Tell us the dates and we will plan the vehicles."
-        image={scenery.musicCity}
+        image={scenery.duskCanyonRoad}
       >
         <QuoteActions>
           <Button asChild size="lg" variant="light">

@@ -107,7 +107,7 @@ export const fleetCategories: FleetCategory[] = [
         },
       ],
     },
-    scene: scenery.craterLake,
+    scene: scenery.mountainRoad,
     featured: true,
     seo: {
       onBoard: [
@@ -365,7 +365,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Coach bus interior with reclining seats",
       },
     },
-    scene: scenery.rockyHarbor,
+    scene: scenery.fallLakeRoad,
     featured: false,
     seo: {
       onBoard: [
@@ -612,7 +612,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Mini bus interior with comfortable forward-facing seats",
       },
     },
-    scene: scenery.lakeshoreCliffs,
+    scene: scenery.hillTown,
     featured: true,
     seo: {
       onBoard: [
@@ -862,7 +862,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Sprinter van interior with executive seating",
       },
     },
-    scene: scenery.graniteValley,
+    scene: scenery.friendsAtSunset,
     featured: true,
     seo: {
       onBoard: [
@@ -1565,7 +1565,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Stretch limousine interior with leather seating and bar",
       },
     },
-    scene: scenery.riverboatSkyline,
+    scene: scenery.mountainCity,
     featured: false,
     seo: {
       onBoard: [

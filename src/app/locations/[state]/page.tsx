@@ -64,7 +64,7 @@ export default async function StatePage({ params }: Props) {
         trail={[{ label: "Locations", href: "/locations" }]}
         title={`Charter Bus Rental in ${state.name}`}
         lede={`From city shuttles to statewide tours, we pair ${state.name} groups with the right vehicle and a licensed professional driver. Pick your city below for local details.`}
-        image={scenery.woodedHighway}
+        image={scenery.valleyHighway}
       >
         <QuoteActions />
       </PageHero>

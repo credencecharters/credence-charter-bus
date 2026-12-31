@@ -72,7 +72,7 @@ export default function AffiliatesPage() {
       <PageHero
         title="Grow with our affiliate network"
         lede="We work with vetted operators across the country to serve trips we can't cover with our own fleet. If you run a quality operation, there's work waiting."
-        image={scenery.chicagoCloudGate}
+        image={scenery.redRockRoad}
       >
         <Button asChild size="lg" variant="light">
           <a href="#partner">Partner with us</a>

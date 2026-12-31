@@ -147,7 +147,7 @@ export const services: Service[] = [
       src: "/fleet/mini-bus-exterior.webp",
       alt: "Black mini bus parked on a sunny city street",
     },
-    scene: scenery.goldenGate,
+    scene: scenery.chicagoCloudGate,
     intro: [
       "Seeing a city with a group is better when nobody has to navigate, park, or count heads across three rideshares. Your driver handles the route while your group watches the city go by together.",
       "We plan tour charters around your list of stops — museums, landmarks, neighborhoods, restaurants — with dwell time at each and a warm bus waiting when you're ready for the next one.",

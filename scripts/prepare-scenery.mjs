@@ -15,9 +15,8 @@ const blog = (file) => `public/blogs/${file}.webp`
 const original = (file) => `assets/background/${file}.jpg`
 
 /**
- * `area` is [left, top, right, bottom] in percent. The blog scenes have buses
- * near the bottom or the sides, so the crop is what keeps them out of the page
- * tops at every screen size.
+ * `area` is [left, top, right, bottom] in percent. The crop keeps boats, garbled
+ * signs and blurred borders out of the generated scenes.
  */
 const photos = {
   "coast-highway": { from: original("pexels-tom-briskey-99375926-12422182"), area: [0, 14, 100, 92] },
@@ -33,27 +32,28 @@ const photos = {
   "business-meeting": { from: blog("corporate-event-transportation-guide"), area: [0, 0, 100, 100] },
   "friends-at-sunset": { from: blog("six-group-trips-worth-chartering-a-bus-for"), area: [0, 8, 100, 88] },
   "concert-stage": { from: "public/touring/concert-sound-crew.webp", area: [0, 22, 97, 86] },
-  "river-gorge": { from: blog("columbia-river-gorge-hood-river-oregon"), area: [0, 8, 100, 71], generated: true },
-  "red-rock-canyon": { from: blog("zion-national-park-utah"), area: [0, 19.5, 100, 72], generated: true },
-  "rocky-harbor": { from: blog("bar-harbor-maine"), area: [0, 12, 100, 73], generated: true },
-  "riverboat-skyline": { from: blog("new-orleans-louisiana-2"), area: [0, 16, 100, 78.5], generated: true },
-  "golden-gate": { from: blog("san-francisco-california-2"), area: [0, 7, 100, 68.5], generated: true },
-  "mountain-lake": { from: blog("lake-tahoe-nevada"), area: [0, 23, 87, 77.5], generated: true },
-  "tropical-beach": { from: blog("kauai-hawaii"), area: [0, 23, 100, 88], generated: true },
   "wooded-highway": { from: blog("talladega-national-forest-alabama-2"), area: [0, 10, 100, 71.5], generated: true },
-  "island-harbor": { from: blog("san-juan-islands-washington-2"), area: [0, 12, 100, 74], generated: true },
-  "lakeshore-cliffs": { from: blog("pictured-rocks-national-lakeshore-munising-michigan"), area: [0, 41, 100, 95.5], generated: true },
   "city-highway": { from: blog("jackson-mississippi-2"), area: [0, 14, 100, 75.5], generated: true },
-  "granite-valley": { from: blog("yosemite-national-park-california"), area: [0, 7, 100, 71], generated: true },
-  "alpine-town": { from: blog("aspen-colorado"), area: [0, 8, 100, 74], generated: true },
   "river-road": { from: blog("livingston-montana"), area: [0, 12, 100, 73], generated: true },
   "desert-road": { from: blog("joshua-tree-national-park-california-2"), area: [0, 8, 100, 71], generated: true },
-  "music-city": { from: blog("nashville-tennessee"), area: [0, 4, 100, 70], generated: true },
+  "music-city-skyline": { from: blog("nashville-tennessee"), area: [0, 4, 100, 60], generated: true },
   "desert-city": { from: blog("las-vegas-nevada"), area: [0, 8, 100, 84], generated: true },
-  "crater-lake": { from: blog("crater-lake-national-park-oregon"), area: [0, 19.5, 100, 69.5], generated: true },
-  "river-city": { from: blog("baton-rouge-louisiana"), area: [0, 14, 100, 80], generated: true },
-  lighthouse: { from: blog("hunting-island-state-park-st-helena-island-south-carolina-2"), area: [0, 8, 100, 80], generated: true },
-  "wooded-ridges": { from: blog("cheaha-state-park-alabama"), area: [0, 4, 100, 54], generated: true },
+  "mountain-overlook": { from: blog("blue-ridge-parkway-north-carolina-and-virginia"), area: [0, 0, 100, 100], generated: true },
+  "redwood-road": { from: blog("redwoods-state-park-california-2"), area: [0, 18, 100, 92], generated: true },
+  "valley-farm": { from: blog("great-smoky-mountains-tennessee-2"), area: [0, 14, 100, 84], generated: true },
+  "desert-garden": { from: blog("phoenix-arizona"), area: [0, 0, 100, 100], generated: true },
+  "badlands-road": { from: blog("badlands-national-park-south-dakota"), area: [0, 0, 100, 100], generated: true },
+  "red-rock-road": { from: blog("red-rock-canyon-nevada"), area: [0, 0, 100, 100], generated: true },
+  "sandstone-arches": { from: blog("arches-national-park-utah"), area: [0, 0, 100, 100], generated: true },
+  "valley-overlook": { from: blog("yosemite-national-park-california"), area: [0, 22, 100, 92], generated: true },
+  "tree-lined-street": { from: blog("savannah-georgia-2"), area: [0, 20, 100, 100], generated: true },
+  "valley-highway": { from: blog("gatlinburg-and-pigeon-forge-tennessee"), area: [0, 20, 100, 90], generated: true },
+  "dusk-canyon-road": { from: blog("big-bend-national-park-texas-2"), area: [0, 20, 100, 90], generated: true },
+  "mountain-road": { from: blog("skyline-drive-virginia-2"), area: [0, 8, 100, 60], generated: true },
+  "fall-lake-road": { from: blog("mount-washington-new-hampshire"), area: [0, 22, 100, 92], generated: true },
+  "hill-town": { from: blog("manchester-vermont-2"), area: [0, 8, 100, 74], generated: true },
+  "mountain-city": { from: blog("denver-colorado-2"), area: [0, 6, 100, 66], generated: true },
+  "prairie-road": { from: blog("theodore-roosevelt-national-park-medora-north-dakota-2"), area: [0, 20, 100, 90], generated: true },
 }
 
 async function writePhoto([name, { from, area, generated }]) {

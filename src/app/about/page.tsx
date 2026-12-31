@@ -55,7 +55,7 @@ export default function AboutPage() {
       <PageHero
         title="Group travel, done the dependable way"
         lede={`${siteConfig.name} arranges charter buses, mini buses, and vans for groups across all 50 states.`}
-        image={scenery.mountainLake}
+        image={scenery.mountainOverlook}
       >
         <QuoteActions />
       </PageHero>

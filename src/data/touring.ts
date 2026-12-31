@@ -166,7 +166,7 @@ export const touringVehicles: TouringVehicle[] = [
     short:
       "A premium coach with a private bedroom at the rear, for headline artists, VIP guests, and small touring parties.",
     featured: true,
-    scene: scenery.riverCity,
+    scene: scenery.musicCitySkyline,
     images: [
       {
         src: "/touring/star-coach-exterior.webp",
@@ -288,7 +288,7 @@ export const touringVehicles: TouringVehicle[] = [
     short:
       "Class A, B, and C motorhomes for artists, small crews, families, and production staff who want to sleep, cook, and travel in one vehicle.",
     featured: false,
-    scene: scenery.woodedRidges,
+    scene: scenery.prairieRoad,
     images: [
       {
         src: "/touring/touring-rv-exterior.webp",
