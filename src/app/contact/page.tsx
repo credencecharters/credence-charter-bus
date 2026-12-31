@@ -1,20 +1,13 @@
-import Link from "next/link";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { type LucideIcon, Mail, MapPin, Phone } from "lucide-react";
 
 import { siteConfig } from "@/config/site";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
-import { Button } from "@/components/ui/button";
-import {
-  Card,
-  CardContent,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
-import { Container } from "@/components/ui/container";
-import { Section, SectionHeading } from "@/components/ui/section";
 import { ContactForm } from "@/components/site/contact-form";
 import { CtaBand } from "@/components/site/cta-band";
+import { FormSection } from "@/components/site/form-section";
+import { PageHero } from "@/components/site/page-hero";
+import { QuoteActions } from "@/components/site/quote-actions";
 
 export const metadata = pageMetadata({
   title: "Contact Us",
@@ -22,6 +15,26 @@ export const metadata = pageMetadata({
     "Call, email, or request a quote — the Credence Charter Bus team answers around the clock.",
   path: "/contact",
 });
+
+function ContactRow({
+  icon: Icon,
+  title,
+  children,
+}: {
+  icon: LucideIcon;
+  title: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <li className="flex gap-4 py-5">
+      <Icon aria-hidden="true" className="mt-0.5 size-6 shrink-0 text-primary" />
+      <div className="min-w-0">
+        <h3 className="text-xl">{title}</h3>
+        <div className="mt-1 text-muted-foreground">{children}</div>
+      </div>
+    </li>
+  );
+}
 
 export default function ContactPage() {
   return (
@@ -42,94 +55,54 @@ export default function ContactPage() {
           { name: "Contact", path: "/contact" },
         ])}
       />
-      <Section>
-        <Container>
-          <SectionHeading
-            as="h1"
-            title="Talk to a real person"
-            lede="Our dispatch line answers 24/7. For trip planning, the fastest route to a price is a quote request — we usually respond the same day."
-          />
-          <div className="mt-10 grid gap-6 lg:grid-cols-3">
-            <Card>
-              <CardHeader>
-                <span
-                  aria-hidden="true"
-                  className="mb-2 flex size-12 items-center justify-center rounded-full bg-secondary text-primary"
-                >
-                  <Phone className="size-6" />
-                </span>
-                <CardTitle>By phone</CardTitle>
-              </CardHeader>
-              <CardContent className="flex flex-col items-start gap-1">
-                <p>Reservations and dispatch, around the clock.</p>
-                <a
-                  href={`tel:${siteConfig.phone.tel}`}
-                  className="py-2 font-heading text-xl text-primary hover:underline"
-                >
-                  {siteConfig.phone.display}
-                </a>
-              </CardContent>
-            </Card>
-            <Card>
-              <CardHeader>
-                <span
-                  aria-hidden="true"
-                  className="mb-2 flex size-12 items-center justify-center rounded-full bg-secondary text-primary"
-                >
-                  <Mail className="size-6" />
-                </span>
-                <CardTitle>By email</CardTitle>
-              </CardHeader>
-              <CardContent className="flex flex-col items-start gap-1">
-                <p>Itineraries, invoices, and general questions.</p>
-                <a
-                  href={`mailto:${siteConfig.email}`}
-                  className="py-2 font-semibold text-primary hover:underline max-[360px]:py-2.5 max-[360px]:text-sm"
-                >
-                  {siteConfig.email}
-                </a>
-              </CardContent>
-            </Card>
-            <Card>
-              <CardHeader>
-                <span
-                  aria-hidden="true"
-                  className="mb-2 flex size-12 items-center justify-center rounded-full bg-secondary text-primary"
-                >
-                  <MapPin className="size-6" />
-                </span>
-                <CardTitle>Business address</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <address className="not-italic">
-                  {siteConfig.address.street}
-                  <br />
-                  {siteConfig.address.city}, {siteConfig.address.state}{" "}
-                  {siteConfig.address.zip}
-                </address>
-              </CardContent>
-            </Card>
-          </div>
-          <div className="mt-10">
-            <Button asChild size="lg">
-              <Link href="/quote">Request a Free Quote</Link>
-            </Button>
-          </div>
-        </Container>
-      </Section>
-      <Section className="bg-secondary">
-        <Container>
-          <div className="max-w-2xl">
-            <SectionHeading
-              title="Send us a message"
-              lede="Questions about a reservation, pricing, or anything else — send it here and a coordinator will write back within one business day."
-            />
-            <div className="mt-10">
-              <ContactForm />
-            </div>
-          </div>
-        </Container>
-      </Section>
+      <PageHero
+        title="Talk to a real person"
+        lede="Our dispatch line answers 24/7. For trip planning, the fastest route to a price is a quote request — we usually respond the same day."
+        image={{
+          src: "/services/colleagues-boarding-mini-bus.webp",
+          alt: "Colleagues boarding a black mini bus outside an office building",
+        }}
+      >
+        <QuoteActions />
+      </PageHero>
+      <FormSection
+        id="message"
+        title="Send us a message"
+        lede="Questions about a reservation, pricing, or anything else — send it here and a coordinator will write back within one business day."
+        className="bg-secondary"
+        aside={
+          <ul className="mt-8 divide-y border-y">
+            <ContactRow icon={Phone} title="By phone">
+              <p>Reservations and dispatch, around the clock.</p>
+              <a
+                href={`tel:${siteConfig.phone.tel}`}
+                className="inline-flex min-h-11 items-center font-heading text-xl text-primary hover:underline"
+              >
+                {siteConfig.phone.display}
+              </a>
+            </ContactRow>
+            <ContactRow icon={Mail} title="By email">
+              <p>Itineraries, invoices, and general questions.</p>
+              <a
+                href={`mailto:${siteConfig.email}`}
+                className="inline-flex min-h-11 items-center font-semibold text-primary hover:underline max-[360px]:text-sm"
+              >
+                {siteConfig.email}
+              </a>
+            </ContactRow>
+            <ContactRow icon={MapPin} title="Business address">
+              <address className="not-italic">
+                {siteConfig.address.street}
+                <br />
+                {siteConfig.address.city}, {siteConfig.address.state}{" "}
+                {siteConfig.address.zip}
+              </address>
+            </ContactRow>
+          </ul>
+        }
+      >
+        <ContactForm />
+      </FormSection>
       <CtaBand
         title="Planning a trip right now?"
         lede="Skip the back-and-forth — send us the details and get an all-in quote."

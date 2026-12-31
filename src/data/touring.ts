@@ -288,6 +288,7 @@ export const touringVehicles: TouringVehicle[] = [
       {
         src: "/touring/touring-rv-exterior.webp",
         alt: "White motorhome parked in red desert with hills behind it",
+        position: "50% 90%",
       },
     ],
     specs: [

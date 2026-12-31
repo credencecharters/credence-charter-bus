@@ -21,6 +21,8 @@ import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { FaqGrid } from "@/components/site/faq-grid";
+import { PageHero } from "@/components/site/page-hero";
+import { QuoteActions } from "@/components/site/quote-actions";
 import { TouringQuoteSection } from "@/components/site/touring-quote-section";
 import { TouringVehicleCard } from "@/components/site/vehicle-card";
 
@@ -91,19 +93,24 @@ export default function TouringPage() {
       />
       <JsonLd data={faqJsonLd("/touring", touringFaqs)} />
 
+      <PageHero
+        title="Tour buses for artists, bands, and crews"
+        lede="Coaches you can sleep in, RVs for small crews, and trailers for the gear. Tell us the dates and we will plan the vehicles."
+        image={{
+          src: "/touring/entertainer-coach-exterior.webp",
+          alt: "Dark gray entertainer coach parked under a cloudy sky",
+        }}
+      >
+        <QuoteActions>
+          <Button asChild size="lg" variant="light">
+            <a href={`#${touringQuoteLink.id}`}>{touringQuoteLink.label}</a>
+          </Button>
+        </QuoteActions>
+      </PageHero>
+
       <Section>
         <Container>
-          <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-7">
-            <SectionHeading
-              as="h1"
-              title="Tour buses for artists, bands, and crews"
-              lede="Coaches you can sleep in, RVs for small crews, and trailers for the gear. Tell us the dates and we will plan the vehicles."
-            />
-            <Button asChild size="lg">
-              <a href={`#${touringQuoteLink.id}`}>{touringQuoteLink.label}</a>
-            </Button>
-          </div>
-          <ul className="mt-12 grid gap-7 md:grid-cols-2">
+          <ul className="grid gap-7 md:grid-cols-2">
             {touringVehicles.map((vehicle, index) => (
               <li key={vehicle.slug} className="flex">
                 <TouringVehicleCard vehicle={vehicle} eager={index < 2} />

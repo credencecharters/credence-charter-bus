@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { getState, stateCityPageCount, states } from "@/data/locations";
 import { breadcrumbJsonLd, JsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
-import { Section, SectionHeading } from "@/components/ui/section";
+import { Section } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
+import { PageHero } from "@/components/site/page-hero";
 import { StateCities } from "@/components/site/state-cities";
 
 export const revalidate = 86400;
@@ -65,21 +65,16 @@ export default async function StateCitiesPage({ params }: Props) {
           { name: state.name, path: `/locations/${state.slug}` },
         ])}
       />
+      <PageHero
+        trail={[
+          { label: "Locations", href: "/locations" },
+          { label: state.name, href: `/locations/${state.slug}` },
+        ]}
+        title={`More cities we serve in ${state.name}`}
+        lede="Every community below gets the same service: a licensed professional driver, a vehicle sized to your group, and an itemized all-in quote."
+      />
       <Section>
         <Container>
-          <Link
-            href={`/locations/${state.slug}`}
-            className="text-base font-medium text-muted-foreground hover:text-primary hover:underline"
-          >
-            ← {state.name} overview
-          </Link>
-          <SectionHeading
-            as="h1"
-            eyebrow={`${state.abbr} · ${state.region}`}
-            title={`More cities we serve in ${state.name}`}
-            lede={`Every community below gets the same service: a licensed professional driver, a vehicle sized to your group, and an itemized all-in quote.`}
-            className="mt-6"
-          />
           <StateCities state={state} page={page} />
         </Container>
       </Section>

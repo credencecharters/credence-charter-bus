@@ -12,6 +12,8 @@ import { CtaBand } from "@/components/site/cta-band";
 import { NetworkHubs } from "@/components/site/network-hubs";
 import { NetworkMap } from "@/components/site/network-map";
 import { NetworkSummary } from "@/components/site/network-summary";
+import { PageHero } from "@/components/site/page-hero";
+import { QuoteActions } from "@/components/site/quote-actions";
 
 export const metadata = pageMetadata({
   title: "Charter Bus Rentals by Location",
@@ -44,15 +46,21 @@ export default function LocationsPage() {
           states.map((state) => ({ name: state.name, path: `/locations/${state.slug}` })),
         )}
       />
+      <PageHero
+        title="Door-to-door charter service across all 50 states"
+        lede={`Our ${networkSummary.hubs} operations hubs are drawn from the ${networkSummary.cities.toLocaleString(
+          "en-US"
+        )} cities we serve, grouped so that every region has coverage close by. Wherever your group starts, there is a hub within reach.`}
+        image={{
+          src: "/fleet/motor-coach-exterior.webp",
+          alt: "White motor coach parked beside a row of trees",
+          position: "0% 50%",
+        }}
+      >
+        <QuoteActions />
+      </PageHero>
       <Section>
         <Container>
-          <SectionHeading
-            as="h1"
-            title="Door-to-door charter service across all 50 states"
-            lede={`Our ${networkSummary.hubs} operations hubs are drawn from the ${networkSummary.cities.toLocaleString(
-              "en-US"
-            )} cities we serve, grouped so that every region has coverage close by. Wherever your group starts, there is a hub within reach.`}
-          />
           <NetworkMap />
           <NetworkSummary />
         </Container>

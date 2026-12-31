@@ -1,5 +1,6 @@
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
+import { Button } from "@/components/ui/button";
 import {
   Card,
   CardContent,
@@ -10,6 +11,8 @@ import { CheckList } from "@/components/ui/check-list";
 import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { DriverForm } from "@/components/site/driver-form";
+import { FormSection } from "@/components/site/form-section";
+import { PageHero } from "@/components/site/page-hero";
 
 export const metadata = pageMetadata({
   title: "Drive With Us",
@@ -81,14 +84,21 @@ export default function DriversPage() {
           { name: "Drive With Us", path: "/drivers" },
         ])}
       />
+      <PageHero
+        title="Drive with Credence"
+        lede="Our drivers are the reason groups come back. If you take pride in a safe, on-time, friendly trip, we'd like to meet you."
+        image={{
+          src: "/fleet/charter-bus-exterior.webp",
+          alt: "White charter bus parked in front of palm trees",
+        }}
+      >
+        <Button asChild size="lg" variant="light">
+          <a href="#apply">Apply to drive</a>
+        </Button>
+      </PageHero>
       <Section>
         <Container>
-          <SectionHeading
-            as="h1"
-            title="Drive with Credence"
-            lede="Our drivers are the reason groups come back. If you take pride in a safe, on-time, friendly trip, we'd like to meet you."
-          />
-          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {benefits.map((benefit) => (
               <Card key={benefit.title}>
                 <CardHeader>
@@ -102,37 +112,24 @@ export default function DriversPage() {
           </div>
         </Container>
       </Section>
-      <Section className="bg-secondary">
-        <Container className="grid gap-10 lg:grid-cols-2">
-          <div>
-            <SectionHeading
-              title="What we look for"
-              lede="Every driver on our roster meets the same bar before their first trip."
-            />
-            <CheckList items={requirements} className="mt-8 space-y-3" />
-          </div>
-          <div>
-            <SectionHeading
-              title="Training that continues"
-              lede="New drivers complete a full onboarding program, and refresher training keeps everyone current with regulations and best practices."
-            />
-            <CheckList items={training} className="mt-8 space-y-3" />
-          </div>
+      <Section className="pt-0 sm:pt-0 lg:pt-0">
+        <Container className="grid gap-8 lg:grid-cols-2 lg:gap-16">
+          <SectionHeading
+            title="Training that continues"
+            lede="New drivers complete a full onboarding program, and refresher training keeps everyone current with regulations and best practices."
+          />
+          <CheckList items={training} className="flex flex-col gap-4 lg:pt-3" />
         </Container>
       </Section>
-      <Section>
-        <Container>
-          <div className="mx-auto max-w-3xl">
-            <SectionHeading
-              title="Apply to drive"
-              lede="Tell us about yourself and your experience behind the wheel. Our team reviews every application and responds about next steps."
-            />
-            <div className="mt-10">
-              <DriverForm />
-            </div>
-          </div>
-        </Container>
-      </Section>
+      <FormSection
+        id="apply"
+        title="Apply to drive"
+        lede="Tell us about yourself and your experience behind the wheel. Our team reviews every application and responds about next steps."
+        className="bg-secondary"
+        checklist={{ title: "What we look for", items: requirements }}
+      >
+        <DriverForm />
+      </FormSection>
     </>
   );
 }

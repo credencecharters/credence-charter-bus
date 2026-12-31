@@ -7,7 +7,8 @@ import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
-import { DetailPageHeader } from "@/components/site/detail-page-header";
+import { PageHero } from "@/components/site/page-hero";
+import { QuoteActions } from "@/components/site/quote-actions";
 import { StateCities } from "@/components/site/state-cities";
 
 export const revalidate = 86400;
@@ -58,15 +59,19 @@ export default async function StatePage({ params }: Props) {
           })),
         )}
       />
+      <PageHero
+        trail={[{ label: "Locations", href: "/locations" }]}
+        title={`Charter Bus Rental in ${state.name}`}
+        lede={`From city shuttles to statewide tours, we pair ${state.name} groups with the right vehicle and a licensed professional driver. Pick your city below for local details.`}
+        image={{
+          src: "/fleet/charter-bus-exterior.webp",
+          alt: "White charter bus parked in front of palm trees",
+        }}
+      >
+        <QuoteActions />
+      </PageHero>
       <Section>
         <Container>
-          <DetailPageHeader
-            backHref="/locations"
-            backLabel="All locations"
-            eyebrow={`${state.abbr} · ${state.region}`}
-            title={`Charter Bus Rental in ${state.name}`}
-            lede={`From city shuttles to statewide tours, we pair ${state.name} groups with the right vehicle and a licensed professional driver. Pick your city below for local details.`}
-          />
           <StateCities state={state} page={1} />
         </Container>
       </Section>

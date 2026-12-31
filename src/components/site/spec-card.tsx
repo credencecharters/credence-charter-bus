@@ -4,12 +4,12 @@ import { AmenityTags } from "@/components/site/amenity-tags"
 function SpecCard({
   title,
   rows,
-  tagGroups,
+  tagGroups = [],
   children,
 }: {
   title: string
   rows: { label: string; value: string }[]
-  tagGroups: { label: string; tags: string[] }[]
+  tagGroups?: { label: string; tags: string[] }[]
   children?: React.ReactNode
 }) {
   return (

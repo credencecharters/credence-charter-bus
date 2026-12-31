@@ -1,10 +1,12 @@
+import type { FleetImage } from "@/data/fleet"
+
 export type Service = {
   slug: string
   name: string
   note: string
   seoTitle: string
   short: string
-  image: { src: string; alt: string }
+  image: FleetImage
   intro: string[]
   whatWeHandle: string[]
   relatedFleetSlugs: string[]
@@ -90,6 +92,7 @@ export const services: Service[] = [
     image: {
       src: "/services/team-boarding-motor-coach.webp",
       alt: "Baseball team loading gear and boarding a white motor coach beside a ballpark",
+      position: "90% 50%",
     },
     intro: [
       "Coaches have enough to manage on game day. We move teams, equipment, and support staff to venues on time, with luggage bays that swallow gear bags and drivers who know stadium access routes.",
@@ -159,6 +162,7 @@ export const services: Service[] = [
     image: {
       src: "/fleet/motor-coach-exterior.webp",
       alt: "White motor coach parked and ready for a long-distance trip",
+      position: "0% 50%",
     },
     intro: [
       "Long trips are where a real coach earns its keep: reclining seats, an on-board restroom, luggage space for everyone, and a driver whose hours are managed so the trip never depends on one person pushing through.",

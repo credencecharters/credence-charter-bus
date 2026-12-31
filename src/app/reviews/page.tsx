@@ -8,9 +8,11 @@ import {
 } from "@/lib/jsonld"
 import { pageMetadata } from "@/lib/seo"
 import { Container } from "@/components/ui/container"
-import { Section, SectionHeading } from "@/components/ui/section"
+import { Section } from "@/components/ui/section"
 import { CtaBand } from "@/components/site/cta-band"
 import { CleanReviewUrl } from "@/components/site/clean-review-url"
+import { PageHero } from "@/components/site/page-hero"
+import { QuoteActions } from "@/components/site/quote-actions"
 import { ReviewGrid } from "@/components/site/review-card"
 
 const reviewsPath = "/reviews"
@@ -73,16 +75,19 @@ export default function ReviewsPage() {
         ])}
       />
       <JsonLd data={reviewsJsonLd} />
+      <PageHero
+        title="Experiences from groups we’ve helped"
+        lede="See what customers say about booking charter buses for short-notice travel, ADA accommodations, weddings, company events, airport transfers, and group trips across the country."
+        image={{
+          src: "/services/colleagues-boarding-mini-bus.webp",
+          alt: "Colleagues boarding a black mini bus outside an office building",
+        }}
+      >
+        <QuoteActions />
+      </PageHero>
       <Section>
         <Container>
-          <SectionHeading
-            as="h1"
-            title="Experiences from groups we’ve helped"
-            lede="See what customers say about booking charter buses for short-notice travel, ADA accommodations, weddings, company events, airport transfers, and group trips across the country."
-          />
-          <div className="mt-12">
-            <ReviewGrid reviews={customerReviews} />
-          </div>
+          <ReviewGrid reviews={customerReviews} />
         </Container>
       </Section>
       <CtaBand

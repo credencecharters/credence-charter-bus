@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { notFound } from "next/navigation";
 
 import { siteConfig } from "@/config/site";
@@ -11,8 +10,9 @@ import { CheckList } from "@/components/ui/check-list";
 import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
-import { DetailPageHeader } from "@/components/site/detail-page-header";
 import { FleetGrid } from "@/components/site/fleet-grid";
+import { PageHero } from "@/components/site/page-hero";
+import { QuoteActions } from "@/components/site/quote-actions";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -59,39 +59,30 @@ export default async function ServicePage({ params }: Props) {
           image: `${siteConfig.url}${service.image.src}`,
         })}
       />
+      <PageHero
+        trail={[{ label: "Services", href: "/services" }]}
+        title={service.name}
+        lede={service.short}
+        image={service.image}
+      >
+        <QuoteActions />
+      </PageHero>
       <Section>
-        <Container>
-          <DetailPageHeader
-            backHref="/services"
-            backLabel="All services"
-            title={service.name}
-            lede={service.short}
-          />
-          <div className="mt-10 grid gap-10 lg:grid-cols-2 lg:gap-14">
-            <div>
-              {service.intro.map((paragraph) => (
-                <p key={paragraph} className="mt-4 text-lg first:mt-0">
-                  {paragraph}
-                </p>
-              ))}
-            </div>
-            <Image
-              src={service.image.src}
-              alt={service.image.alt}
-              width={1600}
-              height={800}
-              preload
-              sizes="(min-width: 1024px) 50vw, 100vw"
-              className="aspect-2/1 w-full rounded-xl object-cover"
+        <Container className="grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:gap-16">
+          <div>
+            {service.intro.map((paragraph) => (
+              <p key={paragraph} className="mt-5 text-lg first:mt-0">
+                {paragraph}
+              </p>
+            ))}
+          </div>
+          <div className="self-start rounded-xl bg-secondary p-6 sm:p-8">
+            <h2 className="text-2xl">What we handle</h2>
+            <CheckList
+              items={service.whatWeHandle}
+              className="mt-5 flex flex-col gap-3"
             />
           </div>
-          <h2 className="mt-10 text-2xl">
-            What we handle
-          </h2>
-          <CheckList
-            items={service.whatWeHandle}
-            className="mt-4 grid max-w-3xl gap-3 sm:grid-cols-2"
-          />
         </Container>
       </Section>
       <Section className="bg-secondary">

@@ -14,8 +14,9 @@ import { Button } from "@/components/ui/button";
 import { CheckList } from "@/components/ui/check-list";
 import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
-import { DetailPageHeader } from "@/components/site/detail-page-header";
 import { FleetGallery } from "@/components/site/fleet-gallery";
+import { PageHero } from "@/components/site/page-hero";
+import { QuoteActions } from "@/components/site/quote-actions";
 import { SpecCard } from "@/components/site/spec-card";
 import { TouringQuoteSection } from "@/components/site/touring-quote-section";
 
@@ -44,7 +45,8 @@ export default async function TouringVehiclePage({ params }: Props) {
   const vehicle = getTouringVehicle((await params).vehicle);
   if (!vehicle) notFound();
 
-  const { about, checks, detailImages, options, related } = vehicle;
+  const { about, checks, detailImages, images, options, related } = vehicle;
+  const [exterior, ...gallery] = images;
   const path = `/touring/${vehicle.slug}`;
 
   return (
@@ -61,73 +63,87 @@ export default async function TouringVehiclePage({ params }: Props) {
           name: `${vehicle.vehicleName} Rental`,
           description: vehicle.short,
           path,
-          image: `${siteConfig.url}${vehicle.images[0].src}`,
+          image: `${siteConfig.url}${exterior.src}`,
         })}
       />
 
+      <PageHero
+        trail={[{ label: "Touring", href: "/touring" }]}
+        note={vehicle.capacity}
+        title={vehicle.name}
+        lede={vehicle.short}
+        image={exterior}
+      >
+        <QuoteActions>
+          <Button asChild size="lg" variant="light">
+            <a href={`#${touringQuoteLink.id}`}>{touringQuoteLink.label}</a>
+          </Button>
+        </QuoteActions>
+      </PageHero>
+
       <Section>
-        <Container>
-          <DetailPageHeader
-            backHref="/touring"
-            backLabel="All touring vehicles"
-            eyebrow={vehicle.capacity}
-            title={vehicle.name}
-            lede={vehicle.short}
-          />
-          <div className="mt-10 grid items-start gap-8 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)]">
-            <FleetGallery
-              images={vehicle.images}
-              label={vehicle.name}
-              frame="standard"
-              sizes="(min-width: 1024px) 65vw, 100vw"
-            />
+        <Container className="grid gap-10 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)] lg:gap-14">
+          <div className="flex flex-col gap-10">
+            {gallery.length > 0 ? (
+              <FleetGallery
+                images={gallery}
+                label={vehicle.name}
+                frame="standard"
+                sizes="(min-width: 1024px) 65vw, 100vw"
+              />
+            ) : null}
+            <div>
+              <SectionHeading title={about.title} />
+              {about.paragraphs.map((paragraph) => (
+                <p key={paragraph} className="mt-5 text-lg">
+                  {paragraph}
+                </p>
+              ))}
+              <p className="mt-6">
+                {related.lead}{" "}
+                <Link
+                  href={related.href}
+                  className="font-semibold text-primary underline underline-offset-4 hover:text-accent-deep"
+                >
+                  {related.label}
+                </Link>
+              </p>
+            </div>
+            <div>
+              <h3 className="text-2xl">Ideal for</h3>
+              <BulletList
+                items={vehicle.idealFor.map((use) => ({
+                  key: use,
+                  content: use,
+                }))}
+                className="grid sm:grid-cols-2"
+              />
+            </div>
+          </div>
+          <div className="self-start lg:sticky lg:top-32">
             <SpecCard
               title="At a glance"
               rows={vehicle.specs}
               tagGroups={vehicle.highlights}
-            >
-              <Button asChild size="lg" className="mt-4 w-full">
-                <a href={`#${touringQuoteLink.id}`}>{touringQuoteLink.label}</a>
-              </Button>
-            </SpecCard>
+            />
           </div>
         </Container>
       </Section>
 
       <Section className="bg-secondary">
-        <Container className="grid gap-12 lg:grid-cols-[1.3fr_1fr] lg:gap-20">
-          <div>
-            <SectionHeading title={about.title} />
-            {about.paragraphs.map((paragraph) => (
-              <p key={paragraph} className="mt-5 text-lg">
-                {paragraph}
-              </p>
-            ))}
-            <p className="mt-6">
-              {related.lead}{" "}
-              <Link
-                href={related.href}
-                className="font-semibold text-primary underline underline-offset-4 hover:text-accent-deep"
-              >
-                {related.label}
-              </Link>
-            </p>
-            <h3 className="mt-10 text-2xl">Ideal for</h3>
-            <BulletList
-              items={vehicle.idealFor.map((use) => ({
-                key: use,
-                content: use,
-              }))}
-            />
-          </div>
-          <div className="divide-y divide-border self-start rounded-xl bg-card px-6 ring-1 ring-border sm:px-8">
+        <Container>
+          <SectionHeading title={`Who books ${vehicle.name}`} />
+          <ul className="mt-10 grid gap-6 md:grid-cols-3">
             {vehicle.uses.map((use) => (
-              <div key={use.title} className="py-7">
+              <li
+                key={use.title}
+                className="rounded-xl bg-card p-6 ring-1 ring-border"
+              >
                 <h3 className="text-xl">{use.title}</h3>
-                <p className="mt-2 text-muted-foreground">{use.body}</p>
-              </div>
+                <p className="mt-3 text-muted-foreground">{use.body}</p>
+              </li>
             ))}
-          </div>
+          </ul>
         </Container>
       </Section>
 

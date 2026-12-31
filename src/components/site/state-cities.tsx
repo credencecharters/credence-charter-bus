@@ -28,9 +28,7 @@ function StateCities({ state, page }: { state: StateEntry; page: number }) {
 
   return (
     <>
-      <h2 className="mt-10 text-2xl">
-        Cities we serve in {state.name}
-      </h2>
+      <h2 className="text-2xl">Cities we serve in {state.name}</h2>
       <p className="mt-3 text-muted-foreground">
         All {all.length.toLocaleString("en-US")} {state.name}{" "}
         {all.length === 1 ? "community" : "communities"}, largest first

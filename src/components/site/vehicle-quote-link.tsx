@@ -5,9 +5,16 @@ import Link from "next/link"
 import { readQuoteDraft, saveQuoteDraft } from "@/lib/quote-draft"
 import { Button } from "@/components/ui/button"
 
-function VehicleQuoteLink({ slug, name }: { slug: string; name: string }) {
+function VehicleQuoteLink({
+  slug,
+  name,
+  ...props
+}: { slug: string; name: string } & Pick<
+  React.ComponentProps<typeof Button>,
+  "size" | "variant"
+>) {
   return (
-    <Button asChild>
+    <Button asChild {...props}>
       <Link
         href="/quote"
         aria-label={`Get a quote for ${name}`}

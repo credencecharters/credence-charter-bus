@@ -19,11 +19,13 @@ import { Container } from "@/components/ui/container";
 import { Card, CardContent } from "@/components/ui/card";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
-import { DetailPageHeader } from "@/components/site/detail-page-header";
 import { FaqGrid } from "@/components/site/faq-grid";
 import { FleetGallery } from "@/components/site/fleet-gallery";
 import { HowItWorksSection } from "@/components/site/how-it-works-section";
 import { FleetSpecs } from "@/components/site/fleet-specs";
+import { PageHero } from "@/components/site/page-hero";
+import { QuoteActions } from "@/components/site/quote-actions";
+import { VehicleQuoteLink } from "@/components/site/vehicle-quote-link";
 
 type Props = {
   params: Promise<{ category: string }>;
@@ -58,12 +60,6 @@ export default async function FleetCategoryPage({ params }: Props) {
 
   const seo = category.seo;
 
-  const images = [
-    category.images.exterior,
-    category.images.interior,
-    ...(category.images.extra ?? []),
-  ];
-
   return (
     <>
       <JsonLd
@@ -84,38 +80,49 @@ export default async function FleetCategoryPage({ params }: Props) {
       {seo ? (
         <JsonLd data={faqJsonLd(`/fleet/${category.slug}`, seo.faqs)} />
       ) : null}
-      <Section>
-        <Container>
-          <DetailPageHeader
-            backHref="/fleet"
-            backLabel="All vehicles"
-            eyebrow={category.capacity}
-            title={category.name}
-            lede={category.short}
+      <PageHero
+        trail={[{ label: "Fleet", href: "/fleet" }]}
+        note={category.capacity}
+        title={category.name}
+        lede={category.short}
+        image={category.images.exterior}
+      >
+        <QuoteActions>
+          <VehicleQuoteLink
+            slug={category.slug}
+            name={category.name}
+            size="lg"
+            variant="light"
           />
-          <div className="mt-10">
-            <FleetGallery images={images} label={category.name} />
+        </QuoteActions>
+      </PageHero>
+      <Section>
+        <Container className="grid gap-10 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)] lg:gap-14">
+          <div>
+            <FleetGallery
+              images={[
+                category.images.interior,
+                ...(category.images.extra ?? []),
+              ]}
+              label={category.name}
+              sizes="(min-width: 1024px) 65vw, 100vw"
+            />
+            <p className="mt-8 text-lg">{category.description}</p>
+            <h2 className="mt-10 text-2xl">On-board amenities</h2>
+            <CheckList
+              items={category.amenities}
+              className="mt-4 grid gap-3 sm:grid-cols-2"
+            />
+            <h2 className="mt-10 text-2xl">Ideal for</h2>
+            <BulletList
+              items={category.idealFor.map((use) => ({
+                key: use,
+                content: use,
+              }))}
+              className="grid sm:grid-cols-2"
+            />
           </div>
-          <div className="mt-10 grid gap-10 lg:grid-cols-3">
-            <div className="lg:col-span-2">
-              <p className="text-lg">{category.description}</p>
-              <h2 className="mt-10 text-2xl">
-                On-board amenities
-              </h2>
-              <CheckList
-                items={category.amenities}
-                className="mt-4 grid gap-3 sm:grid-cols-2"
-              />
-              <h2 className="mt-10 text-2xl">
-                Ideal for
-              </h2>
-              <BulletList
-                items={category.idealFor.map((use) => ({
-                  key: use,
-                  content: use,
-                }))}
-              />
-            </div>
+          <div className="self-start lg:sticky lg:top-32">
             <FleetSpecs category={category} />
           </div>
         </Container>
@@ -180,7 +187,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                 {seo.services.map((service) => (
                   <li
                     key={service.href}
-                    className="rounded-xl bg-card p-6 ring-1 ring-border"
+                    className="rounded-xl bg-card p-6 ring-1 ring-border md:last:odd:col-span-2"
                   >
                     <Link
                       href={service.href}

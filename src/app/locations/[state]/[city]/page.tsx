@@ -2,11 +2,11 @@ import { cache } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Phone } from "lucide-react";
 
 import { siteConfig } from "@/config/site";
 import {
   citiesOfState,
+  distanceMiles,
   getCity,
   getState,
   isIndexableCity,
@@ -19,7 +19,6 @@ import { breadcrumbJsonLd, faqJsonLd, JsonLd, organizationId } from "@/lib/jsonl
 import { pageMetadata } from "@/lib/seo";
 import { buildCityCopy } from "@/lib/variation";
 import { BulletDot } from "@/components/ui/bullet-list";
-import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { InlineText } from "@/components/ui/inline-text";
 import { Section, SectionHeading } from "@/components/ui/section";
@@ -27,6 +26,9 @@ import { CtaBand } from "@/components/site/cta-band";
 import { FaqGrid } from "@/components/site/faq-grid";
 import { FeaturedFleetSection } from "@/components/site/featured-fleet-section";
 import { HowItWorksSection } from "@/components/site/how-it-works-section";
+import { PageHero } from "@/components/site/page-hero";
+import { QuoteActions } from "@/components/site/quote-actions";
+import { SpecCard } from "@/components/site/spec-card";
 
 export const revalidate = 86400;
 export const dynamicParams = true;
@@ -172,55 +174,47 @@ export default async function CityPage({ params }: Props) {
           { name: city.name, path: `/locations/${state.slug}/${city.slug}` },
         ])}
       />
+      <PageHero
+        trail={[
+          { label: "Locations", href: "/locations" },
+          { label: state.name, href: `/locations/${state.slug}` },
+        ]}
+        title={`Charter Bus in ${city.name}, ${state.abbr}`}
+        image={{
+          src: "/fleet/coach-bus-exterior.webp",
+          alt: "White coach bus parked beside a light gray wall",
+        }}
+      >
+        <QuoteActions />
+      </PageHero>
       <Section>
-        <Container>
-          <nav aria-label="Breadcrumb">
-            <ol className="flex flex-wrap items-center gap-2 text-base text-muted-foreground">
-              <li>
-                <Link href="/locations" className="hover:text-primary hover:underline">
-                  Locations
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li>
-                <Link
-                  href={`/locations/${state.slug}`}
-                  className="hover:text-primary hover:underline"
-                >
-                  {state.name}
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li aria-current="page" className="text-foreground">
-                {city.name}
-              </li>
-            </ol>
-          </nav>
-          <SectionHeading
-            as="h1"
-            title={`Charter Bus in ${city.name}, ${state.abbr}`}
-            className="mt-6"
-          />
-          <div className="mt-7 flex flex-col gap-4 sm:flex-row">
-            <Button asChild size="lg">
-              <Link href="/quote">Request a Free Quote</Link>
-            </Button>
-            <Button asChild size="lg" variant="outline">
-              <a href={`tel:${siteConfig.phone.tel}`}>
-                <Phone />
-                Call Now — {siteConfig.phone.display}
-              </a>
-            </Button>
-          </div>
-          <h2 className="mt-12 text-2xl">
-            Charter bus service for {city.name} groups
-          </h2>
-          <div className="mt-5 max-w-4xl leading-7">
+        <Container className="grid gap-10 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)] lg:gap-14">
+          <div>
+            <h2 className="text-2xl">
+              Charter bus service for {city.name} groups
+            </h2>
             {[copy.lead, ...copy.details, copy.close].map((paragraph, index) => (
-              <p key={index} className="mb-5 last:mb-0">
+              <p key={index} className="mt-5 leading-7">
                 <InlineText text={paragraph} />
               </p>
             ))}
+          </div>
+          <div className="self-start lg:sticky lg:top-32">
+            <SpecCard
+              title={`${city.name} at a glance`}
+              rows={[
+                { label: "State", value: state.name },
+                {
+                  label: "Population",
+                  value: city.population.toLocaleString("en-US"),
+                },
+                { label: "Group sizes", value: "Up to 56 passengers" },
+                ...nearby.slice(0, 3).map((entry) => ({
+                  label: `To ${entry.name}`,
+                  value: `${Math.max(1, Math.round(distanceMiles(city, entry)))} mi`,
+                })),
+              ]}
+            />
           </div>
         </Container>
       </Section>
@@ -231,7 +225,7 @@ export default async function CityPage({ params }: Props) {
             title={`Private group transportation in ${city.name}`}
             lede={`A ${city.name} charter bus rental keeps passengers, luggage, and the itinerary together in one professionally driven vehicle.`}
           />
-          <div className="mt-8 grid max-w-5xl gap-8 lg:grid-cols-2">
+          <div className="mt-8 grid gap-8 lg:grid-cols-2 lg:gap-16">
             <div className="flex flex-col gap-4 text-lg">
               <p>
                 Credence provides local and long-distance bus rental service for
@@ -375,12 +369,12 @@ export default async function CityPage({ params }: Props) {
       </Section>
 
       <Section className="bg-secondary">
-        <Container>
+        <Container className="grid gap-8 lg:grid-cols-2 lg:gap-16">
           <SectionHeading
             title={`Plan your ${city.name} bus rental with one coordinator`}
             lede="Tell us what the trip needs, and we will help you compare appropriate vehicles and build a quote around the complete itinerary."
           />
-          <ul className="mt-8 grid max-w-4xl gap-4 sm:grid-cols-2">
+          <ul className="flex flex-col gap-4 lg:pt-3">
             {[
               "Charter bus, motorcoach, minibus, and Sprinter van options",
               "A professional driver included with every rental",

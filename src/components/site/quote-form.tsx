@@ -19,7 +19,11 @@ import { Field } from "@/components/ui/field"
 import { Input } from "@/components/ui/input"
 import { Select } from "@/components/ui/select"
 import { Textarea } from "@/components/ui/textarea"
-import { FormErrorBanner, FormSuccessCard } from "@/components/site/form-status"
+import {
+  FormErrorBanner,
+  FormSuccessCard,
+  formCardClass,
+} from "@/components/site/form-status"
 import { HoneypotField } from "@/components/site/honeypot-field"
 import { QuoteSheet, type QuoteVehicle } from "@/components/site/quote-sheet"
 
@@ -105,7 +109,7 @@ function QuoteForm({ vehicles }: { vehicles: QuoteVehicle[] }) {
       aria-busy={status === "submitting"}
       className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_22rem] xl:gap-8"
     >
-      <div className="rounded-xl bg-card p-5 ring-1 ring-border sm:p-8">
+      <div className={formCardClass}>
         <QuoteStep number={1} title="Your trip">
           <fieldset
             role="radiogroup"

@@ -1,14 +1,12 @@
-import Link from "next/link";
-
-import { siteConfig } from "@/config/site";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
-import { Button } from "@/components/ui/button";
 import { CheckList } from "@/components/ui/check-list";
 import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { BookingSteps } from "@/components/site/booking-steps";
 import { CtaBand } from "@/components/site/cta-band";
+import { PageHero } from "@/components/site/page-hero";
+import { QuoteActions } from "@/components/site/quote-actions";
 
 export const metadata = pageMetadata({
   title: "How Booking Works",
@@ -60,20 +58,24 @@ export default function HowToBookPage() {
           { name: "How Booking Works", path: "/how-to-book" },
         ])}
       />
+      <PageHero
+        title="How to book a charter bus"
+        lede="From first quote to final confirmation, the process is three steps — and the first one takes about two minutes."
+        image={{
+          src: "/fleet/mini-bus-exterior.webp",
+          alt: "Black mini bus parked on a sunny city street",
+        }}
+      >
+        <QuoteActions />
+      </PageHero>
       <Section>
         <Container>
-          <SectionHeading
-            as="h1"
-            title="How to book a charter bus"
-            lede="From first quote to final confirmation, the process is three steps — and the first one takes about two minutes."
-          />
-          <div className="mt-12">
-            <BookingSteps />
-          </div>
+          <SectionHeading title="Three steps, start to finish" className="mb-10" />
+          <BookingSteps />
         </Container>
       </Section>
       <Section className="bg-secondary">
-        <Container className="grid gap-10 lg:grid-cols-2">
+        <Container className="grid gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
             <SectionHeading
               title="What to have ready"
@@ -111,27 +113,9 @@ export default function HowToBookPage() {
           </div>
         </Container>
       </Section>
-      <Section>
-        <Container>
-          <SectionHeading
-            title="Prefer to talk it through?"
-            lede="Our team walks groups through the whole process every day — call and we'll plan it together."
-          />
-          <div className="mt-8 flex flex-wrap gap-4">
-            <Button asChild size="lg">
-              <Link href="/quote">Start My Quote</Link>
-            </Button>
-            <Button asChild size="lg" variant="outline">
-              <a href={`tel:${siteConfig.phone.tel}`}>
-                Call {siteConfig.phone.display}
-              </a>
-            </Button>
-          </div>
-        </Container>
-      </Section>
       <CtaBand
-        title="Ready when you are"
-        lede="Send the trip details and a coordinator will price it — free, no obligation."
+        title="Prefer to talk it through?"
+        lede="Call and we will plan the trip together, or send the details online. The quote is free, with no obligation."
       />
     </>
   );

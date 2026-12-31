@@ -1,6 +1,7 @@
 export type FleetImage = {
   src: string
   alt: string
+  position?: string
 }
 
 export type FleetFaq = {

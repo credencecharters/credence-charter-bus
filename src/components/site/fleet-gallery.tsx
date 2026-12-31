@@ -61,7 +61,6 @@ function FleetGallery({
         alt={images[0].alt}
         width={1600}
         height={height}
-        priority
         sizes={sizes}
         className={cn(frameClass, "rounded-xl ring-1 ring-foreground/10")}
       />
@@ -81,14 +80,13 @@ function FleetGallery({
           onScroll={handleScroll}
           className="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain rounded-xl ring-1 ring-foreground/10 scrollbar-none [&::-webkit-scrollbar]:hidden"
         >
-          {images.map((image, position) => (
+          {images.map((image) => (
             <Image
               key={image.src}
               src={image.src}
               alt={image.alt}
               width={1600}
               height={height}
-              priority={position === 0}
               sizes={sizes}
               className={cn(frameClass, "shrink-0 snap-center")}
             />

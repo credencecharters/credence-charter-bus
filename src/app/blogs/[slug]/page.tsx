@@ -23,8 +23,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Container } from "@/components/ui/container";
 import { InlineText } from "@/components/ui/inline-text";
 import { Section } from "@/components/ui/section";
-import { BackLink } from "@/components/site/back-link";
 import { CtaBand } from "@/components/site/cta-band";
+import { PageHero } from "@/components/site/page-hero";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -127,19 +127,17 @@ export default async function BlogPostPage({ params }: Props) {
           { name: post.title, path: `/blogs/${post.slug}` },
         ])}
       />
-      <Section>
-        <Container className="max-w-4xl">
-          <BackLink href="/blogs">All articles</BackLink>
-          <article className="mt-6">
-            <p className="text-base font-medium text-muted-foreground">
-              {formatBlogDate(post.date)} · {readingMinutes(post.body)} min read
-            </p>
-            <h1 className="mt-3 text-[2rem] leading-[1.08] sm:text-4xl lg:text-[3rem]">
-              {post.title}
-            </h1>
-            <p className="mt-4 text-lg text-muted-foreground">
-              By the {siteConfig.name} team
-            </p>
+      <PageHero
+        overlap
+        className="max-w-4xl"
+        trail={[{ label: "Blog", href: "/blogs" }]}
+        note={`${formatBlogDate(post.date)} · ${readingMinutes(post.body)} min read`}
+        title={post.title}
+        lede={`By the ${siteConfig.name} team`}
+      />
+      <Section className="flow-root pt-0 sm:pt-0 lg:pt-0">
+        <Container className="relative -mt-14 max-w-4xl lg:-mt-16">
+          <article>
             <Image
               src={post.heroImage.src}
               alt={post.heroImage.alt}
@@ -148,7 +146,7 @@ export default async function BlogPostPage({ params }: Props) {
               priority
               sizes="(min-width: 1024px) 56rem, 100vw"
               style={{ aspectRatio: framedAspect(post.heroImage, 1.4, 2) }}
-              className="mt-8 w-full rounded-xl bg-muted object-cover ring-1 ring-foreground/10"
+              className="w-full rounded-xl bg-muted object-cover ring-1 ring-foreground/10"
             />
             <div className="mt-4">
               {post.body.slice(0, breakAt).map((block, index) => (

@@ -5,8 +5,10 @@ import { touringVehicles } from "@/data/touring";
 import { breadcrumbJsonLd, itemListJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
-import { Section, SectionHeading } from "@/components/ui/section";
+import { Section } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
+import { PageHero } from "@/components/site/page-hero";
+import { QuoteActions } from "@/components/site/quote-actions";
 import {
   FleetVehicleCard,
   TouringVehicleCard,
@@ -86,13 +88,19 @@ export default function FleetPage() {
           ],
         )}
       />
+      <PageHero
+        title="Vehicles for every group size"
+        lede="Buses, vans, and cars with a licensed professional driver, plus sleeper coaches and RVs for life on tour. Every quote is itemized."
+        image={{
+          src: "/fleet/motor-coach-exterior.webp",
+          alt: "White motor coach parked beside a row of trees",
+          position: "0% 50%",
+        }}
+      >
+        <QuoteActions />
+      </PageHero>
       <Section>
         <Container>
-          <SectionHeading
-            as="h1"
-            title="Vehicles for every group size"
-            lede="Buses, vans, and cars with a licensed professional driver, plus sleeper coaches and RVs for life on tour. Every quote is itemized."
-          />
           <VehicleFilter groups={groups} />
           <div className="mt-16 rounded-xl bg-secondary p-6 sm:p-8">
             <p>

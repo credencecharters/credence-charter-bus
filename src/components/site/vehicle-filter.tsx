@@ -19,7 +19,7 @@ function VehicleFilter({
       <div
         role="group"
         aria-label="Show vehicles by type"
-        className="mt-8 flex flex-wrap gap-2 sm:mt-10 sm:gap-3"
+        className="flex flex-wrap gap-2 sm:gap-3"
       >
         {[EVERYTHING, ...groups.map((group) => group.title)].map((title) => (
           <button

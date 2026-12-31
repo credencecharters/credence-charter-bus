@@ -15,7 +15,7 @@ function BlogStateFilter({ activeSlug }: { activeSlug?: string }) {
   const totalPosts = states.reduce((total, state) => total + state.posts.length, 0)
 
   return (
-    <details className="group mt-8 rounded-xl bg-card ring-1 ring-border">
+    <details className="group rounded-xl bg-card ring-1 ring-border">
       <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-3 [&::-webkit-details-marker]:hidden">
         <span className="font-medium text-primary">
           {active ? `Showing ${active.name} guides` : "Browse guides by state"}
@@ -43,9 +43,9 @@ function BlogStateFilter({ activeSlug }: { activeSlug?: string }) {
             if (group.length === 0) return null
             return (
               <div key={region}>
-                <h3 className="text-lg">
+                <h2 className="text-lg">
                   {region}
-                </h3>
+                </h2>
                 <ul className="mt-2 flex flex-col">
                   {group.map((state) => {
                     const isActive = state.slug === activeSlug
