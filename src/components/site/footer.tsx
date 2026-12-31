@@ -2,6 +2,7 @@ import Link from "next/link"
 
 import { mainNav } from "@/config/nav"
 import { siteConfig } from "@/config/site"
+import { menus } from "@/data/menus"
 import { Container } from "@/components/ui/container"
 import { Logo } from "@/components/site/logo"
 import { NewsletterForm } from "@/components/site/newsletter-form"
@@ -17,18 +18,8 @@ const legalLinks = [
   { label: "Refund Policy", href: "/refund" },
 ]
 
-const childrenOf = (href: string) =>
-  mainNav.find((item) => item.href === href)?.children?.filter(
-    (child) => child.href.split("#")[0] !== href
-  ) ?? []
-
-/**
- * The header renders these only when a dropdown is open, so without them here
- * six of the nine vehicle pages plus /how-to-book, /drivers and /affiliates
- * have no crawlable link from any page.
- */
-const vehicleLinks = [...childrenOf("/fleet"), ...childrenOf("/touring")]
-const aboutLinks = childrenOf("/about")
+const vehicleLinks = [...menus["/fleet"].links, ...menus["/touring"].links]
+const aboutLinks = menus["/about"].links
 
 function Footer() {
   return (

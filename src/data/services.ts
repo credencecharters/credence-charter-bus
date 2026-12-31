@@ -1,6 +1,7 @@
 export type Service = {
   slug: string
   name: string
+  note: string
   seoTitle: string
   short: string
   image: { src: string; alt: string }
@@ -13,6 +14,7 @@ export const services: Service[] = [
   {
     slug: "corporate-travel",
     name: "Corporate Travel",
+    note: "Offsites and conferences",
     seoTitle: "Corporate Bus Rental & Employee Shuttle Service",
     short:
       "Shuttles, offsites, and conference transport that keep your team moving on schedule.",
@@ -35,6 +37,7 @@ export const services: Service[] = [
   {
     slug: "event-transportation",
     name: "Event Transportation",
+    note: "Concerts and reunions",
     seoTitle: "Event Transportation & Shuttle Bus Service",
     short:
       "Concerts, festivals, reunions, and big days — everyone arrives together, parking solved.",
@@ -57,6 +60,7 @@ export const services: Service[] = [
   {
     slug: "airport-transfers",
     name: "Airport Transfers",
+    note: "Group pickups and drop-offs",
     seoTitle: "Airport Shuttle Service & Group Airport Transfers",
     short:
       "Group airport pickups and drop-offs with flight tracking and meet-and-greet service.",
@@ -79,6 +83,7 @@ export const services: Service[] = [
   {
     slug: "sports-team-travel",
     name: "Sports Team Travel",
+    note: "Players, staff, and gear",
     seoTitle: "Sports Team Transportation & Team Bus Rental",
     short:
       "Team, gear, and staff to the venue on time — game days, tournaments, and full seasons.",
@@ -101,6 +106,7 @@ export const services: Service[] = [
   {
     slug: "wedding-transportation",
     name: "Wedding & Group Celebrations",
+    note: "Guests and wedding parties",
     seoTitle: "Wedding Transportation & Wedding Shuttle Service",
     short:
       "Guest shuttles, wedding-party limos, and send-offs — timed to the minute on the big day.",
@@ -123,6 +129,7 @@ export const services: Service[] = [
   {
     slug: "city-tours",
     name: "City Tours",
+    note: "Sightseeing with a driver",
     seoTitle: "City Tours, Sightseeing & Tour Bus Rental",
     short:
       "Sightseeing charters with a driver who knows the route — hop between landmarks without hunting for parking.",
@@ -145,6 +152,7 @@ export const services: Service[] = [
   {
     slug: "long-distance-charter",
     name: "Long-Distance Charter",
+    note: "Interstate and cross-country",
     seoTitle: "Long-Distance & Interstate Charter Bus Service",
     short:
       "Interstate and cross-country trips with rested drivers, planned stops, and a coach built for the miles.",
@@ -167,6 +175,7 @@ export const services: Service[] = [
   {
     slug: "school-trips",
     name: "School Trips",
+    note: "Field trips and campus visits",
     seoTitle: "School Bus Rental for Field Trips & Student Travel",
     short:
       "Field trips, campus visits, and activity travel with safety-first drivers and clear pricing.",

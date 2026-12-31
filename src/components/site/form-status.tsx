@@ -15,10 +15,17 @@ function FormSuccessCard({
   heading: string
   children: React.ReactNode
 }) {
+  const cardRef = React.useRef<HTMLDivElement>(null)
+
+  React.useEffect(() => {
+    cardRef.current?.scrollIntoView({ block: "nearest" })
+  }, [])
+
   return (
     <div
+      ref={cardRef}
       role="status"
-      className="rounded-xl bg-card p-8 ring-1 ring-border"
+      className="scroll-mt-32 scroll-mb-24 rounded-xl bg-card p-8 ring-1 ring-border"
     >
       <Heading className="text-2xl font-semibold">
         {heading}

@@ -97,27 +97,14 @@ export function toQuoteRequest(payload: unknown): QuoteRequest {
 const datePattern = /^\d{4}-\d{2}-\d{2}$/
 const timePattern = /^\d{2}:\d{2}$/
 
+/**
+ * The checks run in the order the fields appear on /quote, because the form
+ * moves focus to the first error in this object.
+ */
 export function validateQuote(data: QuoteRequest): QuoteFieldErrors {
   const errors: QuoteFieldErrors = {}
-  if (data.name.length < 2) {
-    errors.name = "Enter your name so we know who to address the quote to."
-  }
-  if (data.phone.replace(/\D/g, "").length < 7) {
-    errors.phone = "Enter the phone number we should call about your trip."
-  }
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
-    errors.email = "Enter a valid email address for your written quote."
-  }
   if (!tripTypes.some((option) => option.value === data.tripType)) {
     errors.tripType = "Choose whether the trip is one-way, round-trip, or longer."
-  }
-  const passengerCount = Number(data.passengers)
-  if (
-    !data.passengers ||
-    !Number.isInteger(passengerCount) ||
-    passengerCount < 1
-  ) {
-    errors.passengers = "Enter how many people are traveling."
   }
   if (!data.pickupLocation) {
     errors.pickupLocation = "Enter the city or address where the trip starts."
@@ -128,17 +115,11 @@ export function validateQuote(data: QuoteRequest): QuoteFieldErrors {
   if (!datePattern.test(data.departureDate)) {
     errors.departureDate = "Choose your departure date."
   }
-
-  const wantsReturn = needsReturnLeg(data.tripType)
   if (!timePattern.test(data.departureTime)) {
     errors.departureTime = "Choose the time the group should be picked up."
   }
-  if (wantsReturn && !timePattern.test(data.returnTime)) {
-    errors.returnTime = "Choose the time the group heads back."
-  }
-  if (data.tripType === "other" && data.notes.length < 10) {
-    errors.notes = "Describe the trip so we can price it accurately."
-  }
+
+  const wantsReturn = needsReturnLeg(data.tripType)
   if (data.returnDate && !datePattern.test(data.returnDate)) {
     errors.returnDate = "Choose a valid return date."
   } else if (wantsReturn && !data.returnDate) {
@@ -149,6 +130,30 @@ export function validateQuote(data: QuoteRequest): QuoteFieldErrors {
     data.returnDate < data.departureDate
   ) {
     errors.returnDate = "The return date can't be before the departure date."
+  }
+  if (wantsReturn && !timePattern.test(data.returnTime)) {
+    errors.returnTime = "Choose the time the group heads back."
+  }
+
+  const passengerCount = Number(data.passengers)
+  if (
+    !data.passengers ||
+    !Number.isInteger(passengerCount) ||
+    passengerCount < 1
+  ) {
+    errors.passengers = "Enter how many people are traveling."
+  }
+  if (data.tripType === "other" && data.notes.length < 10) {
+    errors.notes = "Describe the trip so we can price it accurately."
+  }
+  if (data.name.length < 2) {
+    errors.name = "Enter your name so we know who to address the quote to."
+  }
+  if (data.phone.replace(/\D/g, "").length < 7) {
+    errors.phone = "Enter the phone number we should call about your trip."
+  }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
+    errors.email = "Enter a valid email address for your written quote."
   }
   return errors
 }
