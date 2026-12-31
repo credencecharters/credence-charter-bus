@@ -1,3 +1,4 @@
+import { scenery } from "@/data/scenery";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { Button } from "@/components/ui/button";
@@ -87,10 +88,7 @@ export default function DriversPage() {
       <PageHero
         title="Drive with Credence"
         lede="Our drivers are the reason groups come back. If you take pride in a safe, on-time, friendly trip, we'd like to meet you."
-        image={{
-          src: "/fleet/charter-bus-exterior.webp",
-          alt: "White charter bus parked in front of palm trees",
-        }}
+        image={scenery.bigSurBridge}
       >
         <Button asChild size="lg" variant="light">
           <a href="#apply">Apply to drive</a>

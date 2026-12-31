@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 import { mainNav } from "@/config/nav";
+import { scenery } from "@/data/scenery";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { PageHero } from "@/components/site/page-hero";
@@ -13,11 +14,7 @@ export default function NotFound() {
       <PageHero
         title="We can't find that page"
         lede="The address may be wrong, or the page may have moved. One of these links should help."
-        image={{
-          src: "/fleet/motor-coach-exterior.webp",
-          alt: "White motor coach parked beside a row of trees",
-          position: "0% 60%",
-        }}
+        image={scenery.bigSurBridge}
       >
         <QuoteActions />
       </PageHero>

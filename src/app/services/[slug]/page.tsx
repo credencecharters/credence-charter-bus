@@ -63,7 +63,7 @@ export default async function ServicePage({ params }: Props) {
         trail={[{ label: "Services", href: "/services" }]}
         title={service.name}
         lede={service.short}
-        image={service.image}
+        image={service.scene}
       >
         <QuoteActions />
       </PageHero>

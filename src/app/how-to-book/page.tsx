@@ -1,3 +1,4 @@
+import { scenery } from "@/data/scenery";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { CheckList } from "@/components/ui/check-list";
@@ -61,10 +62,7 @@ export default function HowToBookPage() {
       <PageHero
         title="How to book a charter bus"
         lede="From first quote to final confirmation, the process is three steps — and the first one takes about two minutes."
-        image={{
-          src: "/fleet/mini-bus-exterior.webp",
-          alt: "Black mini bus parked on a sunny city street",
-        }}
+        image={scenery.redRockCanyon}
       >
         <QuoteActions />
       </PageHero>

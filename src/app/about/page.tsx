@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 import { siteConfig } from "@/config/site";
+import { scenery } from "@/data/scenery";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
@@ -54,11 +55,7 @@ export default function AboutPage() {
       <PageHero
         title="Group travel, done the dependable way"
         lede={`${siteConfig.name} arranges charter buses, mini buses, and vans for groups across all 50 states.`}
-        image={{
-          src: "/services/team-boarding-motor-coach.webp",
-          alt: "Baseball players boarding a white motor coach beside a ballpark",
-          position: "90% 50%",
-        }}
+        image={scenery.mountainLake}
       >
         <QuoteActions />
       </PageHero>

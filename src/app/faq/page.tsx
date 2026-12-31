@@ -1,4 +1,5 @@
 import { faqCategories, faqItems } from "@/data/faq";
+import { scenery } from "@/data/scenery";
 import { breadcrumbJsonLd, faqJsonLd, JsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
@@ -33,10 +34,7 @@ export default function FaqPage() {
       <PageHero
         title="Answers before you ask"
         lede="Everything is written out below — no clicking to reveal. If your question isn't here, call us and a person will answer."
-        image={{
-          src: "/fleet/charter-bus-interior.webp",
-          alt: "Motor coach cabin with black leather high-back seats",
-        }}
+        image={scenery.lighthouse}
       >
         <QuoteActions />
       </PageHero>

@@ -1,5 +1,6 @@
 import { siteConfig } from "@/config/site"
 import { customerReviews } from "@/data/reviews"
+import { scenery } from "@/data/scenery"
 import {
   breadcrumbJsonLd,
   JsonLd,
@@ -78,10 +79,7 @@ export default function ReviewsPage() {
       <PageHero
         title="Experiences from groups we’ve helped"
         lede="See what customers say about booking charter buses for short-notice travel, ADA accommodations, weddings, company events, airport transfers, and group trips across the country."
-        image={{
-          src: "/services/colleagues-boarding-mini-bus.webp",
-          alt: "Colleagues boarding a black mini bus outside an office building",
-        }}
+        image={scenery.tropicalBeach}
       >
         <QuoteActions />
       </PageHero>

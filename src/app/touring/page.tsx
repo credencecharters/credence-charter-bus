@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { touringQuoteLink } from "@/config/nav";
+import { scenery } from "@/data/scenery";
 import {
   touringBookingOptions,
   touringFaqs,
@@ -96,10 +97,7 @@ export default function TouringPage() {
       <PageHero
         title="Tour buses for artists, bands, and crews"
         lede="Coaches you can sleep in, RVs for small crews, and trailers for the gear. Tell us the dates and we will plan the vehicles."
-        image={{
-          src: "/touring/entertainer-coach-exterior.webp",
-          alt: "Dark gray entertainer coach parked under a cloudy sky",
-        }}
+        image={scenery.musicCity}
       >
         <QuoteActions>
           <Button asChild size="lg" variant="light">

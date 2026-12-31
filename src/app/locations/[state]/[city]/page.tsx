@@ -14,6 +14,7 @@ import {
   nearbyCities,
   topCities,
 } from "@/data/locations";
+import { scenery } from "@/data/scenery";
 import { services } from "@/data/services";
 import { breadcrumbJsonLd, faqJsonLd, JsonLd, organizationId } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
@@ -180,10 +181,7 @@ export default async function CityPage({ params }: Props) {
           { label: state.name, href: `/locations/${state.slug}` },
         ]}
         title={`Charter Bus in ${city.name}, ${state.abbr}`}
-        image={{
-          src: "/fleet/coach-bus-exterior.webp",
-          alt: "White coach bus parked beside a light gray wall",
-        }}
+        image={scenery.friendsAtSunset}
       >
         <QuoteActions />
       </PageHero>

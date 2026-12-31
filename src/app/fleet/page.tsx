@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { fleetCategories } from "@/data/fleet";
+import { scenery } from "@/data/scenery";
 import { touringVehicles } from "@/data/touring";
 import { breadcrumbJsonLd, itemListJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
@@ -91,11 +92,7 @@ export default function FleetPage() {
       <PageHero
         title="Vehicles for every group size"
         lede="Buses, vans, and cars with a licensed professional driver, plus sleeper coaches and RVs for life on tour. Every quote is itemized."
-        image={{
-          src: "/fleet/motor-coach-exterior.webp",
-          alt: "White motor coach parked beside a row of trees",
-          position: "0% 50%",
-        }}
+        image={scenery.coastHighway}
       >
         <QuoteActions />
       </PageHero>

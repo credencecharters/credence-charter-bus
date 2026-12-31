@@ -1,4 +1,5 @@
 import type { FleetFaq, FleetImage } from "@/data/fleet"
+import { scenery } from "@/data/scenery"
 
 export type TouringOption = {
   title: string
@@ -14,6 +15,7 @@ export type TouringVehicle = {
   capacity: string
   short: string
   featured: boolean
+  scene: FleetImage
   images: FleetImage[]
   detailImages?: FleetImage[]
   specs: { label: string; value: string }[]
@@ -38,6 +40,7 @@ export const touringVehicles: TouringVehicle[] = [
     short:
       "A sleeper coach for bands, artists, and touring crews. Everyone has a bunk, and the miles to the next city pass overnight.",
     featured: true,
+    scene: scenery.concertStage,
     images: [
       {
         src: "/touring/entertainer-coach-silver.webp",
@@ -163,6 +166,7 @@ export const touringVehicles: TouringVehicle[] = [
     short:
       "A premium coach with a private bedroom at the rear, for headline artists, VIP guests, and small touring parties.",
     featured: true,
+    scene: scenery.riverCity,
     images: [
       {
         src: "/touring/star-coach-exterior.webp",
@@ -284,6 +288,7 @@ export const touringVehicles: TouringVehicle[] = [
     short:
       "Class A, B, and C motorhomes for artists, small crews, families, and production staff who want to sleep, cook, and travel in one vehicle.",
     featured: false,
+    scene: scenery.woodedRidges,
     images: [
       {
         src: "/touring/touring-rv-exterior.webp",
@@ -407,6 +412,7 @@ export const touringVehicles: TouringVehicle[] = [
     short:
       "Enclosed trailers for instruments, backline, and merchandise. Rent one alone or with a coach or RV. For cargo only, never for passengers.",
     featured: false,
+    scene: scenery.riverRoad,
     images: [
       {
         src: "/touring/trailer-7x14-blue.webp",

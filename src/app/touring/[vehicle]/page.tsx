@@ -46,7 +46,6 @@ export default async function TouringVehiclePage({ params }: Props) {
   if (!vehicle) notFound();
 
   const { about, checks, detailImages, images, options, related } = vehicle;
-  const [exterior, ...gallery] = images;
   const path = `/touring/${vehicle.slug}`;
 
   return (
@@ -63,7 +62,7 @@ export default async function TouringVehiclePage({ params }: Props) {
           name: `${vehicle.vehicleName} Rental`,
           description: vehicle.short,
           path,
-          image: `${siteConfig.url}${exterior.src}`,
+          image: `${siteConfig.url}${images[0].src}`,
         })}
       />
 
@@ -72,7 +71,7 @@ export default async function TouringVehiclePage({ params }: Props) {
         note={vehicle.capacity}
         title={vehicle.name}
         lede={vehicle.short}
-        image={exterior}
+        image={vehicle.scene}
       >
         <QuoteActions>
           <Button asChild size="lg" variant="light">
@@ -83,15 +82,13 @@ export default async function TouringVehiclePage({ params }: Props) {
 
       <Section>
         <Container className="grid gap-10 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)] lg:gap-14">
-          <div className="flex flex-col gap-10">
-            {gallery.length > 0 ? (
-              <FleetGallery
-                images={gallery}
-                label={vehicle.name}
-                frame="standard"
-                sizes="(min-width: 1024px) 65vw, 100vw"
-              />
-            ) : null}
+          <div className="flex min-w-0 flex-col gap-10">
+            <FleetGallery
+              images={images}
+              label={vehicle.name}
+              frame="standard"
+              sizes="(min-width: 1024px) 65vw, 100vw"
+            />
             <div>
               <SectionHeading title={about.title} />
               {about.paragraphs.map((paragraph) => (

@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import { citiesOfStateAlphabetical, states, statesByRegion } from "@/data/locations";
 import { networkSummary } from "@/data/network";
+import { scenery } from "@/data/scenery";
 import { breadcrumbJsonLd, itemListJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { Card, CardContent } from "@/components/ui/card";
@@ -51,11 +52,7 @@ export default function LocationsPage() {
         lede={`Our ${networkSummary.hubs} operations hubs are drawn from the ${networkSummary.cities.toLocaleString(
           "en-US"
         )} cities we serve, grouped so that every region has coverage close by. Wherever your group starts, there is a hub within reach.`}
-        image={{
-          src: "/fleet/motor-coach-exterior.webp",
-          alt: "White motor coach parked beside a row of trees",
-          position: "0% 50%",
-        }}
+        image={scenery.mountRushmoreFlags}
       >
         <QuoteActions />
       </PageHero>

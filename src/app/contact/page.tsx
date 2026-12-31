@@ -1,6 +1,7 @@
 import { type LucideIcon, Mail, MapPin, Phone } from "lucide-react";
 
 import { siteConfig } from "@/config/site";
+import { scenery } from "@/data/scenery";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { ContactForm } from "@/components/site/contact-form";
@@ -58,10 +59,7 @@ export default function ContactPage() {
       <PageHero
         title="Talk to a real person"
         lede="Our dispatch line answers 24/7. For trip planning, the fastest route to a price is a quote request — we usually respond the same day."
-        image={{
-          src: "/services/colleagues-boarding-mini-bus.webp",
-          alt: "Colleagues boarding a black mini bus outside an office building",
-        }}
+        image={scenery.islandHarbor}
       >
         <QuoteActions />
       </PageHero>

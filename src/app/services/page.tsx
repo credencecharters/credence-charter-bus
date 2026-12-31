@@ -1,3 +1,4 @@
+import { scenery } from "@/data/scenery";
 import { services } from "@/data/services";
 import { breadcrumbJsonLd, itemListJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
@@ -42,10 +43,7 @@ export default function ServicesPage() {
       <PageHero
         title="Group transportation, handled end to end"
         lede="Whatever brings your group together, we plan the route, assign the right vehicle, and stay reachable from first pickup to final drop-off."
-        image={{
-          src: "/fleet/charter-bus-exterior.webp",
-          alt: "White charter bus parked in front of palm trees",
-        }}
+        image={scenery.riverGorge}
       >
         <QuoteActions />
       </PageHero>

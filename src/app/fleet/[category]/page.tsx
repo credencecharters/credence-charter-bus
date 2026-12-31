@@ -85,7 +85,7 @@ export default async function FleetCategoryPage({ params }: Props) {
         note={category.capacity}
         title={category.name}
         lede={category.short}
-        image={category.images.exterior}
+        image={category.scene}
       >
         <QuoteActions>
           <VehicleQuoteLink
@@ -101,6 +101,7 @@ export default async function FleetCategoryPage({ params }: Props) {
           <div>
             <FleetGallery
               images={[
+                category.images.exterior,
                 category.images.interior,
                 ...(category.images.extra ?? []),
               ]}

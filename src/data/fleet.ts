@@ -1,3 +1,5 @@
+import { scenery } from "@/data/scenery"
+
 export type FleetImage = {
   src: string
   alt: string
@@ -45,6 +47,7 @@ export type FleetCategory = {
     interior: FleetImage
     extra?: FleetImage[]
   }
+  scene: FleetImage
   featured: boolean
   seo?: FleetSeo
 }
@@ -104,6 +107,7 @@ export const fleetCategories: FleetCategory[] = [
         },
       ],
     },
+    scene: scenery.craterLake,
     featured: true,
     seo: {
       onBoard: [
@@ -361,6 +365,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Coach bus interior with reclining seats",
       },
     },
+    scene: scenery.rockyHarbor,
     featured: false,
     seo: {
       onBoard: [
@@ -607,6 +612,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Mini bus interior with comfortable forward-facing seats",
       },
     },
+    scene: scenery.lakeshoreCliffs,
     featured: true,
     seo: {
       onBoard: [
@@ -856,6 +862,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Sprinter van interior with executive seating",
       },
     },
+    scene: scenery.graniteValley,
     featured: true,
     seo: {
       onBoard: [
@@ -1094,6 +1101,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "School bus interior with bench seating",
       },
     },
+    scene: scenery.gettysburg,
     featured: false,
     seo: {
       onBoard: [
@@ -1329,6 +1337,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Party bus interior with wraparound seating and accent lighting",
       },
     },
+    scene: scenery.desertCity,
     featured: false,
     seo: {
       onBoard: [
@@ -1556,6 +1565,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Stretch limousine interior with leather seating and bar",
       },
     },
+    scene: scenery.riverboatSkyline,
     featured: false,
     seo: {
       onBoard: [
@@ -1783,6 +1793,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Luxury SUV interior with leather seating",
       },
     },
+    scene: scenery.desertRoad,
     featured: false,
     seo: {
       onBoard: [
@@ -2010,6 +2021,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Executive sedan interior with leather seats",
       },
     },
+    scene: scenery.philadelphiaSkyline,
     featured: false,
     seo: {
       onBoard: [

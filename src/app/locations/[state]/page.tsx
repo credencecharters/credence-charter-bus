@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 import { citiesOfState, getState, locationsBuildConfig, states } from "@/data/locations";
+import { scenery } from "@/data/scenery";
 import { breadcrumbJsonLd, itemListJsonLd, JsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
@@ -63,10 +64,7 @@ export default async function StatePage({ params }: Props) {
         trail={[{ label: "Locations", href: "/locations" }]}
         title={`Charter Bus Rental in ${state.name}`}
         lede={`From city shuttles to statewide tours, we pair ${state.name} groups with the right vehicle and a licensed professional driver. Pick your city below for local details.`}
-        image={{
-          src: "/fleet/charter-bus-exterior.webp",
-          alt: "White charter bus parked in front of palm trees",
-        }}
+        image={scenery.woodedHighway}
       >
         <QuoteActions />
       </PageHero>

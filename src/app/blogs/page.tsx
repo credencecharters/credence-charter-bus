@@ -1,4 +1,5 @@
 import { blogPage, blogPageCount } from "@/data/blogs";
+import { scenery } from "@/data/scenery";
 import { blogJsonLd, breadcrumbJsonLd, itemListJsonLd, JsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
@@ -35,11 +36,7 @@ export default function BlogsPage() {
       <PageHero
         title="Planning help, straight answers"
         lede="Destination guides and booking advice written by the people who plan these trips every day — no filler, no jargon, just what works."
-        image={{
-          src: "/hero/big-sur-bixby-bridge.webp",
-          alt: "Bixby Creek Bridge on the Big Sur coast in California",
-          position: "30% 50%",
-        }}
+        image={scenery.alpineTown}
       />
       <Section>
         <Container>
