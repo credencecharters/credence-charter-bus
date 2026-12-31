@@ -40,6 +40,10 @@ export const touringVehicles: TouringVehicle[] = [
     featured: true,
     images: [
       {
+        src: "/touring/entertainer-coach-silver.webp",
+        alt: "Silver entertainer coach seen from the front",
+      },
+      {
         src: "/touring/entertainer-coach-exterior.webp",
         alt: "Dark gray entertainer coach parked under a cloudy sky",
       },
@@ -58,10 +62,6 @@ export const touringVehicles: TouringVehicle[] = [
       {
         src: "/touring/entertainer-coach-rear-lounge.webp",
         alt: "Rear lounge of an entertainer coach with a wraparound leather sofa",
-      },
-      {
-        src: "/touring/entertainer-coach-silver.webp",
-        alt: "Silver entertainer coach seen from the front",
       },
     ],
     specs: [

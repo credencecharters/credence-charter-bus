@@ -91,7 +91,7 @@ export default function AboutPage() {
           <div className="mt-10 grid gap-10 lg:grid-cols-3">
             {values.map((value) => (
               <div key={value.title}>
-                <h3 className="text-xl text-primary">
+                <h3 className="text-xl">
                   {value.title}
                 </h3>
                 <p className="mt-3 text-muted-foreground">{value.body}</p>

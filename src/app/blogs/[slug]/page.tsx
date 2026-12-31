@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 function BlockRenderer({ block }: { block: BlogBlock }) {
   switch (block.type) {
     case "h2":
-      return <h2 className="mt-10 text-2xl text-primary">{block.text}</h2>;
+      return <h2 className="mt-10 text-2xl">{block.text}</h2>;
     case "ul":
       return (
         <BulletList
@@ -134,7 +134,7 @@ export default async function BlogPostPage({ params }: Props) {
             <p className="text-base font-medium text-muted-foreground">
               {formatBlogDate(post.date)} · {readingMinutes(post.body)} min read
             </p>
-            <h1 className="mt-3 text-[2rem] leading-[1.08] text-primary sm:text-4xl lg:text-[2.75rem]">
+            <h1 className="mt-3 text-[2rem] leading-[1.08] sm:text-4xl lg:text-[3rem]">
               {post.title}
             </h1>
             <p className="mt-4 text-lg text-muted-foreground">
@@ -173,7 +173,7 @@ export default async function BlogPostPage({ params }: Props) {
             </div>
           </article>
           <aside className="mt-12 rounded-xl bg-secondary p-6">
-            <h2 className="text-xl text-primary">
+            <h2 className="text-xl">
               Plan this trip
             </h2>
             <ul className="mt-3 flex flex-col gap-1">
@@ -191,7 +191,7 @@ export default async function BlogPostPage({ params }: Props) {
           </aside>
           {related.length > 0 && (
             <div className="mt-12">
-              <h2 className="text-2xl text-primary">
+              <h2 className="text-2xl">
                 Keep reading
               </h2>
               <ul className="mt-6 grid gap-6 sm:grid-cols-2">
@@ -205,7 +205,7 @@ export default async function BlogPostPage({ params }: Props) {
                         <p className="text-sm text-muted-foreground">
                           {formatBlogDate(entry.date)}
                         </p>
-                        <h3 className="mt-2 text-lg text-primary">
+                        <h3 className="mt-2 text-lg">
                           <Link
                             href={`/blogs/${entry.slug}`}
                             className="after:absolute after:inset-0 group-hover/card:underline"

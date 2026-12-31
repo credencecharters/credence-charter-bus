@@ -15,7 +15,7 @@ function SpecCard({
   return (
     <Card>
       <CardContent>
-        <h2 className="text-xl text-primary">{title}</h2>
+        <h2 className="text-xl">{title}</h2>
         <dl className="mt-4 divide-y divide-border">
           {rows.map((row) => (
             <div

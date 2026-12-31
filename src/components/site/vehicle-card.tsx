@@ -40,7 +40,7 @@ function VehicleCard({
           fill
           loading={eager ? "eager" : "lazy"}
           sizes="(min-width: 768px) 50vw, 100vw"
-          className="object-cover transition-transform duration-200 group-hover/vehicle:scale-[1.03]"
+          className="object-cover transition-transform duration-700 ease-settle group-hover/vehicle:scale-[1.03]"
         />
       </Link>
       <div className="flex flex-1 flex-col p-5 sm:p-6">

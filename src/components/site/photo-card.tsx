@@ -37,7 +37,7 @@ function PhotoCard({
           alt={image.alt}
           fill
           sizes={sizes}
-          className="object-cover transition-transform duration-200 group-hover/photo:scale-[1.03]"
+          className="object-cover transition-transform duration-700 ease-settle group-hover/photo:scale-[1.03]"
         />
       </div>
       <div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">

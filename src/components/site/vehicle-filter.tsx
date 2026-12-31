@@ -27,7 +27,7 @@ function VehicleFilter({
             type="button"
             aria-pressed={title === active}
             onClick={() => setActive(title)}
-            className="min-h-11 rounded-full border border-input bg-card px-3.5 text-sm font-medium text-foreground sm:px-5 sm:text-base transition-colors duration-150 hover:border-primary hover:text-primary focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground"
+            className="min-h-11 rounded-md border border-input bg-card px-3.5 text-sm font-medium text-foreground sm:px-5 sm:text-base transition-colors duration-150 hover:border-primary hover:text-primary focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground"
           >
             {title}
           </button>

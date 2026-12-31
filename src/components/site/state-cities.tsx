@@ -28,7 +28,7 @@ function StateCities({ state, page }: { state: StateEntry; page: number }) {
 
   return (
     <>
-      <h2 className="mt-10 text-2xl text-primary">
+      <h2 className="mt-10 text-2xl">
         Cities we serve in {state.name}
       </h2>
       <p className="mt-3 text-muted-foreground">

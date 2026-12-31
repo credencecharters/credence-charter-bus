@@ -112,7 +112,7 @@ export default async function TouringVehiclePage({ params }: Props) {
                 {related.label}
               </Link>
             </p>
-            <h3 className="mt-10 text-2xl text-primary">Ideal for</h3>
+            <h3 className="mt-10 text-2xl">Ideal for</h3>
             <BulletList
               items={vehicle.idealFor.map((use) => ({
                 key: use,
@@ -123,7 +123,7 @@ export default async function TouringVehiclePage({ params }: Props) {
           <div className="divide-y divide-border self-start rounded-xl bg-card px-6 ring-1 ring-border sm:px-8">
             {vehicle.uses.map((use) => (
               <div key={use.title} className="py-7">
-                <h3 className="text-xl text-primary">{use.title}</h3>
+                <h3 className="text-xl">{use.title}</h3>
                 <p className="mt-2 text-muted-foreground">{use.body}</p>
               </div>
             ))}
@@ -142,7 +142,7 @@ export default async function TouringVehiclePage({ params }: Props) {
           >
             {vehicle.equipment.map((group) => (
               <div key={group.title}>
-                <h3 className="text-xl text-primary">{group.title}</h3>
+                <h3 className="text-xl">{group.title}</h3>
                 <CheckList
                   items={group.items}
                   className="mt-5 flex flex-col gap-3"
@@ -202,7 +202,7 @@ export default async function TouringVehiclePage({ params }: Props) {
                     />
                   ) : null}
                   <div className="p-6">
-                    <h3 className="text-xl text-primary">{option.title}</h3>
+                    <h3 className="text-xl">{option.title}</h3>
                     {option.capacity ? (
                       <p className="mt-1 font-semibold">{option.capacity}</p>
                     ) : null}
@@ -213,7 +213,7 @@ export default async function TouringVehiclePage({ params }: Props) {
             </ul>
             {checks ? (
               <>
-                <h3 className="mt-14 text-2xl text-primary">{checks.title}</h3>
+                <h3 className="mt-14 text-2xl">{checks.title}</h3>
                 <CheckList
                   items={checks.items}
                   className="mt-6 grid gap-x-10 gap-y-4 md:grid-cols-2"

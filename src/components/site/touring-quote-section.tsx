@@ -28,7 +28,7 @@ function TouringQuoteSection({
             title="Request a touring quote"
             lede="Only your name, phone number, and email are required. Fill in what you know and we will ask about the rest."
           />
-          <h3 className="mt-8 text-xl text-primary">Helpful to have ready</h3>
+          <h3 className="mt-8 text-xl">Helpful to have ready</h3>
           <CheckList
             items={touringPrep}
             className="mt-4 flex flex-col gap-3"

@@ -43,7 +43,7 @@ function BlogStateFilter({ activeSlug }: { activeSlug?: string }) {
             if (group.length === 0) return null
             return (
               <div key={region}>
-                <h3 className="text-lg text-primary">
+                <h3 className="text-lg">
                   {region}
                 </h3>
                 <ul className="mt-2 flex flex-col">

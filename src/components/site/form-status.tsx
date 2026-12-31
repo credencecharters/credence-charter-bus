@@ -20,7 +20,7 @@ function FormSuccessCard({
       role="status"
       className="rounded-xl bg-card p-8 ring-1 ring-border"
     >
-      <Heading className="text-2xl font-semibold text-primary">
+      <Heading className="text-2xl font-semibold">
         {heading}
       </Heading>
       {children}

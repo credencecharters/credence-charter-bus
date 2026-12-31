@@ -99,14 +99,14 @@ export default async function FleetCategoryPage({ params }: Props) {
           <div className="mt-10 grid gap-10 lg:grid-cols-3">
             <div className="lg:col-span-2">
               <p className="text-lg">{category.description}</p>
-              <h2 className="mt-10 text-2xl text-primary">
+              <h2 className="mt-10 text-2xl">
                 On-board amenities
               </h2>
               <CheckList
                 items={category.amenities}
                 className="mt-4 grid gap-3 sm:grid-cols-2"
               />
-              <h2 className="mt-10 text-2xl text-primary">
+              <h2 className="mt-10 text-2xl">
                 Ideal for
               </h2>
               <BulletList
@@ -138,7 +138,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                 />
                 <Card>
                   <CardContent className="flex h-full flex-col">
-                    <h3 className="text-xl text-primary">
+                    <h3 className="text-xl">
                       Booking with Credence
                     </h3>
                     <p className="mt-3 text-muted-foreground">
@@ -220,7 +220,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                     key={use.title}
                     className="rounded-xl border border-border p-6"
                   >
-                    <h3 className="text-xl text-primary">
+                    <h3 className="text-xl">
                       {use.title}
                     </h3>
                     <p className="mt-3 text-muted-foreground">{use.body}</p>
@@ -242,7 +242,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                     key={item.title}
                     className="rounded-xl bg-card p-6 ring-1 ring-border"
                   >
-                    <h3 className="text-xl text-primary">
+                    <h3 className="text-xl">
                       {item.title}
                     </h3>
                     <p className="mt-3 text-muted-foreground">{item.body}</p>
@@ -266,7 +266,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                   </li>
                 ))}
               </ul>
-              <h3 className="mt-12 text-2xl text-primary">
+              <h3 className="mt-12 text-2xl">
                 Nationwide {category.vehicleName} service
               </h3>
               <div className="mt-4 grid max-w-5xl gap-4 lg:grid-cols-2">
@@ -309,7 +309,7 @@ export default async function FleetCategoryPage({ params }: Props) {
                   Compare every vehicle in our fleet
                 </Link>
               </p>
-              <h3 className="mt-12 text-2xl text-primary">
+              <h3 className="mt-12 text-2xl">
                 Planning your rental
               </h3>
               <BulletList

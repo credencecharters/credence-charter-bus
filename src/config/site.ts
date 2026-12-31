@@ -26,12 +26,12 @@ export const siteConfig = {
   },
   hero: {
     image: {
-      src: "/hero/blue-ridge-parkway.webp",
-      alt: "White charter bus crossing the Linn Cove Viaduct on the Blue Ridge Parkway",
+      src: "/touring/entertainer-coach-exterior.webp",
+      alt: "Dark gray coach parked under a cloudy sky",
     },
     headline: "See the country together.",
     subheadline:
-      "Charter buses and coaches for school groups, teams, churches, companies, and weddings, in all 50 states.",
+      "Motor coaches, sleeper coaches, and vans for schools, teams, churches, companies, weddings, and tours, in all 50 states.",
   },
   stats: {
     visible: false,

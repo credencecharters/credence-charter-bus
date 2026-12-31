@@ -1,6 +1,8 @@
 import { siteConfig } from "@/config/site";
 import { JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
+import { services } from "@/data/services";
+import { CabinsSection } from "@/components/site/cabins-section";
 import { CtaBand } from "@/components/site/cta-band";
 import { DestinationGuidesSection } from "@/components/site/destination-guides-section";
 import { Hero } from "@/components/site/hero";
@@ -30,9 +32,16 @@ export default function Home() {
         })}
       />
       <Hero />
+      <CabinsSection />
       <StatsBand />
       <HomeCoachesSection />
-      <ServicesPanel />
+      <ServicesPanel
+        services={services.map(({ slug, name, image }) => ({
+          slug,
+          name,
+          image,
+        }))}
+      />
       <DestinationGuidesSection />
       <HowItWorksSection className="pt-0 sm:pt-0 lg:pt-0" />
       <ReviewsSection />

@@ -1,49 +1,77 @@
+"use client"
+
+import * as React from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
-import { getService, services } from "@/data/services"
+import { cn } from "@/lib/utils"
+import { Container } from "@/components/ui/container"
 
-const panelImage = getService("sports-team-travel")?.image
+const FIRST_PHOTO = "sports-team-travel"
 
-function ServicesPanel() {
+function ServicesPanel({
+  services,
+}: {
+  services: {
+    slug: string
+    name: string
+    image: { src: string; alt: string }
+  }[]
+}) {
+  const [active, setActive] = React.useState(FIRST_PHOTO)
+
   return (
-    <section className="grid bg-primary text-primary-foreground lg:grid-cols-2">
-      <div className="relative min-h-80 sm:min-h-[26rem]">
-        {panelImage ? (
-          <Image
-            src={panelImage.src}
-            alt={panelImage.alt}
-            fill
-            sizes="(min-width: 1024px) 100vw, 150vw"
-            className="object-cover object-[97%_50%]"
-          />
-        ) : null}
-      </div>
-      <div className="px-4 py-14 sm:px-6 sm:py-16 lg:py-20 lg:pr-[max(2rem,calc(100%-34rem))] lg:pl-16">
-        <h2 className="text-[2rem] leading-[1.08] sm:text-4xl lg:text-[2.75rem]">
-          What brings you together?
-        </h2>
-        <ul className="mt-8">
-          {services.map((service) => (
-            <li
-              key={service.slug}
-              className="border-b border-primary-foreground/25"
-            >
-              <Link
-                href={`/services/${service.slug}`}
-                className="group flex min-h-14 items-center justify-between gap-5 py-2 font-heading text-lg leading-tight sm:text-xl"
-              >
-                {service.name}
-                <ArrowRight
-                  aria-hidden="true"
-                  className="size-5 shrink-0 transition-transform duration-150 group-hover:translate-x-1.5"
-                />
-              </Link>
-            </li>
+    <section className="bg-primary text-primary-foreground">
+      <Container className="grid gap-10 py-14 sm:py-16 lg:grid-cols-[1.55fr_1fr] lg:items-center lg:gap-16 lg:py-24">
+        <div className="relative aspect-3/2 overflow-hidden rounded-xl bg-primary-deep">
+          {services.map(({ slug, image }) => (
+            <Image
+              key={slug}
+              src={image.src}
+              alt={image.alt}
+              aria-hidden={slug !== active}
+              fill
+              sizes="(min-width: 1024px) 70vw, 130vw"
+              className={cn(
+                "object-cover transition-opacity duration-500",
+                slug === FIRST_PHOTO ? "object-[97%_50%]" : "max-lg:hidden",
+                slug !== active && "opacity-0"
+              )}
+            />
           ))}
-        </ul>
-      </div>
+        </div>
+        <div>
+          <h2 className="text-[2rem] leading-[1.08] sm:text-[2.6rem] lg:text-[3rem]">
+            What brings you together?
+          </h2>
+          <ul className="mt-7">
+            {services.map(({ slug, name }) => (
+              <li
+                key={slug}
+                className="border-b border-primary-foreground/25"
+              >
+                <Link
+                  href={`/services/${slug}`}
+                  onPointerEnter={(event) =>
+                    event.pointerType === "mouse" && setActive(slug)
+                  }
+                  onFocus={() => setActive(slug)}
+                  className="group flex min-h-14 items-center justify-between gap-5 py-2 font-heading text-lg leading-tight sm:text-xl"
+                >
+                  <span className="transition-transform duration-300 ease-settle group-hover:translate-x-2">
+                    {name}
+                  </span>
+                  <ArrowRight
+                    aria-hidden="true"
+                    className="size-5 shrink-0 -translate-x-2 text-accent transition-transform duration-300 ease-settle group-hover:translate-x-0"
+                  />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Container>
     </section>
   )
 }

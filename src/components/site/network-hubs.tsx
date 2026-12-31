@@ -7,7 +7,7 @@ function NetworkHubs() {
     <div className="mt-10 grid gap-8 md:grid-cols-2">
       {hubsByRegion().map((group) => (
         <div key={group.region}>
-          <h3 className="text-lg text-primary">
+          <h3 className="text-lg">
             {group.region}
             <span className="ml-2 text-sm font-semibold text-muted-foreground">
               {group.hubs.length} hubs ·{" "}

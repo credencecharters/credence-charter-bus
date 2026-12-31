@@ -100,7 +100,7 @@ export default function HowToBookPage() {
                     {index + 1}
                   </span>
                   <div>
-                    <h3 className="text-xl text-primary">
+                    <h3 className="text-xl">
                       {step.title}
                     </h3>
                     <p className="mt-1 text-muted-foreground">{step.body}</p>

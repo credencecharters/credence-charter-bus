@@ -75,7 +75,7 @@ export default function LocationsPage() {
           <div className="mt-10 flex flex-col gap-14">
             {statesByRegion().map((group) => (
               <div key={group.region}>
-                <h3 className="text-2xl text-primary">
+                <h3 className="text-2xl">
                   {group.region}
                 </h3>
                 <div className="mt-6 flex flex-col gap-6">
@@ -92,7 +92,7 @@ export default function LocationsPage() {
                         }
                       >
                         <CardContent>
-                          <h4 className="text-lg text-primary">
+                          <h4 className="text-lg">
                             <Link
                               href={`/locations/${state.slug}`}
                               className="hover:underline"

@@ -212,7 +212,7 @@ export default async function CityPage({ params }: Props) {
               </a>
             </Button>
           </div>
-          <h2 className="mt-12 text-2xl text-primary">
+          <h2 className="mt-12 text-2xl">
             Charter bus service for {city.name} groups
           </h2>
           <div className="mt-5 max-w-4xl leading-7">
@@ -318,13 +318,13 @@ export default async function CityPage({ params }: Props) {
               },
             ].map((scenario) => (
               <article key={scenario.title} className="rounded-xl border border-border p-6">
-                <h3 className="text-xl text-primary">{scenario.title}</h3>
+                <h3 className="text-xl">{scenario.title}</h3>
                 <p className="mt-3 text-muted-foreground">{scenario.body}</p>
               </article>
             ))}
           </div>
 
-          <h3 className="mt-12 text-2xl text-primary">
+          <h3 className="mt-12 text-2xl">
             Popular charter bus routes from {city.name}
           </h3>
           <p className="mt-3 max-w-3xl text-muted-foreground">
@@ -346,7 +346,7 @@ export default async function CityPage({ params }: Props) {
           </ul>
           {otherStateCities.length > 0 && (
             <>
-              <h3 className="mt-10 text-xl text-primary">
+              <h3 className="mt-10 text-xl">
                 More {state.name} charter bus locations
               </h3>
               <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">

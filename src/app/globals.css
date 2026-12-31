@@ -32,6 +32,14 @@
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) * 1.4);
+  --ease-settle: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-settle: settle 2.4s var(--ease-settle) both;
+
+  @keyframes settle {
+    from {
+      scale: 1.06;
+    }
+  }
 }
 
 :root {
@@ -42,22 +50,22 @@
   --popover: #ffffff;
   --popover-foreground: #0a1430;
   --primary: #0b2c74;
-  --primary-deep: #071f55;
+  --primary-deep: #071231;
   --primary-foreground: #ffffff;
-  --secondary: #eff3fa;
+  --secondary: #f3f6fb;
   --secondary-foreground: #0b2c74;
-  --muted: #eff3fa;
+  --muted: #f3f6fb;
   --muted-foreground: #414e6b;
   --accent: #c9d6f3;
   --accent-deep: #2a56b0;
   --map-coverage: #4468ad;
   --map-company: #a82c31;
-  --accent-foreground: #071f55;
+  --accent-foreground: #071231;
   --destructive: #9b3b34;
-  --border: #cbd5e8;
+  --border: #d3dbe9;
   --input: #7584a3;
   --ring: #0b2c74;
-  --radius: 0.5rem;
+  --radius: 0.375rem;
 }
 
 @layer base {
@@ -84,13 +92,13 @@
   h4,
   .font-heading {
     font-stretch: 112%;
-    font-weight: 700;
+    font-weight: 660;
     letter-spacing: -0.01em;
   }
   h1,
   h2 {
-    font-weight: 720;
-    letter-spacing: -0.018em;
+    font-weight: 680;
+    letter-spacing: -0.022em;
   }
   :where(button, [role="button"]):not(:disabled) {
     cursor: pointer;

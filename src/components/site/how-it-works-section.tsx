@@ -11,13 +11,11 @@ function HowItWorksSection({
 }) {
   return (
     <Section className={className}>
-      <Container className="grid gap-10 lg:grid-cols-[1fr_1.5fr] lg:gap-20">
-        <SectionHeading
-          size="display"
-          title="How booking works"
-          lede={lede}
-        />
-        <BookingSteps />
+      <Container>
+        <SectionHeading size="display" title="How booking works" lede={lede} />
+        <div className="mt-12">
+          <BookingSteps />
+        </div>
       </Container>
     </Section>
   )

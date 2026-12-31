@@ -158,7 +158,7 @@ export default function TouringPage() {
             <div className="mt-8 grid gap-x-10 gap-y-8 sm:grid-cols-2">
               {touringTrips.map((trip) => (
                 <div key={trip.title}>
-                  <h3 className="text-xl text-primary">{trip.title}</h3>
+                  <h3 className="text-xl">{trip.title}</h3>
                   <p className="mt-2 text-muted-foreground">{trip.body}</p>
                 </div>
               ))}

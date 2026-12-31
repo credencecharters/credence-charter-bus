@@ -15,22 +15,19 @@ const steps = [
 
 function BookingSteps() {
   return (
-    <ol>
+    <ol className="grid gap-x-10 gap-y-9 md:grid-cols-3">
       {steps.map((step, index) => (
-        <li
-          key={step.title}
-          className="grid grid-cols-[3rem_1fr] gap-3 border-t border-input/60 py-7 sm:grid-cols-[4.5rem_1fr]"
-        >
+        <li key={step.title} className="border-t-2 border-primary pt-6">
           <span
             aria-hidden="true"
-            className="font-heading text-4xl leading-none text-primary sm:text-5xl"
+            className="font-heading text-5xl leading-none text-primary lg:text-6xl"
           >
             {index + 1}
           </span>
-          <div>
-            <h3 className="text-xl leading-tight">{step.title}</h3>
-            <p className="mt-2 text-lg text-muted-foreground">{step.body}</p>
-          </div>
+          <h3 className="mt-5 text-xl leading-tight lg:text-2xl">
+            {step.title}
+          </h3>
+          <p className="mt-2.5 text-muted-foreground">{step.body}</p>
         </li>
       ))}
     </ol>

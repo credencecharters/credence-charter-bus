@@ -85,7 +85,7 @@ export default async function ServicePage({ params }: Props) {
               className="aspect-2/1 w-full rounded-xl object-cover"
             />
           </div>
-          <h2 className="mt-10 text-2xl text-primary">
+          <h2 className="mt-10 text-2xl">
             What we handle
           </h2>
           <CheckList

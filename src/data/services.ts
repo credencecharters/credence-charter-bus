@@ -149,8 +149,8 @@ export const services: Service[] = [
     short:
       "Interstate and cross-country trips with rested drivers, planned stops, and a coach built for the miles.",
     image: {
-      src: "/hero/blue-ridge-parkway.webp",
-      alt: "White charter bus crossing the Linn Cove Viaduct on the Blue Ridge Parkway",
+      src: "/fleet/motor-coach-exterior.webp",
+      alt: "White motor coach parked and ready for a long-distance trip",
     },
     intro: [
       "Long trips are where a real coach earns its keep: reclining seats, an on-board restroom, luggage space for everyone, and a driver whose hours are managed so the trip never depends on one person pushing through.",

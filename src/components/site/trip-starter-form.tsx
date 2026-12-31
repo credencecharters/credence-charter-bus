@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import { useRouter } from "next/navigation"
+import { ArrowRight } from "lucide-react"
 
 import {
   emptyQuoteDraft,
@@ -13,8 +14,6 @@ import { Field } from "@/components/ui/field"
 import { Input } from "@/components/ui/input"
 import { Select } from "@/components/ui/select"
 
-const controlClass = "focus-visible:ring-primary-foreground/60"
-
 function TripStarterForm({
   vehicles,
 }: {
@@ -25,7 +24,6 @@ function TripStarterForm({
 
   const fieldProps = (key: keyof QuoteDraft) => ({
     id: `trip-${key}`,
-    className: controlClass,
     value: trip[key],
     onChange: (
       event: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>
@@ -72,8 +70,9 @@ function TripStarterForm({
           </Select>
         </Field>
       </div>
-      <Button type="submit" size="lg" variant="light" className="mt-6 w-full">
+      <Button type="submit" size="lg" className="mt-6 w-full">
         Start my quote
+        <ArrowRight />
       </Button>
     </form>
   )
