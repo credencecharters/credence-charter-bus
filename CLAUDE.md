@@ -58,7 +58,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - **Blog author** — renders "By the {siteConfig.name} team"; swap if real bylines are wanted.
 - **Locations dataset** (`data/locations/locations.json`) — now the full national set: 16,397 cities / 50 states + DC, built from GeoNames on 1 Aug 2026. **Attribution is a licence condition** (see SEO rules below) and is not yet on the site.
 - **Fleet + service descriptions** — original copy written for this site (intentionally not copied from the model site); owner should approve wording.
-- **Logo** — shield-and-coach logo drawn for the Coast Road redesign (29 Dec 2026), replacing the owner-supplied bus mark (see "Brand logo" below). Owner has not signed it off yet.
+- **Logo** — shield cut by one road line, drawn 31 Dec 2026 (see "Brand logo" below). Owner has not signed it off yet.
 - **Touring photos** (`public/touring/`) — the same photos as the Liberty site. The Liberty logo was painted out of the seven trailer exteriors, so the real trailers still carry it. Replace them with photos of unbranded or Credence trailers when the owner has some.
 - **Two generated photos** — `public/services/team-boarding-motor-coach.webp` and `colleagues-boarding-mini-bus.webp` are AI-generated scenes of people boarding unbranded vehicles. Replace them with real trip photos when the owner has some.
 - **Quote delivery — wired to Resend 8 Aug 2026, verified end-to-end.** All seven forms email `siteConfig.email`; the first six confirmed `delivered` by the Resend API, the touring form not yet sent for real, so `info@credencecharterbus.com` is a live mailbox (it accepted the mail), not just a placeholder. **`RESEND_API_KEY` must be set in the environment** (`.env.local` locally, host env vars in production) or submissions silently fall back to a console log — see "Form delivery" below.
@@ -240,13 +240,13 @@ The Charter Buses card (40–56) duplicated Motor Coaches (50–56) + Coach Buse
 
 ## Brand logo
 
-A solid shield holding a 1960s highway coach, with "CREDENCE" in Clarendon capitals and "CHARTER BUS" between two rules. It has to look like the mark of a long-established company without saying so (no dates, no "since"). Two letter-C marks (one holding a coach, one drawn as a road) were rejected as unprofessional and childish: keep it plain, no letter tricks.
+A solid shield ("credence" means trust) cut by one winding road line, with "CREDENCE" in thin Roman capitals and "CHARTER BUS" in small spaced letters below. The user asked for "simple sleek" with Liberty's logo as the bar, and **no bus in the logo** (31 Dec 2026). It has to look like the mark of a long-established company without saying so (no dates, no "since"). Rejected before it: a letter C holding a coach, a letter C drawn as a road, and a shield holding a coach. Keep it to one plain symbol, no letter tricks.
 
-Hand-kept sources in `public/brand/`, with the name as outlines (Besley, OFL), so no logo font loads:
+Hand-kept sources in `public/brand/`, with the name as outlines (Marcellus and DM Sans, both OFL), so no logo font loads:
 - `credence-logo.svg` — header and mobile drawer
-- `credence-logo-light.svg` — footer. Not a color swap: the shield becomes a white outline so the coach stays white, and its inner fill must equal `--primary-deep`
+- `credence-logo-light.svg` — footer, the same drawing in white and `--accent`
 - `credence-logo-stacked.svg` — source of `logo-square.png`
-- `credence-mark.svg` — simplified shield and coach for icon sizes; the full drawing blurs below about 30px
+- `credence-mark.svg` — white shield on navy for icon sizes, with a wider road line so it stays open at 16px
 
 `npm run logo` (`scripts/prepare-logo.mjs`) writes the derived files, never hand-edited: `src/app/icon.png` (480), `src/app/favicon.ico` (16/32/48), `src/app/apple-icon.png` (180), and `public/brand/logo-square.png` (512, white ground), the stable URL for `src/lib/jsonld.tsx`'s Organization `logo`.
 
