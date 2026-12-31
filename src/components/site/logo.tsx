@@ -12,11 +12,11 @@ function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
     <Image
       src={logoSrc[tone]}
       alt={siteConfig.name}
-      width={480}
+      width={367}
       height={100}
       unoptimized
       loading={tone === "dark" ? "eager" : "lazy"}
-      className="h-auto w-40 max-[360px]:w-36 sm:w-56 nav:w-44 xl:w-60"
+      className="h-auto w-36 max-[360px]:w-32 sm:w-44 nav:w-38 xl:w-46"
     />
   )
 }
