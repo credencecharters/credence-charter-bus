@@ -30,7 +30,7 @@ export default function LocationsPage() {
           type: "CollectionPage",
           name: "Charter Bus Rentals by Location",
           description:
-            "Find charter bus, mini bus, and sprinter van rentals near you. Credence Charter Bus serves cities in all 50 states with licensed drivers and all-in quotes.",
+            "Find charter bus, mini bus, and sprinter van rentals near you. Credence Charter Bus serves cities in all 50 states with licensed drivers and itemized quotes.",
           path: "/locations",
           breadcrumbPath: "/locations",
         })}

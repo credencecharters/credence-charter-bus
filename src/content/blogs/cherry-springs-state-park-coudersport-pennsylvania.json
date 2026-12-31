@@ -110,7 +110,7 @@
     },
     {
       "type": "p",
-      "text": "Send the new-moon date you are targeting, your headcount, your pickup point and the latest you can be back. [Request an all-in quote](/quote) and you will usually have an itemized price back the same day, driver, fuel, tolls and taxes included."
+      "text": "Send the new-moon date you are targeting, your headcount, your pickup point and the latest you can be back. [Request an itemized quote](/quote) and you will usually have it back the same day, with a clear list of what the price covers."
     }
   ],
   "planningLinks": [
@@ -131,7 +131,7 @@
       "href": "/locations/pennsylvania/coudersport"
     },
     {
-      "label": "Get an all-in quote for this trip",
+      "label": "Get an itemized quote for this trip",
       "href": "/quote"
     }
   ],

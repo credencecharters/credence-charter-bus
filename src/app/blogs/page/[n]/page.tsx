@@ -65,7 +65,7 @@ export default async function BlogsPaginatedPage({ params }: Props) {
       </Section>
       <CtaBand
         title="Done reading, ready to plan?"
-        lede="Send your trip details and get an itemized, all-in quote — usually the same day."
+        lede="Send your trip details and get an itemized quote, usually the same day."
       />
     </>
   );

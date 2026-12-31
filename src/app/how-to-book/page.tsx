@@ -32,7 +32,7 @@ const afterSubmit = [
   },
   {
     title: "You get an itemized quote",
-    body: "The estimate covers driver, fuel, tolls, and taxes, with vehicle details and photos, so you can compare with confidence.",
+    body: "The estimate lists what the price covers, with vehicle details and photos, so you can compare with confidence.",
   },
   {
     title: "You confirm and pay securely",

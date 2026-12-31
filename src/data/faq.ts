@@ -50,25 +50,25 @@ export const faqItems: FaqItem[] = [
     category: "Pricing",
     question: "How much does it cost to rent a charter bus?",
     answer:
-      "Pricing depends on vehicle type, trip distance, duration, and dates. Every quote we send is itemized and all-in — driver, fuel, tolls, and taxes included — so the number you see is the number you pay. Request a free quote and you'll have it the same day in most cases.",
+      "Pricing depends on vehicle type, trip distance, duration, and dates. Every quote we send is itemized, so you can see what you are paying for. Request a free quote and you'll have it the same day in most cases.",
   },
   {
     category: "Pricing",
     question: "Is the driver included in the price?",
     answer:
-      "Yes. Every rental includes a licensed, professionally trained driver. Their time, lodging on multi-day trips, and all driving-hour compliance are handled by us and included in your quote.",
+      "Yes. Every rental includes a licensed, professionally trained driver. We also handle driving-hour compliance. If a multi-day trip needs driver lodging, your quote shows it.",
   },
   {
     category: "Pricing",
     question: "Are there any additional fees?",
     answer:
-      "Your quote covers the driver, fuel, tolls, and taxes. Venue-specific costs — stadium or park entry permits, parking at your destination — are the group's responsibility, and your coordinator will flag any that apply to your route before you book.",
+      "That depends on the trip. Your quote is itemized, so you can see what it covers before you book. Venue costs, such as entry permits for a stadium or park and parking at your destination, are the group's responsibility, and your coordinator will flag any that apply to your route. Extra miles, extra hours, or changes to the itinerary can also add to the total.",
   },
   {
     category: "Pricing",
     question: "Do round trips or multi-day trips cost less?",
     answer:
-      "Per day, usually yes — a vehicle and driver booked across several days is priced better than separate one-day rentals. Send us the full itinerary and we'll quote it as one trip so you see the complete number.",
+      "Per day, usually yes — a vehicle and driver booked across several days is priced better than separate one-day rentals. Send us the full itinerary and we'll quote it as one trip.",
   },
   {
     category: "Fleet",

@@ -125,7 +125,7 @@
     },
     {
       "type": "p",
-      "text": "Send your date, headcount and pickup point, and tell us if you have requested a group tour so we can time the arrival to it. [Request an all-in quote](/quote) and you will usually have an itemized price back the same day, driver, fuel, tolls and taxes included."
+      "text": "Send your date, headcount and pickup point, and tell us if you have requested a group tour so we can time the arrival to it. [Request an itemized quote](/quote) and you will usually have it back the same day, with a clear list of what the price covers."
     }
   ],
   "planningLinks": [
@@ -146,7 +146,7 @@
       "href": "/locations/virginia/virginia-beach"
     },
     {
-      "label": "Get an all-in quote for this trip",
+      "label": "Get an itemized quote for this trip",
       "href": "/quote"
     }
   ],

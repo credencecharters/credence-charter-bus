@@ -13,7 +13,7 @@ import { StatsBand } from "@/components/site/stats-band";
 export const metadata = pageMetadata({
   title: "About Us",
   description:
-    "Credence Charter Bus arranges group transportation in all 50 states — licensed drivers, well-maintained vehicles, and quotes without surprises.",
+    "Credence Charter Bus arranges group transportation in all 50 states — licensed drivers, well-maintained vehicles, and itemized quotes.",
   path: "/about",
 });
 
@@ -24,7 +24,7 @@ const values = [
   },
   {
     title: "Straight answers",
-    body: "Our quotes are itemized and all-in. If fuel, tolls, or driver lodging apply, they're on the page before you sign — never on the invoice after.",
+    body: "Our quotes are itemized. If fuel, tolls, or driver lodging apply, you see them before you sign.",
   },
   {
     title: "Reachable, start to finish",
@@ -40,7 +40,7 @@ export default function AboutPage() {
           type: "AboutPage",
           name: "About Us",
           description:
-            "Credence Charter Bus arranges group transportation in all 50 states — licensed drivers, well-maintained vehicles, and quotes without surprises.",
+            "Credence Charter Bus arranges group transportation in all 50 states — licensed drivers, well-maintained vehicles, and itemized quotes.",
           path: "/about",
           breadcrumbPath: "/about",
         })}

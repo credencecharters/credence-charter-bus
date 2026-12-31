@@ -115,7 +115,7 @@
     },
     {
       "type": "p",
-      "text": "[Request an all-in quote](/quote) with your dates and headcount — driver, fuel, tolls and taxes included, usually back the same day."
+      "text": "[Request an itemized quote](/quote) with your dates and headcount. It lists what the price covers and usually comes back the same day."
     }
   ],
   "planningLinks": [
@@ -144,7 +144,7 @@
       "href": "/locations/california/napa"
     },
     {
-      "label": "Get an all-in quote for this trip",
+      "label": "Get an itemized quote for this trip",
       "href": "/quote"
     }
   ],

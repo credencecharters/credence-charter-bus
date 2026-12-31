@@ -103,7 +103,7 @@
     },
     {
       "type": "p",
-      "text": "Send your dates, headcount, pickup point and whether you want the coastal or the inland route, because that decision changes the timing of the whole day. Our [event transportation](/services/event-transportation) team plans north coast itineraries around daylight and driving hours, and [request an all-in quote](/quote) will usually get you an itemized price back the same day."
+      "text": "Send your dates, headcount, pickup point and whether you want the coastal or the inland route, because that decision changes the timing of the whole day. Our [event transportation](/services/event-transportation) team plans north coast itineraries around daylight and driving hours, and if you [request an itemized quote](/quote), you will usually have it back the same day."
     }
   ],
   "planningLinks": [
@@ -124,7 +124,7 @@
       "href": "/locations/california/fort-bragg"
     },
     {
-      "label": "Get an all-in quote for this trip",
+      "label": "Get an itemized quote for this trip",
       "href": "/quote"
     }
   ],

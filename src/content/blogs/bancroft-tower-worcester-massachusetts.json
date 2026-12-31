@@ -110,7 +110,7 @@
     },
     {
       "type": "p",
-      "text": "Send your headcount, date and the rest of the Worcester itinerary, and we will confirm the drop-off and collection points before quoting. [Request an all-in quote](/quote) and you will usually have an itemized price back the same day, driver, fuel, tolls and taxes included."
+      "text": "Send your headcount, date and the rest of the Worcester itinerary, and we will confirm the drop-off and collection points before quoting. [Request an itemized quote](/quote) and you will usually have it back the same day, with a clear list of what the price covers."
     }
   ],
   "planningLinks": [
@@ -131,7 +131,7 @@
       "href": "/locations/massachusetts/worcester"
     },
     {
-      "label": "Get an all-in quote for this trip",
+      "label": "Get an itemized quote for this trip",
       "href": "/quote"
     }
   ],

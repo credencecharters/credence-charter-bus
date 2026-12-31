@@ -77,7 +77,7 @@ export default async function StatePage({ params }: Props) {
       </Section>
       <CtaBand
         title={`Planning a trip in ${state.name}?`}
-        lede="Tell us your route and headcount — your all-in quote is free and usually ready the same day."
+        lede="Tell us your route and headcount. Your itemized quote is free and usually ready the same day."
       />
     </>
   );

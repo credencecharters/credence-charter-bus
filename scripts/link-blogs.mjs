@@ -180,7 +180,7 @@ for (const file of files) {
       label: `Charter bus rental in ${city.name}, ${post.stateAbbr}`,
       href: `/locations/${post.stateSlug}/${city.slug}`,
     })),
-    { label: "Get an all-in quote for this trip", href: "/quote" },
+    { label: "Get an itemized quote for this trip", href: "/quote" },
   ]
 
   for (const slug of fleet) if (!fleetSlugs.has(slug)) problems.push(`${post.slug}: fleet ${slug}`)

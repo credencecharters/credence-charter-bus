@@ -105,7 +105,7 @@ export default function ContactPage() {
       </FormSection>
       <CtaBand
         title="Planning a trip right now?"
-        lede="Skip the back-and-forth — send us the details and get an all-in quote."
+        lede="Skip the back-and-forth. Send us the details and get an itemized quote."
       />
     </>
   );

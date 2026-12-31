@@ -107,7 +107,7 @@
     },
     {
       "type": "p",
-      "text": "School groups make up a large share of Yosemite bookings, and our [school trip transportation](/services/school-trips) quotes come with the insurance paperwork districts ask for. Send your dates and headcount and [request an all-in quote](/quote) — driver, fuel, tolls and taxes included, usually back the same day."
+      "text": "School groups make up a large share of Yosemite bookings, and our [school trip transportation](/services/school-trips) quotes come with the insurance paperwork districts ask for. Send your dates and headcount and [request an itemized quote](/quote). It lists what the price covers and usually comes back the same day."
     }
   ],
   "planningLinks": [
@@ -128,7 +128,7 @@
       "href": "/locations/california/los-angeles"
     },
     {
-      "label": "Get an all-in quote for this trip",
+      "label": "Get an itemized quote for this trip",
       "href": "/quote"
     }
   ],

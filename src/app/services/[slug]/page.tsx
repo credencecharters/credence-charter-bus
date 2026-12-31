@@ -95,7 +95,7 @@ export default async function ServicePage({ params }: Props) {
       </Section>
       <CtaBand
         title={`Planning ${service.name.toLowerCase()}?`}
-        lede="Tell us about your group and we'll send back a clear, all-in quote — usually the same day."
+        lede="Tell us about your group and we'll send back a clear, itemized quote, usually the same day."
       />
     </>
   );

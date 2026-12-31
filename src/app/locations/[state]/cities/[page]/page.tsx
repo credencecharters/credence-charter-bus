@@ -71,7 +71,7 @@ export default async function StateCitiesPage({ params }: Props) {
           { label: state.name, href: `/locations/${state.slug}` },
         ]}
         title={`More cities we serve in ${state.name}`}
-        lede="Every community below gets the same service: a licensed professional driver, a vehicle sized to your group, and an itemized all-in quote."
+        lede="Every community below gets the same service: a licensed professional driver, a vehicle sized to your group, and an itemized quote."
       />
       <Section>
         <Container>
@@ -80,7 +80,7 @@ export default async function StateCitiesPage({ params }: Props) {
       </Section>
       <CtaBand
         title={`Planning a trip in ${state.name}?`}
-        lede="Tell us your route and headcount — your all-in quote is free and usually ready the same day."
+        lede="Tell us your route and headcount. Your itemized quote is free and usually ready the same day."
       />
     </>
   );
