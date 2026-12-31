@@ -36,7 +36,7 @@ export default function BlogsPage() {
       <PageHero
         title="Planning help, straight answers"
         lede="Destination guides and booking advice written by the people who plan these trips every day — no filler, no jargon, just what works."
-        image={scenery.sandstoneArches}
+        image={scenery.archesWindow}
       />
       <Section>
         <Container>

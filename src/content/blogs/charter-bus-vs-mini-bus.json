@@ -8,10 +8,10 @@
   "stateAbbr": "",
   "stateSlug": "",
   "heroImage": {
-    "src": "/fleet/mini-bus-exterior.webp",
-    "alt": "A mini bus parked alongside a full-size charter bus, showing the difference in length and door height",
-    "width": 1622,
-    "height": 970
+    "src": "/fleet/mini-bus-black.webp",
+    "alt": "Black mini bus with its door open on a city street",
+    "width": 1018,
+    "height": 651
   },
   "extraImage": null,
   "body": [

@@ -13,7 +13,7 @@ function CtaBand({
   return (
     <section className="relative bg-primary-deep">
       <Image
-        src="/hero/blue-ridge-parkway.webp"
+        src="/scenery/blue-ridge-curve.webp"
         alt=""
         fill
         sizes="100vw"

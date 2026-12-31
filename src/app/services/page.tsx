@@ -43,7 +43,7 @@ export default function ServicesPage() {
       <PageHero
         title="Group transportation, handled end to end"
         lede="Whatever brings your group together, we plan the route, assign the right vehicle, and stay reachable from first pickup to final drop-off."
-        image={scenery.redwoodRoad}
+        image={scenery.redwoodHighway}
       >
         <QuoteActions />
       </PageHero>

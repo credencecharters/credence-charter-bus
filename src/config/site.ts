@@ -24,11 +24,14 @@ export const siteConfig = {
     state: "FL",
     zip: "33702",
   },
+  paymentMethods: [
+    { label: "Visa", logo: "/brand/payments/visa.svg" },
+    { label: "Mastercard", logo: "/brand/payments/mastercard.svg" },
+    { label: "Discover", logo: "/brand/payments/discover.svg" },
+    { label: "American Express", logo: "/brand/payments/american-express.svg" },
+    { label: "PayPal", logo: "/brand/payments/paypal.svg" },
+  ],
   hero: {
-    image: {
-      src: "/touring/entertainer-coach-exterior.webp",
-      alt: "Dark gray coach parked under a cloudy sky",
-    },
     headline: "See the country together.",
     subheadline:
       "Motor coaches, sleeper coaches, and vans for schools, teams, churches, companies, weddings, and tours, in all 50 states.",

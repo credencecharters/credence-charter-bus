@@ -86,7 +86,6 @@ export default async function TouringVehiclePage({ params }: Props) {
             <FleetGallery
               images={images}
               label={vehicle.name}
-              frame="standard"
               sizes="(min-width: 1024px) 65vw, 100vw"
             />
             <div>

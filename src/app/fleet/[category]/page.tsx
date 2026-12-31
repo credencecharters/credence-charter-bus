@@ -100,11 +100,7 @@ export default async function FleetCategoryPage({ params }: Props) {
         <Container className="grid gap-10 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)] lg:gap-14">
           <div>
             <FleetGallery
-              images={[
-                category.images.exterior,
-                category.images.interior,
-                ...(category.images.extra ?? []),
-              ]}
+              images={[category.images.exterior, category.images.interior]}
               label={category.name}
               sizes="(min-width: 1024px) 65vw, 100vw"
             />

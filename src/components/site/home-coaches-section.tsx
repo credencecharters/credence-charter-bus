@@ -3,18 +3,15 @@ import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
 import { fleetCategories } from "@/data/fleet"
-import { touringVehicles } from "@/data/touring"
 import { Button } from "@/components/ui/button"
 import { Container } from "@/components/ui/container"
 import { Section, SectionHeading } from "@/components/ui/section"
 import { AmenityTags } from "@/components/site/amenity-tags"
-import { PhotoCard } from "@/components/site/photo-card"
 import { VehicleQuoteLink } from "@/components/site/vehicle-quote-link"
 
 const motorCoaches = fleetCategories.filter(
   ({ slug }) => slug === "motor-coaches"
 )
-const tourCoaches = touringVehicles.filter(({ featured }) => featured)
 
 function HomeCoachesSection() {
   return (
@@ -23,8 +20,8 @@ function HomeCoachesSection() {
         <div className="flex flex-col items-start justify-between gap-7 md:flex-row md:items-end">
           <SectionHeading
             size="display"
-            title="Coaches for groups and tours"
-            lede="Seats for a day trip, or beds for a whole tour."
+            title="Charter coaches for groups"
+            lede="Start with a full-size motor coach, or see every charter vehicle we offer."
           />
           <Button asChild size="lg" className="shrink-0">
             <Link href="/fleet">
@@ -38,7 +35,7 @@ function HomeCoachesSection() {
             key={category.slug}
             className="mt-12 grid overflow-hidden rounded-xl bg-card ring-1 ring-border lg:grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)]"
           >
-            <div className="relative aspect-video bg-muted lg:aspect-auto">
+            <div className="relative aspect-3/2 bg-muted lg:aspect-auto">
               <Image
                 src={category.images.exterior.src}
                 alt={category.images.exterior.alt}
@@ -69,20 +66,6 @@ function HomeCoachesSection() {
             </div>
           </article>
         ))}
-        <div className="mt-10 grid gap-x-7 gap-y-10 md:grid-cols-2">
-          {tourCoaches.map((vehicle) => (
-            <PhotoCard
-              key={vehicle.slug}
-              href={`/touring/${vehicle.slug}`}
-              title={vehicle.name}
-              meta={vehicle.capacity}
-              summary={vehicle.short}
-              image={vehicle.images[0]}
-              frameClassName="aspect-video"
-              sizes="(min-width: 768px) 50vw, 100vw"
-            />
-          ))}
-        </div>
       </Container>
     </Section>
   )

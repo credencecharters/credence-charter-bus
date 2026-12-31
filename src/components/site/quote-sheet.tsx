@@ -53,7 +53,7 @@ function QuoteSheet({
   return (
     <aside
       aria-labelledby="quote-sheet-title"
-      className="self-start overflow-hidden rounded-xl bg-card ring-1 ring-border lg:sticky lg:top-[min(6.5rem,100svh-37.5rem)]"
+      className="self-start overflow-hidden rounded-xl bg-card ring-1 ring-border lg:sticky lg:top-[min(6.5rem,100svh-39rem)]"
     >
       <h2
         id="quote-sheet-title"
@@ -61,7 +61,7 @@ function QuoteSheet({
       >
         Your quote
       </h2>
-      <div className="relative aspect-2/1 bg-muted">
+      <div className="relative aspect-video bg-muted">
         <Image
           key={image.src}
           src={image.src}

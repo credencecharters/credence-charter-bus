@@ -8,24 +8,17 @@ import type { FleetImage } from "@/data/fleet"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
-const frames = {
-  wide: { className: "aspect-2/1", height: 800 },
-  standard: { className: "aspect-3/2", height: 1065 },
-}
+const frameClass = "aspect-3/2 object-cover"
 
 function FleetGallery({
   images,
   label,
-  frame = "wide",
   sizes = "(min-width: 1200px) 1200px, 100vw",
 }: {
   images: FleetImage[]
   label: string
-  frame?: keyof typeof frames
   sizes?: string
 }) {
-  const { className: aspect, height } = frames[frame]
-  const frameClass = cn("w-full object-cover", aspect)
   const trackRef = React.useRef<HTMLDivElement>(null)
   const [index, setIndex] = React.useState(0)
 
@@ -60,9 +53,10 @@ function FleetGallery({
         src={images[0].src}
         alt={images[0].alt}
         width={1600}
-        height={height}
+        height={1067}
         sizes={sizes}
-        className={cn(frameClass, "rounded-xl ring-1 ring-foreground/10")}
+        style={{ objectPosition: images[0].position }}
+        className={cn(frameClass, "w-full rounded-xl ring-1 ring-foreground/10")}
       />
     )
   }
@@ -86,9 +80,10 @@ function FleetGallery({
               src={image.src}
               alt={image.alt}
               width={1600}
-              height={height}
+              height={1067}
               sizes={sizes}
-              className={cn(frameClass, "shrink-0 snap-center")}
+              style={{ objectPosition: image.position }}
+              className={cn(frameClass, "w-full shrink-0 snap-center")}
             />
           ))}
         </div>
@@ -140,9 +135,10 @@ function FleetGallery({
                 src={image.src}
                 alt=""
                 width={320}
-                height={height / 5}
+                height={213}
                 sizes="160px"
-                className={cn("w-20 object-cover sm:w-28", aspect)}
+                style={{ objectPosition: image.position }}
+                className={cn(frameClass, "w-20 sm:w-28")}
               />
             </button>
           </li>

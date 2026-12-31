@@ -34,7 +34,7 @@ export default function FaqPage() {
       <PageHero
         title="Answers before you ask"
         lede="Everything is written out below — no clicking to reveal. If your question isn't here, call us and a person will answer."
-        image={scenery.desertGarden}
+        image={scenery.joshuaTreeRoad}
       >
         <QuoteActions />
       </PageHero>

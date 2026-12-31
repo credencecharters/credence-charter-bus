@@ -40,31 +40,28 @@ export const touringVehicles: TouringVehicle[] = [
     short:
       "A sleeper coach for bands, artists, and touring crews. Everyone has a bunk, and the miles to the next city pass overnight.",
     featured: true,
-    scene: scenery.concertStage,
+    scene: scenery.bandOnStage,
     images: [
       {
-        src: "/touring/entertainer-coach-silver.webp",
-        alt: "Silver entertainer coach seen from the front",
+        src: "/touring/entertainer-blue.webp",
+        alt: "Blue and silver entertainer coach seen from the front corner",
       },
       {
-        src: "/touring/entertainer-coach-exterior.webp",
-        alt: "Dark gray entertainer coach parked under a cloudy sky",
+        src: "/touring/entertainer-front-lounge.webp",
+        alt: "Front lounge of an entertainer coach with black leather sofas and a table",
       },
       {
-        src: "/touring/entertainer-coach-lounge.webp",
-        alt: "Front lounge of an entertainer coach with tan leather sofas",
+        src: "/touring/entertainer-rear-seating.webp",
+        alt: "Rear lounge of an entertainer coach with a wraparound sofa, table, and two screens",
       },
       {
-        src: "/touring/entertainer-coach-kitchen.webp",
-        alt: "Entertainer coach kitchen with a sofa, sink, microwave, and refrigerator",
+        src: "/touring/entertainer-galley.webp",
+        alt: "Entertainer coach galley between the front sofas and the bunks",
       },
       {
-        src: "/touring/entertainer-coach-bunks.webp",
+        src: "/touring/entertainer-bunk-aisle.webp",
         alt: "Aisle of an entertainer coach with curtained bunks on both sides",
-      },
-      {
-        src: "/touring/entertainer-coach-rear-lounge.webp",
-        alt: "Rear lounge of an entertainer coach with a wraparound leather sofa",
+        position: "50% 60%",
       },
     ],
     specs: [
@@ -166,29 +163,29 @@ export const touringVehicles: TouringVehicle[] = [
     short:
       "A premium coach with a private bedroom at the rear, for headline artists, VIP guests, and small touring parties.",
     featured: true,
-    scene: scenery.musicCitySkyline,
+    scene: scenery.nashvilleSunset,
     images: [
       {
-        src: "/touring/star-coach-exterior.webp",
-        alt: "Black, bronze, and white star coach",
+        src: "/touring/star-silver.webp",
+        alt: "Silver star coach parked beside tall trees",
       },
       {
-        src: "/touring/star-coach-salon.webp",
-        alt: "Star coach salon with gray leather sofas and a light floor",
+        src: "/touring/star-lounge.webp",
+        alt: "Star coach lounge with a leather sofa, recliner, and screen",
       },
       {
-        src: "/touring/star-coach-stateroom.webp",
-        alt: "Star coach stateroom with a large bed and gray wood walls",
+        src: "/touring/star-bedroom.webp",
+        alt: "Star coach bedroom with a large bed and a wall screen",
+      },
+      {
+        src: "/touring/star-galley.webp",
+        alt: "Star coach kitchen with a stone counter, sink, and microwave",
       },
     ],
     detailImages: [
       {
-        src: "/touring/star-coach-shower.webp",
-        alt: "Star coach shower with a glass door and tiled walls",
-      },
-      {
-        src: "/touring/star-coach-bunks.webp",
-        alt: "Star coach bunks with green curtains and the bedroom behind them",
+        src: "/touring/star-tiled-shower.webp",
+        alt: "Star coach shower with gray stone tiles",
       },
     ],
     specs: [
@@ -288,12 +285,16 @@ export const touringVehicles: TouringVehicle[] = [
     short:
       "Class A, B, and C motorhomes for artists, small crews, families, and production staff who want to sleep, cook, and travel in one vehicle.",
     featured: false,
-    scene: scenery.prairieRoad,
+    scene: scenery.plainsHighway,
     images: [
       {
-        src: "/touring/touring-rv-exterior.webp",
-        alt: "White motorhome parked in red desert with hills behind it",
-        position: "50% 90%",
+        src: "/touring/rv-forest.webp",
+        alt: "Class A motorhome parked on grass with its awning open",
+      },
+      {
+        src: "/touring/rv-red-rocks.webp",
+        alt: "White motorhome on a desert road toward red rock cliffs",
+        position: "60% 50%",
       },
     ],
     specs: [
@@ -412,33 +413,20 @@ export const touringVehicles: TouringVehicle[] = [
     short:
       "Enclosed trailers for instruments, backline, and merchandise. Rent one alone or with a coach or RV. For cargo only, never for passengers.",
     featured: false,
-    scene: scenery.riverRoad,
+    scene: scenery.highPassRoad,
     images: [
       {
-        src: "/touring/trailer-7x14-blue.webp",
-        alt: "Blue 7 × 14 enclosed trailer with a side door",
+        src: "/touring/trailer-enclosed.webp",
+        alt: "Black enclosed trailer with a side door and two axles",
       },
       {
-        src: "/touring/trailer-ramp-open.webp",
-        alt: "Black enclosed trailer with the rear ramp down and the side door open",
+        src: "/touring/trailer-behind-van.webp",
+        alt: "White enclosed trailer behind a black van, with mountains in the distance",
+        position: "8% 50%",
       },
       {
-        src: "/touring/trailer-7x14-gray.webp",
-        alt: "Gray 7 × 14 enclosed trailer with the side door closed",
-      },
-      {
-        src: "/touring/trailer-side-door-open.webp",
-        alt: "Gray enclosed trailer with the side door open",
-      },
-      {
-        src: "/touring/trailer-7x14-black.webp",
-        alt: "Black 7 × 14 enclosed trailer with two axles",
-      },
-    ],
-    detailImages: [
-      {
-        src: "/touring/trailer-interior.webp",
-        alt: "View up the ramp into an empty enclosed trailer",
+        src: "/touring/stage-cases.webp",
+        alt: "Equipment cases stacked beside a stage at night",
       },
     ],
     specs: [
@@ -528,18 +516,10 @@ export const touringVehicles: TouringVehicle[] = [
         {
           title: "7 × 14 enclosed trailer",
           body: "The larger trailer, for a full set of touring equipment. The size is nominal and measured on the outside: 7 feet wide and 14 feet long.",
-          image: {
-            src: "/touring/trailer-7x14-front.webp",
-            alt: "Black 7 × 14 enclosed trailer seen from the front",
-          },
         },
         {
           title: "6 × 12 enclosed trailer",
           body: "The smaller trailer, for lighter loads. The size is nominal and measured on the outside: 6 feet wide and 12 feet long.",
-          image: {
-            src: "/touring/trailer-6x12-black.webp",
-            alt: "Black 6 × 12 enclosed trailer with one axle",
-          },
         },
       ],
     },

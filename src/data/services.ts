@@ -23,8 +23,8 @@ export const services: Service[] = [
     short:
       "Shuttles, offsites, and conference transport that keep your team moving on schedule.",
     image: {
-      src: "/services/colleagues-boarding-mini-bus.webp",
-      alt: "Colleagues with coffee boarding a black mini bus outside a glass office building",
+      src: "/services/staff-shuttle.webp",
+      alt: "White shuttle bus parked in an open lot",
     },
     scene: scenery.businessMeeting,
     intro: [
@@ -47,8 +47,9 @@ export const services: Service[] = [
     short:
       "Concerts, festivals, reunions, and big days — everyone arrives together, parking solved.",
     image: {
-      src: "/fleet/party-bus-exterior.webp",
-      alt: "White party bus with colored interior lighting parked at dusk",
+      src: "/services/concert-crowd.webp",
+      alt: "Concert crowd with raised hands in front of a lit stage",
+      position: "50% 70%",
     },
     scene: scenery.chicagoFerrisWheel,
     intro: [
@@ -71,10 +72,10 @@ export const services: Service[] = [
     short:
       "Group airport pickups and drop-offs with flight tracking and meet-and-greet service.",
     image: {
-      src: "/fleet/sprinter-van-exterior.webp",
-      alt: "Black Sprinter van waiting at the curb",
+      src: "/services/airport-shuttle-riders.webp",
+      alt: "Passengers seated on an airport shuttle while the driver loads a suitcase",
     },
-    scene: scenery.cityHighway,
+    scene: scenery.airportTravelers,
     intro: [
       "Landing with a group is the worst time to improvise. We track your flight, meet you at arrivals, and load everyone — and everything — into one vehicle sized for the job.",
       "From a single executive sedan to a full coach for a touring group, airport runs are timed around real arrival times, not guesses.",
@@ -95,9 +96,9 @@ export const services: Service[] = [
     short:
       "Team, gear, and staff to the venue on time — game days, tournaments, and full seasons.",
     image: {
-      src: "/services/team-boarding-motor-coach.webp",
-      alt: "Baseball team loading gear and boarding a white motor coach beside a ballpark",
-      position: "90% 50%",
+      src: "/services/baseball-lineup.webp",
+      alt: "Baseball team lined up on the field before a game",
+      position: "50% 85%",
     },
     scene: scenery.fieldOfDreams,
     intro: [
@@ -120,8 +121,8 @@ export const services: Service[] = [
     short:
       "Guest shuttles, wedding-party limos, and send-offs — timed to the minute on the big day.",
     image: {
-      src: "/fleet/stretch-limo-exterior.webp",
-      alt: "White stretch limousine parked outside a venue",
+      src: "/services/wedding-limousine.webp",
+      alt: "White stretch limousine outside a stone estate",
     },
     scene: scenery.weddingCouple,
     intro: [
@@ -144,8 +145,9 @@ export const services: Service[] = [
     short:
       "Sightseeing charters with a driver who knows the route — hop between landmarks without hunting for parking.",
     image: {
-      src: "/fleet/mini-bus-exterior.webp",
-      alt: "Black mini bus parked on a sunny city street",
+      src: "/services/capitol-visitors.webp",
+      alt: "Visitors looking toward the United States Capitol",
+      position: "50% 60%",
     },
     scene: scenery.chicagoCloudGate,
     intro: [
@@ -168,11 +170,10 @@ export const services: Service[] = [
     short:
       "Interstate and cross-country trips with rested drivers, planned stops, and a coach built for the miles.",
     image: {
-      src: "/fleet/motor-coach-exterior.webp",
-      alt: "White motor coach parked and ready for a long-distance trip",
-      position: "0% 50%",
+      src: "/services/coach-passengers-sunset.webp",
+      alt: "Passengers riding a coach at sunset",
     },
-    scene: scenery.woodedHighway,
+    scene: scenery.tetonHighway,
     intro: [
       "Long trips are where a real coach earns its keep: reclining seats, an on-board restroom, luggage space for everyone, and a driver whose hours are managed so the trip never depends on one person pushing through.",
       "We plan multi-day itineraries end to end — fuel and rest stops, driver lodging, overnight parking — so a 900-mile trip runs as smoothly as a crosstown shuttle.",
@@ -193,8 +194,8 @@ export const services: Service[] = [
     short:
       "Field trips, campus visits, and activity travel with safety-first drivers and clear pricing.",
     image: {
-      src: "/fleet/school-bus-exterior.webp",
-      alt: "Yellow school bus parked and ready for a class trip",
+      src: "/services/school-bus-row.webp",
+      alt: "Row of yellow school buses parked beside trees",
     },
     scene: scenery.mountRushmore,
     intro: [

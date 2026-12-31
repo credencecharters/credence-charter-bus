@@ -8,6 +8,7 @@ import { DestinationGuidesSection } from "@/components/site/destination-guides-s
 import { Hero } from "@/components/site/hero";
 import { HomeCoachesSection } from "@/components/site/home-coaches-section";
 import { HomeFaqSection } from "@/components/site/home-faq-section";
+import { HomeTouringSection } from "@/components/site/home-touring-section";
 import { HowItWorksSection } from "@/components/site/how-it-works-section";
 import { ReviewsSection } from "@/components/site/reviews-section";
 import { ServicesPanel } from "@/components/site/services-panel";
@@ -32,9 +33,9 @@ export default function Home() {
         })}
       />
       <Hero />
-      <CabinsSection />
       <StatsBand />
       <HomeCoachesSection />
+      <CabinsSection />
       <ServicesPanel
         services={services.map(({ slug, name, image }) => ({
           slug,
@@ -42,6 +43,7 @@ export default function Home() {
           image,
         }))}
       />
+      <HomeTouringSection />
       <DestinationGuidesSection />
       <HowItWorksSection className="pt-0 sm:pt-0 lg:pt-0" />
       <ReviewsSection />

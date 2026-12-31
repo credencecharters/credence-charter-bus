@@ -23,7 +23,7 @@ export const organizationJsonLd = {
   url: siteConfig.url,
   telephone: siteConfig.phone.tel,
   email: siteConfig.email,
-  image: `${siteConfig.url}/fleet/charter-bus-exterior.webp`,
+  image: `${siteConfig.url}/hero/still-mountain.jpg`,
   logo: `${siteConfig.url}/brand/logo-square.png`,
   address: {
     "@type": "PostalAddress",

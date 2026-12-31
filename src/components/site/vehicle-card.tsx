@@ -32,7 +32,7 @@ function VehicleCard({
       <Link
         href={href}
         tabIndex={-1}
-        className="relative block aspect-video overflow-hidden bg-muted"
+        className="relative block aspect-3/2 overflow-hidden bg-muted"
       >
         <Image
           src={image.src}
@@ -40,6 +40,7 @@ function VehicleCard({
           fill
           loading={eager ? "eager" : "lazy"}
           sizes="(min-width: 768px) 50vw, 100vw"
+          style={{ objectPosition: image.position }}
           className="object-cover transition-transform duration-700 ease-settle group-hover/vehicle:scale-[1.03]"
         />
       </Link>

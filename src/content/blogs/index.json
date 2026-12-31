@@ -46,10 +46,10 @@
     "stateSlug": "",
     "stateRegion": "",
     "heroImage": {
-      "src": "/fleet/motor-coach-exterior.webp",
-      "alt": "56-passenger motor coach, the largest standard size in a charter fleet",
-      "width": 1774,
-      "height": 887
+      "src": "/fleet/motor-coach-white.webp",
+      "alt": "White motor coach with dark windows, a common choice for groups over 50",
+      "width": 1000,
+      "height": 666
     },
     "source": "original"
   },
@@ -64,10 +64,10 @@
     "stateSlug": "",
     "stateRegion": "",
     "heroImage": {
-      "src": "/blogs/how-to-rent-a-charter-bus.webp",
-      "alt": "A charter bus crossing the Linn Cove Viaduct on North Carolina's Blue Ridge Parkway in autumn",
-      "width": 1551,
-      "height": 1014
+      "src": "/hero/still-mountain.jpg",
+      "alt": "White motor coach on a two-lane mountain road",
+      "width": 1200,
+      "height": 630
     },
     "source": "original"
   },
@@ -82,10 +82,10 @@
     "stateSlug": "",
     "stateRegion": "",
     "heroImage": {
-      "src": "/blogs/how-much-does-it-cost-to-rent-a-charter-bus.webp",
-      "alt": "A charter bus descending a misty mountain pass road through switchback turns",
-      "width": 1551,
-      "height": 1014
+      "src": "/hero/still-canyon.jpg",
+      "alt": "White motor coach on a road below red rock cliffs",
+      "width": 1200,
+      "height": 630
     },
     "source": "original"
   },
@@ -190,10 +190,10 @@
     "stateSlug": "",
     "stateRegion": "",
     "heroImage": {
-      "src": "/fleet/mini-bus-exterior.webp",
-      "alt": "A mini bus parked alongside a full-size charter bus, showing the difference in length and door height",
-      "width": 1622,
-      "height": 970
+      "src": "/fleet/mini-bus-black.webp",
+      "alt": "Black mini bus with its door open on a city street",
+      "width": 1018,
+      "height": 651
     },
     "source": "original"
   },

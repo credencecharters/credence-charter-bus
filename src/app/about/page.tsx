@@ -55,7 +55,7 @@ export default function AboutPage() {
       <PageHero
         title="Group travel, done the dependable way"
         lede={`${siteConfig.name} arranges charter buses, mini buses, and vans for groups across all 50 states.`}
-        image={scenery.mountainOverlook}
+        image={scenery.blueRidgeOverlook}
       >
         <QuoteActions />
       </PageHero>
@@ -78,12 +78,12 @@ export default function AboutPage() {
             </p>
           </div>
           <Image
-            src="/fleet/motor-coach-exterior.webp"
-            alt="Motorcoach from the Credence network on the road"
-            width={1774}
-            height={887}
+            src="/services/coach-passengers.webp"
+            alt="Passengers in blue and tan leather seats on a coach"
+            width={1800}
+            height={1200}
             sizes="(min-width: 1024px) 50vw, 100vw"
-            className="aspect-2/1 w-full rounded-xl object-cover ring-1 ring-foreground/10"
+            className="aspect-3/2 w-full rounded-xl object-cover ring-1 ring-foreground/10"
           />
         </Container>
       </Section>

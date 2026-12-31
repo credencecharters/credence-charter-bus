@@ -4,6 +4,7 @@ import * as React from "react"
 
 import { siteConfig } from "@/config/site"
 import { useFormSubmission } from "@/hooks/use-form-submission"
+import { readTouringDraft } from "@/lib/quote-draft"
 import {
   carriesCargo,
   emptyTouringRequest,
@@ -49,7 +50,8 @@ function FieldGroup({
   )
 }
 
-function TouringForm({ vehicle = "" }: { vehicle?: string }) {
+function TouringForm({ vehicle }: { vehicle?: string }) {
+  const draft = readTouringDraft()
   const {
     data,
     errors,
@@ -62,7 +64,11 @@ function TouringForm({ vehicle = "" }: { vehicle?: string }) {
     handleSubmit,
   } = useFormSubmission({
     endpoint: "/api/touring",
-    initialData: { ...emptyTouringRequest, vehicle },
+    initialData: {
+      ...emptyTouringRequest,
+      ...draft,
+      vehicle: vehicle ?? draft.vehicle ?? "",
+    },
     validate: validateTouringRequest,
     idPrefix: "touring",
   })

@@ -1,3 +1,4 @@
+import Image from "next/image"
 import Link from "next/link"
 
 import { mainNav } from "@/config/nav"
@@ -123,6 +124,26 @@ function Footer() {
                 {siteConfig.address.zip}
               </address>
             </li>
+          </ul>
+          <h2 id="payment-methods" className="mt-8 text-lg">
+            We accept
+          </h2>
+          <ul
+            aria-labelledby="payment-methods"
+            className="mt-3 flex flex-wrap gap-2"
+          >
+            {siteConfig.paymentMethods.map(({ label, logo }) => (
+              <li key={label} className="rounded-sm bg-card p-1">
+                <Image
+                  src={logo}
+                  alt={label}
+                  width={52}
+                  height={30}
+                  unoptimized
+                  className="h-7 w-12 object-contain"
+                />
+              </li>
+            ))}
           </ul>
         </div>
       </Container>

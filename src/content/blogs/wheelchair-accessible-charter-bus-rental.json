@@ -14,10 +14,10 @@
     "height": 682
   },
   "extraImage": {
-    "src": "/fleet/mini-bus-interior.webp",
-    "alt": "Clear center aisle and forward-facing seating inside a mini bus cabin",
-    "width": 1536,
-    "height": 1024
+    "src": "/fleet/mini-bus-cabin.webp",
+    "alt": "Mini bus cabin with two rows of forward-facing seats",
+    "width": 900,
+    "height": 600
   },
   "body": [
     {

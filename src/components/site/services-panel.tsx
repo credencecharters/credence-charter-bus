@@ -16,7 +16,7 @@ function ServicesPanel({
   services: {
     slug: string
     name: string
-    image: { src: string; alt: string }
+    image: { src: string; alt: string; position?: string }
   }[]
 }) {
   const [active, setActive] = React.useState(FIRST_PHOTO)
@@ -32,10 +32,11 @@ function ServicesPanel({
               alt={image.alt}
               aria-hidden={slug !== active}
               fill
-              sizes="(min-width: 1024px) 70vw, 130vw"
+              sizes="(min-width: 1024px) 60vw, 100vw"
+              style={{ objectPosition: image.position }}
               className={cn(
                 "object-cover transition-opacity duration-500",
-                slug === FIRST_PHOTO ? "object-[97%_50%]" : "max-lg:hidden",
+                slug !== FIRST_PHOTO && "max-lg:hidden",
                 slug !== active && "opacity-0"
               )}
             />

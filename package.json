@@ -11,8 +11,8 @@
     "check-blogs": "node scripts/check-blogs.mjs",
     "network-map": "node scripts/generate-network-map.mjs",
     "logo": "node scripts/prepare-logo.mjs",
-    "fleet-photos": "node scripts/grade-fleet-photos.mjs",
-    "scenery": "node scripts/prepare-scenery.mjs"
+    "photos": "node scripts/prepare-photos.mjs",
+    "hero": "node scripts/prepare-hero.mjs"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

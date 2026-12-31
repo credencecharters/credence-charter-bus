@@ -36,33 +36,33 @@ export const metadata = pageMetadata({
   description,
   path: "/touring",
   ogImage: {
-    url: "/touring/entertainer-coach-exterior.webp",
-    alt: "Dark gray entertainer coach parked under a cloudy sky",
-    width: 1700,
-    height: 1134,
+    url: "/touring/star-silver.webp",
+    alt: "Silver star coach parked beside tall trees",
+    width: 1800,
+    height: 1202,
   },
 });
 
 const interiors = [
   {
-    src: "/touring/entertainer-coach-lounge.webp",
-    alt: "Front lounge of an entertainer coach with tan leather sofas",
+    src: "/touring/entertainer-front-lounge.webp",
+    alt: "Front lounge of an entertainer coach with black leather sofas and a table",
   },
   {
-    src: "/touring/star-coach-salon.webp",
-    alt: "Star coach salon with gray leather sofas and a light floor",
+    src: "/touring/star-lounge.webp",
+    alt: "Star coach lounge with a leather sofa, recliner, and screen",
   },
   {
-    src: "/touring/entertainer-coach-bunks.webp",
+    src: "/touring/entertainer-bunk-aisle.webp",
     alt: "Aisle of an entertainer coach with curtained bunks on both sides",
   },
   {
-    src: "/touring/star-coach-stateroom.webp",
-    alt: "Star coach stateroom with a large bed and gray wood walls",
+    src: "/touring/star-bedroom.webp",
+    alt: "Star coach bedroom with a large bed and a wall screen",
   },
   {
-    src: "/touring/entertainer-coach-kitchen.webp",
-    alt: "Entertainer coach kitchen with a sofa, sink, microwave, and refrigerator",
+    src: "/touring/entertainer-rear-seating.webp",
+    alt: "Rear lounge of an entertainer coach with a wraparound sofa, table, and two screens",
   },
 ];
 
@@ -97,7 +97,7 @@ export default function TouringPage() {
       <PageHero
         title="Tour buses for artists, bands, and crews"
         lede="Coaches you can sleep in, RVs for small crews, and trailers for the gear. Tell us the dates and we will plan the vehicles."
-        image={scenery.duskCanyonRoad}
+        image={scenery.canyonRoadDusk}
       >
         <QuoteActions>
           <Button asChild size="lg" variant="light">
@@ -151,8 +151,8 @@ export default function TouringPage() {
       <Section>
         <Container className="grid items-center gap-10 lg:grid-cols-[1fr_1.5fr] lg:gap-16">
           <Image
-            src="/touring/concert-sound-crew.webp"
-            alt="Two sound engineers at a mixing desk facing a concert stage"
+            src="/touring/live-bass-player.webp"
+            alt="Bass player and drummer performing on a stage"
             width={800}
             height={1000}
             sizes="(min-width: 1024px) 40vw, 100vw"
@@ -200,12 +200,12 @@ export default function TouringPage() {
             </Button>
           </div>
           <Image
-            src="/touring/trailer-ramp-open.webp"
-            alt="Black enclosed trailer with the rear ramp down and the side door open"
+            src="/touring/trailer-behind-van.webp"
+            alt="White enclosed trailer behind a black van, with mountains in the distance"
             width={960}
             height={720}
             sizes="(min-width: 1024px) 50vw, 100vw"
-            className="aspect-4/3 w-full rounded-xl object-cover max-lg:order-first"
+            className="aspect-4/3 w-full rounded-xl object-cover object-[8%_50%] max-lg:order-first"
           />
         </Container>
       </Section>

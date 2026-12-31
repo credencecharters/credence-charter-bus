@@ -33,11 +33,35 @@
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) * 1.4);
   --ease-settle: cubic-bezier(0.22, 1, 0.36, 1);
-  --animate-settle: settle 2.4s var(--ease-settle) both;
+  --animate-road: road 11s linear both;
+  --animate-approach: approach 11s cubic-bezier(0.3, 0.55, 0.45, 1) both;
+  --animate-progress: progress 9s linear both;
+  --animate-wipe: wipe 1.3s cubic-bezier(0.6, 0, 0.3, 1) both;
 
-  @keyframes settle {
+  @keyframes road {
+    to {
+      scale: 1.05;
+    }
+  }
+
+  @keyframes approach {
     from {
-      scale: 1.06;
+      scale: 0.56;
+    }
+  }
+
+  @keyframes progress {
+    from {
+      scale: 0 1;
+    }
+  }
+
+  @keyframes wipe {
+    from {
+      mask-position: 0 0;
+    }
+    to {
+      mask-position: 100% 0;
     }
   }
 }

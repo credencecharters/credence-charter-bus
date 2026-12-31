@@ -12,12 +12,12 @@ function PhotoCard({
   title,
   meta,
   summary,
-  frameClassName = "aspect-2/1",
+  frameClassName = "aspect-3/2",
   sizes = "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw",
 }: {
   as?: PhotoCardHeading
   href: string
-  image: { src: string; alt: string }
+  image: { src: string; alt: string; position?: string }
   title: string
   meta?: string
   summary?: string
@@ -37,6 +37,7 @@ function PhotoCard({
           alt={image.alt}
           fill
           sizes={sizes}
+          style={{ objectPosition: image.position }}
           className="object-cover transition-transform duration-700 ease-settle group-hover/photo:scale-[1.03]"
         />
       </div>

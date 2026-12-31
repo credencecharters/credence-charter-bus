@@ -1,0 +1,62 @@
+[
+  {
+    "label": "Canyons",
+    "alt": "White motor coach on a road below red rock cliffs",
+    "road": "/hero/road-canyon.webp",
+    "coach": "/hero/coach-canyon.webp",
+    "coachBox": {
+      "left": 9.313,
+      "top": 44.262,
+      "width": 36.138,
+      "height": 47.367
+    },
+    "coachOrigin": {
+      "x": 120.226,
+      "y": 55.517
+    },
+    "roadOrigin": {
+      "x": 52.759,
+      "y": 70.558
+    }
+  },
+  {
+    "label": "Mountains",
+    "alt": "White motor coach on a two-lane mountain road",
+    "road": "/hero/road-mountain.webp",
+    "coach": "/hero/coach-mountain.webp",
+    "coachBox": {
+      "left": 10.542,
+      "top": 51.01,
+      "width": 30.975,
+      "height": 40.6
+    },
+    "coachOrigin": {
+      "x": 120.226,
+      "y": 55.517
+    },
+    "roadOrigin": {
+      "x": 47.782,
+      "y": 73.55
+    }
+  },
+  {
+    "label": "Forests",
+    "alt": "White motor coach on a highway between a pine forest and a rock wall",
+    "road": "/hero/road-forest.webp",
+    "coach": "/hero/coach-forest.webp",
+    "coachBox": {
+      "left": 11.458,
+      "top": 46.75,
+      "width": 36.875,
+      "height": 48.333
+    },
+    "coachOrigin": {
+      "x": 120.226,
+      "y": 55.517
+    },
+    "roadOrigin": {
+      "x": 55.792,
+      "y": 73.583
+    }
+  }
+]

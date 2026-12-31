@@ -1,10 +1,6 @@
 import type { FleetImage } from "@/data/fleet"
 
-/**
- * The photos at the top of the inner pages, written by `npm run scenery`.
- * Generated scenes are described without a place name, because they are not
- * photos of a real place.
- */
+/** The photos at the top of the inner pages, written by `npm run photos`. */
 export const scenery = {
   coastHighway: {
     src: "/scenery/coast-highway.webp",
@@ -59,112 +55,117 @@ export const scenery = {
     src: "/scenery/friends-at-sunset.webp",
     alt: "Four friends standing by the water at sunset",
   },
-  concertStage: {
-    src: "/scenery/concert-stage.webp",
-    alt: "Two sound engineers at a mixing desk facing a concert stage",
-    position: "50% 30%",
+  blueRidgeOverlook: {
+    src: "/scenery/blue-ridge-overlook.webp",
+    alt: "Layers of the Blue Ridge Mountains in morning haze",
   },
-  woodedHighway: {
-    src: "/scenery/wooded-highway.webp",
-    alt: "Highway winding through wooded hills in fall",
+  monumentValleyRoad: {
+    src: "/scenery/monument-valley-road.webp",
+    alt: "Straight highway leading to the red buttes of Monument Valley",
+    position: "50% 55%",
   },
-  cityHighway: {
-    src: "/scenery/city-highway.webp",
-    alt: "Highway bridge leading into a city at dusk",
+  archesWindow: {
+    src: "/scenery/arches-window.webp",
+    alt: "Turret Arch seen through a sandstone window in Arches National Park",
+    position: "50% 70%",
   },
-  riverRoad: {
-    src: "/scenery/river-road.webp",
-    alt: "Road along a river into a small town below the mountains",
-  },
-  desertRoad: {
-    src: "/scenery/desert-road.webp",
-    alt: "Road through a desert of boulders and Joshua trees at sunset",
-  },
-  musicCitySkyline: {
-    src: "/scenery/music-city-skyline.webp",
-    alt: "Riverfront city skyline at sunset",
-    position: "10% 50%",
-  },
-  desertCity: {
-    src: "/scenery/desert-city.webp",
-    alt: "Resort hotels in a desert city at sunset",
-  },
-  mountainOverlook: {
-    src: "/scenery/mountain-overlook.webp",
-    alt: "Travelers beside their coach at an overlook above wooded mountains",
-    position: "60% 100%",
-  },
-  redwoodRoad: {
-    src: "/scenery/redwood-road.webp",
-    alt: "Visitors looking up at a giant redwood as a coach passes on the forest road",
-    position: "40% 50%",
-  },
-  valleyFarm: {
-    src: "/scenery/valley-farm.webp",
-    alt: "Coach on a country road above old barns in a green mountain valley",
-    position: "50% 80%",
-  },
-  desertGarden: {
-    src: "/scenery/desert-garden.webp",
-    alt: "Group walking to their coach among tall saguaro cactus",
-    position: "80% 50%",
-  },
-  badlandsRoad: {
-    src: "/scenery/badlands-road.webp",
-    alt: "Coach and its passengers at a roadside stop in striped badlands",
-    position: "75% 60%",
-  },
-  redRockRoad: {
-    src: "/scenery/red-rock-road.webp",
-    alt: "Coaches and tour groups on a desert road below red rock peaks",
-  },
-  sandstoneArches: {
-    src: "/scenery/sandstone-arches.webp",
-    alt: "Travelers near a curved desert road below two sandstone arches",
-    position: "30% 60%",
-  },
-  valleyOverlook: {
-    src: "/scenery/valley-overlook.webp",
-    alt: "Travelers photographing a valley of granite cliffs as a coach passes",
-    position: "70% 90%",
-  },
-  treeLinedStreet: {
-    src: "/scenery/tree-lined-street.webp",
-    alt: "Coaches parked along a tree-lined downtown street",
-    position: "55% 80%",
-  },
-  valleyHighway: {
-    src: "/scenery/valley-highway.webp",
-    alt: "Coaches on a highway leading into a mountain resort town",
-    position: "50% 60%",
-  },
-  duskCanyonRoad: {
-    src: "/scenery/dusk-canyon-road.webp",
-    alt: "Coaches following a winding canyon road at dusk",
-    position: "50% 60%",
-  },
-  mountainRoad: {
-    src: "/scenery/mountain-road.webp",
-    alt: "Coach on a mountain road through bright fall trees",
-    position: "80% 50%",
-  },
-  fallLakeRoad: {
-    src: "/scenery/fall-lake-road.webp",
-    alt: "Coach on a winding road through fall woods beside a small lake",
-    position: "50% 80%",
-  },
-  hillTown: {
-    src: "/scenery/hill-town.webp",
-    alt: "Road into a white-steepled town below wooded hills",
-    position: "20% 50%",
-  },
-  mountainCity: {
-    src: "/scenery/mountain-city.webp",
-    alt: "City skyline below a line of mountains at sunset",
-  },
-  prairieRoad: {
-    src: "/scenery/prairie-road.webp",
-    alt: "Road winding across open grassland between rocky hills",
+  mainStreetFlags: {
+    src: "/scenery/main-street-flags.webp",
+    alt: "American flags on the lampposts of a small-town main street",
     position: "50% 40%",
+  },
+  joshuaTreeRoad: {
+    src: "/scenery/joshua-tree-road.webp",
+    alt: "Desert highway lined with Joshua trees",
+    position: "50% 70%",
+  },
+  yosemiteValley: {
+    src: "/scenery/yosemite-valley.webp",
+    alt: "El Capitan and Bridalveil Fall above Yosemite Valley",
+    position: "50% 50%",
+  },
+  interstateValley: {
+    src: "/scenery/interstate-valley.webp",
+    alt: "Interstate highway running through green mountains",
+  },
+  downtownStorefronts: {
+    src: "/scenery/downtown-storefronts.webp",
+    alt: "Brick storefronts along a historic downtown street",
+    position: "50% 75%",
+  },
+  badlandsHikers: {
+    src: "/scenery/badlands-hikers.webp",
+    alt: "Hikers standing between striped cliffs in the Badlands",
+    position: "50% 75%",
+  },
+  redwoodHighway: {
+    src: "/scenery/redwood-highway.webp",
+    alt: "Two-lane road through tall redwood trees",
+    position: "50% 80%",
+  },
+  canyonRoadDusk: {
+    src: "/scenery/canyon-road-dusk.webp",
+    alt: "Winding road toward red canyon cliffs at dusk",
+    position: "50% 65%",
+  },
+  parkwayBend: {
+    src: "/scenery/parkway-bend.webp",
+    alt: "Mountain parkway curving along a wooded ridge",
+    position: "50% 50%",
+  },
+  fallHighway: {
+    src: "/scenery/fall-highway.webp",
+    alt: "Highway between golden aspen trees with mountains ahead",
+    position: "50% 75%",
+  },
+  vermontChurch: {
+    src: "/scenery/vermont-church.webp",
+    alt: "White church steeple among fall trees in Vermont",
+    position: "50% 45%",
+  },
+  lasVegasDusk: {
+    src: "/scenery/las-vegas-dusk.webp",
+    alt: "Las Vegas Strip hotels lit up at dusk",
+    position: "50% 60%",
+  },
+  brooklynBridgeTraffic: {
+    src: "/scenery/brooklyn-bridge-traffic.webp",
+    alt: "Evening traffic on the Brooklyn Bridge below the New York skyline",
+    position: "50% 60%",
+  },
+  desertBoulders: {
+    src: "/scenery/desert-boulders.webp",
+    alt: "Paved road past Joshua trees and desert boulders",
+    position: "50% 75%",
+  },
+  airportTravelers: {
+    src: "/scenery/airport-travelers.webp",
+    alt: "Two travelers walking past the windows of an airport terminal",
+    position: "50% 65%",
+  },
+  tetonHighway: {
+    src: "/scenery/teton-highway.webp",
+    alt: "Straight road toward the snow-covered Teton Range",
+    position: "50% 60%",
+  },
+  nashvilleSunset: {
+    src: "/scenery/nashville-sunset.webp",
+    alt: "Nashville skyline reflected in the Cumberland River at sunset",
+    position: "50% 18%",
+  },
+  plainsHighway: {
+    src: "/scenery/plains-highway.webp",
+    alt: "Two-lane highway across open grassland",
+    position: "50% 50%",
+  },
+  highPassRoad: {
+    src: "/scenery/high-pass-road.webp",
+    alt: "Road winding up to a snowy mountain pass",
+    position: "50% 70%",
+  },
+  bandOnStage: {
+    src: "/scenery/band-on-stage.webp",
+    alt: "Rock band on a stage lit in blue and orange",
+    position: "50% 35%",
   },
 } satisfies Record<string, FleetImage>

@@ -1,3 +1,4 @@
+import { siteConfig } from "@/config/site"
 import { scenery } from "@/data/scenery"
 
 export type FleetImage = {
@@ -45,12 +46,15 @@ export type FleetCategory = {
   images: {
     exterior: FleetImage
     interior: FleetImage
-    extra?: FleetImage[]
   }
   scene: FleetImage
   featured: boolean
   seo?: FleetSeo
 }
+
+const paymentAnswer = `We accept ${new Intl.ListFormat("en-US").format(
+  siteConfig.paymentMethods.map(({ label }) => label)
+)}. Your coordinator confirms the payment details and any deposit terms in writing with your itemized quote, before you commit.`
 
 export const fleetCategories: FleetCategory[] = [
   {
@@ -89,25 +93,15 @@ export const fleetCategories: FleetCategory[] = [
     ],
     images: {
       exterior: {
-        src: "/fleet/charter-bus-exterior.webp",
-        alt: "White motor coach parked in front of palm trees",
+        src: "/fleet/motor-coach-white.webp",
+        alt: "White motor coach with dark windows, seen from the front",
       },
       interior: {
-        src: "/fleet/charter-bus-interior.webp",
-        alt: "Motor coach cabin with black leather high-back seats",
+        src: "/fleet/motor-coach-cabin.webp",
+        alt: "Motor coach cabin with rows of reclining seats and overhead bins",
       },
-      extra: [
-        {
-          src: "/fleet/motor-coach-interior.webp",
-          alt: "Motor coach interior with high-back reclining seats",
-        },
-        {
-          src: "/fleet/motor-coach-exterior.webp",
-          alt: "Motor coach exterior parked and ready for a long-distance trip",
-        },
-      ],
     },
-    scene: scenery.mountainRoad,
+    scene: scenery.parkwayBend,
     featured: true,
     seo: {
       onBoard: [
@@ -288,8 +282,7 @@ export const fleetCategories: FleetCategory[] = [
         },
         {
           question: "What payment methods do you accept?",
-          answer:
-            "Payment details are confirmed with your coordinator when you book, along with any deposit terms that apply to your reservation. These are included in writing with your itemized quote before you commit.",
+          answer: paymentAnswer,
         },
         {
           question: "What happens if our plans change after booking?",
@@ -357,15 +350,15 @@ export const fleetCategories: FleetCategory[] = [
     ],
     images: {
       exterior: {
-        src: "/fleet/coach-bus-exterior.webp",
-        alt: "Coach bus exterior ready for boarding",
+        src: "/fleet/coach-bus-white.webp",
+        alt: "White coach bus parked outside a garage",
       },
       interior: {
-        src: "/fleet/motor-coach-interior.webp",
-        alt: "Coach bus interior with reclining seats",
+        src: "/fleet/coach-bus-cabin.webp",
+        alt: "Coach bus cabin with black high-back seats and an aisle light",
       },
     },
-    scene: scenery.fallLakeRoad,
+    scene: scenery.fallHighway,
     featured: false,
     seo: {
       onBoard: [
@@ -540,8 +533,7 @@ export const fleetCategories: FleetCategory[] = [
         },
         {
           question: "What payment methods do you accept?",
-          answer:
-            "Payment details are confirmed with your coordinator when you book, along with any deposit terms that apply to your reservation. These are included in writing with your itemized quote before you commit.",
+          answer: paymentAnswer,
         },
         {
           question: "What happens if our plans change after booking?",
@@ -604,15 +596,15 @@ export const fleetCategories: FleetCategory[] = [
     ],
     images: {
       exterior: {
-        src: "/fleet/mini-bus-exterior.webp",
-        alt: "Mini bus parked outside a venue",
+        src: "/fleet/mini-bus-black.webp",
+        alt: "Black mini bus with its door open on a city street",
       },
       interior: {
-        src: "/fleet/mini-bus-interior.webp",
-        alt: "Mini bus interior with comfortable forward-facing seats",
+        src: "/fleet/mini-bus-cabin.webp",
+        alt: "Mini bus cabin with two rows of black leather seats",
       },
     },
-    scene: scenery.hillTown,
+    scene: scenery.vermontChurch,
     featured: true,
     seo: {
       onBoard: [
@@ -790,8 +782,7 @@ export const fleetCategories: FleetCategory[] = [
         },
         {
           question: "What payment methods do you accept?",
-          answer:
-            "Payment details are confirmed with your coordinator when you book, along with any deposit terms that apply to your reservation. These are included in writing with your itemized quote before you commit.",
+          answer: paymentAnswer,
         },
         {
           question: "What happens if our plans change after booking?",
@@ -854,12 +845,12 @@ export const fleetCategories: FleetCategory[] = [
     ],
     images: {
       exterior: {
-        src: "/fleet/sprinter-van-exterior.webp",
-        alt: "Sprinter van parked curbside",
+        src: "/fleet/sprinter-van-black.webp",
+        alt: "Black Sprinter van parked on a sunny street",
       },
       interior: {
-        src: "/fleet/sprinter-van-interior.webp",
-        alt: "Sprinter van interior with executive seating",
+        src: "/fleet/sprinter-van-cabin.webp",
+        alt: "Sprinter van seats seen through the open side door",
       },
     },
     scene: scenery.friendsAtSunset,
@@ -1032,8 +1023,7 @@ export const fleetCategories: FleetCategory[] = [
         },
         {
           question: "What payment methods do you accept?",
-          answer:
-            "Payment details are confirmed with your coordinator when you book, along with any deposit terms that apply to your reservation. These are included in writing with your itemized quote before you commit.",
+          answer: paymentAnswer,
         },
         {
           question: "What happens if our plans change after booking?",
@@ -1093,12 +1083,12 @@ export const fleetCategories: FleetCategory[] = [
     ],
     images: {
       exterior: {
-        src: "/fleet/school-bus-exterior.webp",
-        alt: "Yellow school bus parked and ready for a group",
+        src: "/fleet/school-bus-yellow.webp",
+        alt: "Yellow school bus parked beside a tree-lined road",
       },
       interior: {
-        src: "/fleet/school-bus-interior.webp",
-        alt: "School bus interior with bench seating",
+        src: "/fleet/school-bus-cabin.webp",
+        alt: "School bus aisle with bench seats on both sides",
       },
     },
     scene: scenery.gettysburg,
@@ -1265,8 +1255,7 @@ export const fleetCategories: FleetCategory[] = [
         },
         {
           question: "What payment methods do you accept?",
-          answer:
-            "Payment details are confirmed with your coordinator when you book, along with any deposit terms that apply to your reservation. These are included in writing with your itemized quote before you commit.",
+          answer: paymentAnswer,
         },
         {
           question: "What happens if our plans change after booking?",
@@ -1329,15 +1318,15 @@ export const fleetCategories: FleetCategory[] = [
     ],
     images: {
       exterior: {
-        src: "/fleet/party-bus-exterior.webp",
-        alt: "Party bus exterior at night",
+        src: "/fleet/party-bus-white.webp",
+        alt: "White party bus with dark windows, seen from the front",
       },
       interior: {
-        src: "/fleet/party-bus-interior.webp",
-        alt: "Party bus interior with wraparound seating and accent lighting",
+        src: "/fleet/party-bus-cabin.webp",
+        alt: "Party bus lounge with leather sofas, screens, and blue lighting",
       },
     },
-    scene: scenery.desertCity,
+    scene: scenery.lasVegasDusk,
     featured: false,
     seo: {
       onBoard: [
@@ -1495,8 +1484,7 @@ export const fleetCategories: FleetCategory[] = [
         },
         {
           question: "What payment methods do you accept?",
-          answer:
-            "Payment details are confirmed with your coordinator when you book, along with any deposit terms that apply to your reservation. These are included in writing with your itemized quote before you commit.",
+          answer: paymentAnswer,
         },
         {
           question: "What happens if our plans change after booking?",
@@ -1557,15 +1545,15 @@ export const fleetCategories: FleetCategory[] = [
     ],
     images: {
       exterior: {
-        src: "/fleet/stretch-limo-exterior.webp",
-        alt: "Stretch limousine parked outside a venue",
+        src: "/fleet/limousine-white.webp",
+        alt: "White stretch limousine in a driveway",
       },
       interior: {
-        src: "/fleet/stretch-limo-interior.webp",
-        alt: "Stretch limousine interior with leather seating and bar",
+        src: "/fleet/limousine-toast.webp",
+        alt: "Friends raising champagne glasses inside a limousine",
       },
     },
-    scene: scenery.mountainCity,
+    scene: scenery.brooklynBridgeTraffic,
     featured: false,
     seo: {
       onBoard: [
@@ -1723,8 +1711,7 @@ export const fleetCategories: FleetCategory[] = [
         },
         {
           question: "What payment methods do you accept?",
-          answer:
-            "Payment details are confirmed with your coordinator when you book, along with any deposit terms that apply to your reservation. These are included in writing with your itemized quote before you commit.",
+          answer: paymentAnswer,
         },
         {
           question: "What happens if our plans change after booking?",
@@ -1785,15 +1772,15 @@ export const fleetCategories: FleetCategory[] = [
     ],
     images: {
       exterior: {
-        src: "/fleet/suv-exterior.webp",
-        alt: "Black luxury SUV parked curbside",
+        src: "/fleet/suv-black.webp",
+        alt: "Black Chevrolet Suburban parked on a street",
       },
       interior: {
-        src: "/fleet/suv-interior.webp",
-        alt: "Luxury SUV interior with leather seating",
+        src: "/fleet/suv-cabin.webp",
+        alt: "Quilted black leather rear seats of an SUV",
       },
     },
-    scene: scenery.desertRoad,
+    scene: scenery.desertBoulders,
     featured: false,
     seo: {
       onBoard: [
@@ -1951,8 +1938,7 @@ export const fleetCategories: FleetCategory[] = [
         },
         {
           question: "What payment methods do you accept?",
-          answer:
-            "Payment details are confirmed with your coordinator when you book, along with any deposit terms that apply to your reservation. These are included in writing with your itemized quote before you commit.",
+          answer: paymentAnswer,
         },
         {
           question: "What happens if our plans change after booking?",
@@ -2013,12 +1999,12 @@ export const fleetCategories: FleetCategory[] = [
     ],
     images: {
       exterior: {
-        src: "/fleet/sedan-exterior.webp",
-        alt: "Executive sedan parked in front of a building",
+        src: "/fleet/sedan-black.webp",
+        alt: "Black Cadillac sedan in front of city buildings",
       },
       interior: {
-        src: "/fleet/sedan-interior.webp",
-        alt: "Executive sedan interior with leather seats",
+        src: "/fleet/sedan-cabin.webp",
+        alt: "Sedan interior with black leather front seats",
       },
     },
     scene: scenery.philadelphiaSkyline,
@@ -2179,8 +2165,7 @@ export const fleetCategories: FleetCategory[] = [
         },
         {
           question: "What payment methods do you accept?",
-          answer:
-            "Payment details are confirmed with your coordinator when you book, along with any deposit terms that apply to your reservation. These are included in writing with your itemized quote before you commit.",
+          answer: paymentAnswer,
         },
         {
           question: "What happens if our plans change after booking?",
