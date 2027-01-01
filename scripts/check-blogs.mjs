@@ -107,7 +107,7 @@ function checkHref(slug, href, origin) {
  * and are reported as a backlog so progress through the corpus is visible.
  */
 const CHARTER_STANDARD = {
-  phrase: /charter bus|bus rental|motorcoach|group transportation/i,
+  phrase: /charter bus|bus rental|motorcoach|group transportation|sprinter van rental/i,
   vehicles: "/fleet/",
   quote: "/quote",
 }

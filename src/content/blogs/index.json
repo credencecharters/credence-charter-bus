@@ -150,6 +150,42 @@
     "source": "original"
   },
   {
+    "slug": "field-trip-bus-cost",
+    "title": "How Much Does a Field Trip Bus Cost? A Budget Guide for Schools",
+    "seoTitle": "Field Trip Bus Rental Cost: A School Budget Guide",
+    "excerpt": "What a field trip bus rental costs depends on hours, miles and dates. How to work out the cost per student, cut the bill, and find grants for buses.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/services/capitol-visitors.webp",
+      "alt": "Visitors and families in front of the United States Capitol on a sunny day",
+      "width": 1800,
+      "height": 1013
+    },
+    "source": "original"
+  },
+  {
+    "slug": "how-much-to-tip-charter-bus-driver",
+    "title": "How Much to Tip a Charter Bus, Party Bus or Limo Driver",
+    "seoTitle": "How Much to Tip a Charter Bus Driver: Bus & Limo Guide",
+    "excerpt": "How much to tip a charter bus driver, a party bus driver or a limo driver, who should collect it, and how to check if gratuity is already on the bill.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/services/coach-passengers.webp",
+      "alt": "Passengers in their seats on a coach during a group trip",
+      "width": 1800,
+      "height": 1198
+    },
+    "source": "original"
+  },
+  {
     "slug": "how-to-rent-a-tour-bus-for-a-band",
     "title": "How to Rent a Tour Bus for Your Band",
     "seoTitle": "Tour Bus Rental for Bands: How to Book, Step by Step",
@@ -165,6 +201,43 @@
       "alt": "Three musicians playing on a smoky stage under blue and orange lights",
       "width": 1800,
       "height": 1140
+    },
+    "source": "original"
+  },
+  {
+    "slug": "inside-a-tour-bus",
+    "title": "Inside a Tour Bus: A Walk From the Front Door to the Back Lounge",
+    "seoTitle": "Inside a Tour Bus: Layout, Floor Plans and Rooms",
+    "excerpt": "What does a tour bus look like inside? A room by room walk through the layout, with 8, 10 and 12 bunk floor plans and how to choose between them.",
+    "date": "2027-01-01",
+    "topic": "touring",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/touring/entertainer-rear-seating.webp",
+      "alt": "Back lounge of a tour bus with a curved sofa, a table, and two screens",
+      "width": 1200,
+      "height": 800
+    },
+    "source": "original"
+  },
+  {
+    "slug": "kentucky-derby-group-transportation",
+    "title": "Kentucky Derby Group Transportation: How to Get There by Charter Bus",
+    "seoTitle": "Kentucky Derby Charter Bus & Group Transportation",
+    "excerpt": "Planning Kentucky Derby group transportation for May 1, 2027? Charter bus parking, road closures, drive times to Louisville and what to book first.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/scenery/interstate-valley.webp",
+      "alt": "Interstate highway running through a wide green valley",
+      "width": 1800,
+      "height": 1200
     },
     "source": "original"
   },
@@ -205,6 +278,60 @@
     "source": "original"
   },
   {
+    "slug": "party-bus-rental-cost",
+    "title": "Party Bus Rental Cost, and How a Party Bus Compares With a Limo",
+    "seoTitle": "Party Bus Rental Cost per Hour & Party Bus vs Limo",
+    "excerpt": "How party bus rental cost per hour works, what moves the price, how many hours to book, and when a limo or a sprinter van is the better deal.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/fleet/party-bus-white.webp",
+      "alt": "White party bus with dark windows, parked and ready for a group",
+      "width": 1020,
+      "height": 680
+    },
+    "source": "original"
+  },
+  {
+    "slug": "prom-party-bus-and-limo-guide",
+    "title": "Prom Party Bus and Limo Guide for Students and Parents",
+    "seoTitle": "Prom Party Bus Rental & Limo Guide for Parents",
+    "excerpt": "Booking a prom party bus rental or limo? When to reserve, how to split the cost, what parents should ask, and a sample schedule for the night.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/services/wedding-limousine.webp",
+      "alt": "White limousine waiting at the side of the road for its passengers",
+      "width": 1800,
+      "height": 1200
+    },
+    "source": "original"
+  },
+  {
+    "slug": "school-bus-rental-guide",
+    "title": "Can You Rent a School Bus? Rules, Uses and What It Costs",
+    "seoTitle": "Can You Rent a School Bus? School Bus Rental Guide",
+    "excerpt": "Yes, you can rent a school bus with a driver. How school bus rental works, state rules on yellow buses, how many adults fit, and what sets the price.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/fleet/school-bus-yellow.webp",
+      "alt": "Yellow school bus parked and ready for a group trip",
+      "width": 740,
+      "height": 494
+    },
+    "source": "original"
+  },
+  {
     "slug": "short-term-bus-rental-contracts",
     "title": "Two and Three Month Bus Contracts: A Practical Guide",
     "seoTitle": "2–3 Month Bus Rental Contracts for Short-Term Shuttles",
@@ -224,9 +351,9 @@
   },
   {
     "slug": "sleeper-bus-rental-guide",
-    "title": "What Is a Sleeper Bus? A Look Inside a Coach With Beds",
-    "seoTitle": "Sleeper Bus Rental Guide: Bunks, Showers & Layouts",
-    "excerpt": "A plain guide to sleeper bus rental: how many people a coach with bunk beds sleeps, what the lounge, galley, and shower are like, and who rents one.",
+    "title": "What Is a Sleeper Bus? Who Rents One and How It Works",
+    "seoTitle": "What Is a Sleeper Bus? Sleeper Bus Rental Guide",
+    "excerpt": "A plain guide to sleeper bus rental: how many people a coach with beds sleeps, who rents one, the rules on board, what to pack, and how to book.",
     "date": "2027-01-01",
     "topic": "touring",
     "state": "",
@@ -256,6 +383,24 @@
       "alt": "Baseball team standing along the foul line before a game",
       "width": 1800,
       "height": 1440
+    },
+    "source": "original"
+  },
+  {
+    "slug": "sprinter-van-rental-with-driver",
+    "title": "Sprinter Van Rental With a Driver: How It Works and When to Book One",
+    "seoTitle": "Sprinter Van Rental With Driver: How It Works",
+    "excerpt": "A sprinter van rental with a driver seats 10 to 14 people. What it costs by the hour or day, how it compares, and when to choose one.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/fleet/sprinter-van-black.webp",
+      "alt": "Black sprinter van with tinted windows, seen from the front corner",
+      "width": 1100,
+      "height": 723
     },
     "source": "original"
   },
@@ -313,6 +458,24 @@
       "alt": "Downtown Nashville skyline above the Cumberland River at sunset",
       "width": 1800,
       "height": 1350
+    },
+    "source": "original"
+  },
+  {
+    "slug": "wedding-shuttle-cost",
+    "title": "Wedding Shuttle Cost: How to Budget for Guest Transportation",
+    "seoTitle": "Wedding Shuttle Cost: Guest Bus Rental Budget Guide",
+    "excerpt": "What a wedding shuttle bus rental costs comes down to hours, vehicles and runs. How to count riders, plan the loops and word the invitation.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/scenery/vermont-church.webp",
+      "alt": "White country church with a tall steeple among fall trees, a typical wedding venue outside town",
+      "width": 1800,
+      "height": 1200
     },
     "source": "original"
   },

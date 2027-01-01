@@ -121,6 +121,9 @@ export const services: Service[] = [
       "marathon-transportation-guide",
       "church-group-transportation-guide",
       "festival-and-concert-transportation",
+      "kentucky-derby-group-transportation",
+      "party-bus-rental-cost",
+      "how-much-to-tip-charter-bus-driver",
     ],
   },
   {
@@ -170,8 +173,11 @@ export const services: Service[] = [
     relatedFleetSlugs: ["sprinter-vans", "suvs", "sedans", "mini-buses"],
     guideSlugs: [
       "airport-bus-and-van-charter",
+      "sprinter-van-rental-with-driver",
       "black-car-service-guide",
       "black-suv-service-for-executives",
+      "executive-black-car-service",
+      "how-much-to-tip-charter-bus-driver",
     ],
   },
   {
@@ -273,8 +279,11 @@ export const services: Service[] = [
     relatedFleetSlugs: ["limousines", "party-buses", "mini-buses", "school-buses"],
     guideSlugs: [
       "how-to-rent-a-charter-bus-for-a-wedding",
+      "wedding-shuttle-cost",
+      "party-bus-rental-cost",
+      "prom-party-bus-and-limo-guide",
       "charter-bus-vs-mini-bus",
-      "how-much-does-it-cost-to-rent-a-charter-bus",
+      "how-much-to-tip-charter-bus-driver",
     ],
   },
   {
@@ -427,6 +436,9 @@ export const services: Service[] = [
     relatedFleetSlugs: ["school-buses", "coach-buses", "mini-buses"],
     guideSlugs: [
       "planning-a-school-trip-by-charter-bus",
+      "field-trip-bus-cost",
+      "school-bus-rental-guide",
+      "prom-party-bus-and-limo-guide",
       "gettysburg-pennsylvania",
       "charter-bus-sizes-seating-capacity-guide",
     ],
