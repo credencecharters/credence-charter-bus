@@ -1,9 +1,10 @@
-import Image from "next/image"
 import Link from "next/link"
 
 import type { BlogSummary } from "@/data/blogs"
 import { formatBlogDate, framedAspect } from "@/lib/blog-format"
+import { withPreview } from "@/lib/photos"
 import { Card, CardContent } from "@/components/ui/card"
+import { Photo } from "@/components/site/photo"
 
 function BlogCardGrid({ posts }: { posts: BlogSummary[] }) {
   return (
@@ -11,15 +12,12 @@ function BlogCardGrid({ posts }: { posts: BlogSummary[] }) {
       {posts.map((post, index) => (
         <li key={post.slug}>
           <Card className="relative h-full transition-shadow duration-150 hover:shadow-md">
-            <Image
-              src={post.heroImage.src}
-              alt={post.heroImage.alt}
-              width={post.heroImage.width}
-              height={post.heroImage.height}
+            <Photo
+              {...withPreview(post.heroImage)}
               loading={index < 3 ? "eager" : "lazy"}
               sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
               style={{ aspectRatio: framedAspect(post.heroImage, 1.3, 1.9) }}
-              className="w-full bg-muted object-cover"
+              className="w-full bg-muted"
             />
             <CardContent className="flex flex-col">
               <p className="text-sm text-muted-foreground">

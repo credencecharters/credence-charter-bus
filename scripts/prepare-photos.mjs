@@ -1,4 +1,4 @@
-import { mkdirSync, readdirSync } from "node:fs"
+import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs"
 import { dirname, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 
@@ -10,6 +10,15 @@ const groups = ["fleet", "touring", "services", "scenery", "hero"]
 const MAX_WIDTH = 1800
 const HERO_WIDTH = 2400
 const QUALITY = 82
+
+/**
+ * The large photos at the top of a page also get ready-made AVIF files, because
+ * the host takes about a second to resize a photo nobody has asked for yet.
+ */
+const TOP_WIDTHS = [828, 1280, 1536, MAX_WIDTH]
+const HERO_WIDTHS = [828, 1280, 1920, HERO_WIDTH]
+const isTopPhoto = (name) =>
+  /^(scenery|hero)\//.test(name) || name === "touring/star-silver"
 
 const blog = (file) => `public/blogs/${file}.webp`
 const original = (file) => `assets/background/${file}.jpg`
@@ -78,6 +87,34 @@ async function extendLeft(photo, extra) {
   return sharp(wide, { raw: { width, height, channels } })
 }
 
+const topWidths = new Map()
+
+async function writeTopSizes(name, photo, fullWidth) {
+  const wanted = name.startsWith("hero/") ? HERO_WIDTHS : TOP_WIDTHS
+  const widths = [
+    ...new Set(wanted.map((width) => Math.min(width, fullWidth))),
+  ]
+  await Promise.all(
+    widths.map((width) =>
+      sharp(photo)
+        .resize({ width })
+        .avif({ quality: 55 })
+        .toFile(resolve(root, `public/sized/${name}-${width}.avif`))
+    )
+  )
+  return widths
+}
+
+/** A tiny blurred copy that goes into the page and shows until the photo loads. */
+async function previewOf(name) {
+  const preview = await sharp(resolve(root, `public/${name}.webp`))
+    .resize({ width: 32 })
+    .blur(1.2)
+    .webp({ quality: 40 })
+    .toBuffer()
+  return `data:image/webp;base64,${preview.toString("base64")}`
+}
+
 async function writePhoto(name) {
   const {
     from,
@@ -98,20 +135,29 @@ async function writePhoto(name) {
       height: Math.floor((height * (bottom - top)) / 100),
     })
     .modulate({ brightness })
-  const info = await (extra ? await extendLeft(photo, extra) : photo)
+  const cut = await (extra ? await extendLeft(photo, extra) : photo)
     .resize(
       name.startsWith("hero/")
         ? { width: HERO_WIDTH }
         : { width: MAX_WIDTH, withoutEnlargement: true }
     )
+    .toColorspace("srgb")
+    .png({ compressionLevel: 1 })
+    .toBuffer()
+  const info = await sharp(cut)
     .webp({ quality: QUALITY })
     .toFile(resolve(root, `public/${name}.webp`))
+  if (isTopPhoto(name)) {
+    topWidths.set(name, await writeTopSizes(name, cut, info.width))
+  }
   return `${name} ${info.width}x${info.height} ${Math.round(info.size / 1024)}KB`
 }
 
+rmSync(resolve(root, "public/sized"), { recursive: true, force: true })
 const names = new Set(Object.keys(edits))
 for (const group of groups) {
   mkdirSync(resolve(root, "public", group), { recursive: true })
+  mkdirSync(resolve(root, "public/sized", group), { recursive: true })
   for (const file of readdirSync(resolve(sourceDir, group))) {
     names.add(`${group}/${file.replace(/\.jpg$/, "")}`)
   }
@@ -122,3 +168,17 @@ await sharp(resolve(sourceDir, "hero/blue-ridge-coach.jpg"))
   .resize({ width: 1200, height: 630, position: "bottom" })
   .jpeg({ quality: 86 })
   .toFile(resolve(root, "public/hero/share.jpg"))
+
+const blogPhotos = readdirSync(resolve(root, "public/blogs")).map(
+  (file) => `blogs/${file.replace(/\.webp$/, "")}`
+)
+const photoData = await Promise.all(
+  [...[...names].sort(), ...blogPhotos].map(async (name) => [
+    `/${name}.webp`,
+    { preview: await previewOf(name), widths: topWidths.get(name) },
+  ])
+)
+writeFileSync(
+  resolve(root, "src/data/photo-files.json"),
+  `${JSON.stringify(Object.fromEntries(photoData), null, 1)}\n`
+)

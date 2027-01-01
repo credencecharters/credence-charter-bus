@@ -3,6 +3,7 @@ import Link from "next/link";
 import { touringQuoteLink } from "@/config/nav";
 import { fleetCategories } from "@/data/fleet";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
+import { withPreview } from "@/lib/photos";
 import { pageMetadata } from "@/lib/seo";
 import { CheckList } from "@/components/ui/check-list";
 import { Container } from "@/components/ui/container";
@@ -28,7 +29,7 @@ const vehicles = fleetCategories.map(({ slug, name, capacity, images }) => ({
   slug,
   name,
   capacity,
-  image: images.exterior,
+  image: withPreview(images.exterior),
 }));
 
 export default function QuotePage() {

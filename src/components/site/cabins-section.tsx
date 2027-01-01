@@ -1,9 +1,10 @@
-import Image from "next/image"
 import Link from "next/link"
 
 import { fleetCategories } from "@/data/fleet"
+import { withPreview } from "@/lib/photos"
 import { Container } from "@/components/ui/container"
 import { Section, SectionHeading } from "@/components/ui/section"
+import { Photo } from "@/components/site/photo"
 
 const cabins = ["motor-coaches", "limousines", "sprinter-vans", "suvs"].flatMap(
   (slug) => fleetCategories.filter((category) => category.slug === slug)
@@ -25,12 +26,10 @@ function CabinsSection() {
             key={cabin.slug}
             className="relative aspect-4/3 overflow-hidden bg-primary-deep transition-[flex-grow] duration-700 ease-settle focus-within:grow-[2.6]! hover:grow-[2.6]! lg:aspect-auto lg:min-w-0 lg:flex-1 lg:first:grow-[2.6] lg:group-hover/cabins:first:grow"
           >
-            <Image
-              src={cabin.images.interior.src}
-              alt={cabin.images.interior.alt}
+            <Photo
+              {...withPreview(cabin.images.interior)}
               fill
               sizes="(min-width: 1024px) 65vw, (min-width: 640px) 50vw, 100vw"
-              className="object-cover"
             />
             <Link
               href={`/fleet/${cabin.slug}`}

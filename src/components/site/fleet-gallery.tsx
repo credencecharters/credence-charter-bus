@@ -1,21 +1,21 @@
 "use client"
 
 import * as React from "react"
-import Image from "next/image"
 import { ChevronLeft, ChevronRight } from "lucide-react"
 
 import type { FleetImage } from "@/data/fleet"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
+import { Photo } from "@/components/site/photo"
 
-const frameClass = "aspect-3/2 object-cover"
+const frameClass = "aspect-3/2"
 
 function FleetGallery({
   images,
   label,
   sizes = "(min-width: 1200px) 1200px, 100vw",
 }: {
-  images: FleetImage[]
+  images: (FleetImage & { preview?: string })[]
   label: string
   sizes?: string
 }) {
@@ -49,13 +49,11 @@ function FleetGallery({
 
   if (images.length < 2) {
     return (
-      <Image
-        src={images[0].src}
-        alt={images[0].alt}
+      <Photo
+        {...images[0]}
         width={1600}
         height={1067}
         sizes={sizes}
-        style={{ objectPosition: images[0].position }}
         className={cn(frameClass, "w-full rounded-xl ring-1 ring-foreground/10")}
       />
     )
@@ -75,14 +73,12 @@ function FleetGallery({
           className="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain rounded-xl ring-1 ring-foreground/10 scrollbar-none [&::-webkit-scrollbar]:hidden"
         >
           {images.map((image) => (
-            <Image
+            <Photo
               key={image.src}
-              src={image.src}
-              alt={image.alt}
+              {...image}
               width={1600}
               height={1067}
               sizes={sizes}
-              style={{ objectPosition: image.position }}
               className={cn(frameClass, "w-full shrink-0 snap-center")}
             />
           ))}
@@ -131,13 +127,12 @@ function FleetGallery({
                   : "opacity-65 hover:opacity-100"
               )}
             >
-              <Image
-                src={image.src}
+              <Photo
+                {...image}
                 alt=""
                 width={320}
                 height={213}
                 sizes="160px"
-                style={{ objectPosition: image.position }}
                 className={cn(frameClass, "w-20 sm:w-28")}
               />
             </button>

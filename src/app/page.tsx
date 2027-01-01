@@ -1,5 +1,6 @@
 import { siteConfig } from "@/config/site";
 import { JsonLd, webPageJsonLd } from "@/lib/jsonld";
+import { withPreview } from "@/lib/photos";
 import { pageMetadata } from "@/lib/seo";
 import { services } from "@/data/services";
 import { CabinsSection } from "@/components/site/cabins-section";
@@ -40,7 +41,7 @@ export default function Home() {
         services={services.map(({ slug, name, image }) => ({
           slug,
           name,
-          image,
+          image: withPreview(image),
         }))}
       />
       <HomeTouringSection />

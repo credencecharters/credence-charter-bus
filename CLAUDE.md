@@ -159,6 +159,9 @@ All in `next.config.ts` unless noted.
 - **Photos** are served as AVIF or WebP, with sizes up to 2560px, and cached for a year. A changed photo needs a new file name.
 - **`/locations` lists the 8 largest cities of each state** and links to the state page for the rest. All 16,397 on one page made it 4.5 MB. Do not go back.
 - Only the photo at the top of a page is preloaded. Preloading more slows that one down.
+- **No photo may leave an empty area while it loads (user request, 1 Jan 2027).** On the live site a page opened in 0.2 s and its top photo came a second later, because Vercel resizes a photo on its first request, again after every deploy, and tells browsers not to keep it. So `npm run photos` writes ready-made AVIF files for the `scenery` and `hero` photos into `public/sized/` (cached for a year) and a tiny blurred copy of every photo, blogs included, into `src/data/photo-files.json`. Run it after adding any photo or blog picture; it takes about four minutes.
+- Show photos with `Photo` (`components/site/photo.tsx`) and `{...withPreview(image)}` from `lib/photos.ts`, not with `next/image` directly. That file is server only, so client components get the preview through their props. `PageHero` and the home slideshow use `TopPhoto` and `topPhoto()`, which stops the build when a photo has no ready-made sizes.
+- `TopPhoto` must stay a client component: the server renders the 404 page into every page, and a preload in a server component would fetch the 404 photo everywhere.
 
 ## Forms share behavior, not layout
 

@@ -1,12 +1,13 @@
-import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
 import { fleetCategories } from "@/data/fleet"
+import { withPreview } from "@/lib/photos"
 import { Button } from "@/components/ui/button"
 import { Container } from "@/components/ui/container"
 import { Section, SectionHeading } from "@/components/ui/section"
 import { AmenityTags } from "@/components/site/amenity-tags"
+import { Photo } from "@/components/site/photo"
 import { VehicleQuoteLink } from "@/components/site/vehicle-quote-link"
 
 const motorCoaches = fleetCategories.filter(
@@ -36,12 +37,10 @@ function HomeCoachesSection() {
             className="mt-12 grid overflow-hidden rounded-xl bg-card ring-1 ring-border lg:grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)]"
           >
             <div className="relative aspect-3/2 bg-muted lg:aspect-auto">
-              <Image
-                src={category.images.exterior.src}
-                alt={category.images.exterior.alt}
+              <Photo
+                {...withPreview(category.images.exterior)}
                 fill
                 sizes="(min-width: 1024px) 64vw, 100vw"
-                className="object-cover"
               />
             </div>
             <div className="flex flex-col justify-center p-6 sm:p-8">

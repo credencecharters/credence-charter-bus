@@ -1,12 +1,12 @@
 "use client"
 
 import * as React from "react"
-import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
 import { cn } from "@/lib/utils"
 import { Container } from "@/components/ui/container"
+import { Photo } from "@/components/site/photo"
 
 const FIRST_PHOTO = "sports-team-travel"
 
@@ -16,7 +16,7 @@ function ServicesPanel({
   services: {
     slug: string
     name: string
-    image: { src: string; alt: string; position?: string }
+    image: { src: string; alt: string; position?: string; preview?: string }
   }[]
 }) {
   const [active, setActive] = React.useState(FIRST_PHOTO)
@@ -26,16 +26,14 @@ function ServicesPanel({
       <Container className="grid gap-10 py-14 sm:py-16 lg:grid-cols-[1.55fr_1fr] lg:items-center lg:gap-16 lg:py-24">
         <div className="relative aspect-3/2 overflow-hidden rounded-xl bg-primary-deep">
           {services.map(({ slug, image }) => (
-            <Image
+            <Photo
               key={slug}
-              src={image.src}
-              alt={image.alt}
+              {...image}
               aria-hidden={slug !== active}
               fill
               sizes="(min-width: 1024px) 60vw, 100vw"
-              style={{ objectPosition: image.position }}
               className={cn(
-                "object-cover transition-opacity duration-500",
+                "transition-opacity duration-500",
                 slug !== FIRST_PHOTO && "max-lg:hidden",
                 slug !== active && "opacity-0"
               )}

@@ -1,10 +1,9 @@
-import Image from "next/image"
-
-import type { FleetCategory } from "@/data/fleet"
+import type { FleetCategory, FleetImage } from "@/data/fleet"
 import { needsReturnLeg, type QuoteRequest } from "@/lib/quote"
+import { Photo } from "@/components/site/photo"
 
 export type QuoteVehicle = Pick<FleetCategory, "slug" | "name" | "capacity"> & {
-  image: FleetCategory["images"]["exterior"]
+  image: FleetImage & { preview?: string }
 }
 
 const dayFormat = new Intl.DateTimeFormat("en-US", {
@@ -62,13 +61,11 @@ function QuoteSheet({
         Your quote
       </h2>
       <div className="relative aspect-video bg-muted">
-        <Image
+        <Photo
           key={image.src}
-          src={image.src}
-          alt={image.alt}
+          {...image}
           fill
           sizes="(min-width: 1024px) 24rem, 100vw"
-          className="object-cover"
         />
       </div>
       <div className="px-6 pt-2 pb-6">

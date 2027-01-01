@@ -1,9 +1,10 @@
-import Image from "next/image"
 import Link from "next/link"
 import { ArrowLeft } from "lucide-react"
 
-import { Container } from "@/components/ui/container"
+import { topPhoto } from "@/lib/photos"
 import { cn } from "@/lib/utils"
+import { Container } from "@/components/ui/container"
+import { TopPhoto } from "@/components/site/top-photo"
 
 /**
  * `overlap` leaves room at the bottom for content that is pulled up over the
@@ -28,19 +29,17 @@ function PageHero({
   className?: string
   children?: React.ReactNode
 }) {
+  const photo = image && { position: "50% 60%", ...topPhoto(image) }
+
   return (
     <section className="relative bg-primary-deep text-primary-foreground">
-      {image && (
+      {photo && (
         <div className="relative aspect-video lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-3/4">
-          <Image
-            src={image.src}
-            alt={image.alt}
+          <TopPhoto
+            {...photo}
             fill
-            preload
             fetchPriority="high"
             sizes="(min-width: 1024px) 75vw, 100vw"
-            style={{ objectPosition: image.position ?? "50% 60%" }}
-            className="object-cover"
           />
           <div className="absolute inset-0 bg-linear-to-t from-primary-deep to-transparent to-35% lg:bg-linear-to-r lg:via-primary-deep/75 lg:via-30% lg:to-70%" />
         </div>
@@ -49,7 +48,7 @@ function PageHero({
         <div
           className={cn(
             "flex flex-col items-start justify-center py-10 sm:py-12 lg:py-14",
-            image && "pt-4 sm:pt-6 lg:min-h-[28vw] lg:w-1/2 lg:pr-6",
+            photo && "pt-4 sm:pt-6 lg:min-h-[28vw] lg:w-1/2 lg:pr-6",
             overlap && "pb-24 sm:pb-24 lg:pb-28"
           )}
         >

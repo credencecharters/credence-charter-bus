@@ -1,13 +1,13 @@
-import Image from "next/image";
-
 import { siteConfig } from "@/config/site";
 import { scenery } from "@/data/scenery";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
+import { withPreview } from "@/lib/photos";
 import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
 import { PageHero } from "@/components/site/page-hero";
+import { Photo } from "@/components/site/photo";
 import { PhotoCard } from "@/components/site/photo-card";
 import { QuoteActions } from "@/components/site/quote-actions";
 import { StatsBand } from "@/components/site/stats-band";
@@ -116,13 +116,15 @@ export default function AboutPage() {
               time, and a human being on the phone whenever you need one.
             </p>
           </div>
-          <Image
-            src="/services/coach-passengers.webp"
-            alt="Passengers in blue and tan leather seats on a coach"
+          <Photo
+            {...withPreview({
+              src: "/services/coach-passengers.webp",
+              alt: "Passengers in blue and tan leather seats on a coach",
+            })}
             width={1800}
             height={1200}
             sizes="(min-width: 1024px) 50vw, 100vw"
-            className="aspect-3/2 w-full rounded-xl object-cover ring-1 ring-foreground/10"
+            className="aspect-3/2 w-full rounded-xl ring-1 ring-foreground/10"
           />
         </Container>
       </Section>

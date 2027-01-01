@@ -1,6 +1,6 @@
-import Image from "next/image"
-
+import { withPreview } from "@/lib/photos"
 import { Container } from "@/components/ui/container"
+import { Photo } from "@/components/site/photo"
 import { QuoteActions } from "@/components/site/quote-actions"
 
 function CtaBand({
@@ -15,12 +15,11 @@ function CtaBand({
   return (
     <section className="relative overflow-hidden bg-primary-deep">
       <div className="relative aspect-7/4 md:absolute md:inset-y-0 md:right-0 md:aspect-auto md:w-full md:max-w-[73rem]">
-        <Image
-          src="/fleet/motor-coach-wide.webp"
-          alt=""
+        <Photo
+          {...withPreview({ src: "/fleet/motor-coach-wide.webp", alt: "" })}
           fill
           sizes="(min-width: 1314px) 1314px, 168vw"
-          className="object-cover object-right md:object-[46%_50%]"
+          className="bg-right object-right md:bg-[46%_50%] md:object-[46%_50%]"
         />
         <div className="absolute inset-0 bg-linear-to-t from-primary-deep to-transparent to-35% md:bg-linear-to-r md:via-primary-deep/75 md:via-35% md:to-62%" />
       </div>

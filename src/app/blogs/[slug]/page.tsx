@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -18,6 +17,7 @@ import {
   wordCount,
 } from "@/lib/blog-format";
 import { blogId, breadcrumbJsonLd, JsonLd, organizationId } from "@/lib/jsonld";
+import { withPreview } from "@/lib/photos";
 import { pageMetadata } from "@/lib/seo";
 import { BulletList } from "@/components/ui/bullet-list";
 import { Button } from "@/components/ui/button";
@@ -27,6 +27,7 @@ import { InlineText } from "@/components/ui/inline-text";
 import { Section } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
 import { PageHero } from "@/components/site/page-hero";
+import { Photo } from "@/components/site/photo";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -140,16 +141,13 @@ export default async function BlogPostPage({ params }: Props) {
       <Section className="flow-root pt-0 sm:pt-0 lg:pt-0">
         <Container className="relative -mt-14 max-w-4xl lg:-mt-16">
           <article>
-            <Image
-              src={post.heroImage.src}
-              alt={post.heroImage.alt}
-              width={post.heroImage.width}
-              height={post.heroImage.height}
+            <Photo
+              {...withPreview(post.heroImage)}
               preload
               fetchPriority="high"
               sizes="(min-width: 1024px) 56rem, 100vw"
               style={{ aspectRatio: framedAspect(post.heroImage, 1.4, 2) }}
-              className="w-full rounded-xl bg-muted object-cover ring-1 ring-foreground/10"
+              className="w-full rounded-xl bg-muted ring-1 ring-foreground/10"
             />
             <div className="mt-4">
               {post.body.slice(0, breakAt).map((block, index) => (
@@ -157,14 +155,11 @@ export default async function BlogPostPage({ params }: Props) {
               ))}
             </div>
             {post.extraImage && (
-              <Image
-                src={post.extraImage.src}
-                alt={post.extraImage.alt}
-                width={post.extraImage.width}
-                height={post.extraImage.height}
+              <Photo
+                {...withPreview(post.extraImage)}
                 sizes="(min-width: 1024px) 56rem, 100vw"
                 style={{ aspectRatio: framedAspect(post.extraImage, 1.4, 2) }}
-                className="mt-10 w-full rounded-xl bg-muted object-cover ring-1 ring-foreground/10"
+                className="mt-10 w-full rounded-xl bg-muted ring-1 ring-foreground/10"
               />
             )}
             <div>

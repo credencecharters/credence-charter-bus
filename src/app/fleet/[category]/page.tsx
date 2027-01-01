@@ -11,6 +11,7 @@ import {
   vehicleTitle,
 } from "@/data/fleet";
 import { breadcrumbJsonLd, faqJsonLd, JsonLd, serviceJsonLd } from "@/lib/jsonld";
+import { withPreview } from "@/lib/photos";
 import { pageMetadata } from "@/lib/seo";
 import { BulletDot, BulletList } from "@/components/ui/bullet-list";
 import { Button } from "@/components/ui/button";
@@ -100,7 +101,10 @@ export default async function FleetCategoryPage({ params }: Props) {
         <Container className="grid gap-10 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)] lg:gap-14">
           <div>
             <FleetGallery
-              images={[category.images.exterior, category.images.interior]}
+              images={[
+                withPreview(category.images.exterior),
+                withPreview(category.images.interior),
+              ]}
               label={category.name}
               sizes="(min-width: 1024px) 65vw, 100vw"
             />

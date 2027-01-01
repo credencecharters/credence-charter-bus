@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -7,6 +6,7 @@ import { touringQuoteLink } from "@/config/nav";
 import { siteConfig } from "@/config/site";
 import { getTouringVehicle, touringVehicles } from "@/data/touring";
 import { breadcrumbJsonLd, JsonLd, serviceJsonLd } from "@/lib/jsonld";
+import { withPreview } from "@/lib/photos";
 import { pageMetadata } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 import { BulletList } from "@/components/ui/bullet-list";
@@ -16,6 +16,7 @@ import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { FleetGallery } from "@/components/site/fleet-gallery";
 import { PageHero } from "@/components/site/page-hero";
+import { Photo } from "@/components/site/photo";
 import { QuoteActions } from "@/components/site/quote-actions";
 import { SpecCard } from "@/components/site/spec-card";
 import { TouringQuoteSection } from "@/components/site/touring-quote-section";
@@ -84,7 +85,7 @@ export default async function TouringVehiclePage({ params }: Props) {
         <Container className="grid gap-10 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)] lg:gap-14">
           <div className="flex min-w-0 flex-col gap-10">
             <FleetGallery
-              images={images}
+              images={images.map(withPreview)}
               label={vehicle.name}
               sizes="(min-width: 1024px) 65vw, 100vw"
             />
@@ -169,15 +170,14 @@ export default async function TouringVehiclePage({ params }: Props) {
                 )}
               >
                 {detailImages.map((image) => (
-                  <Image
+                  <Photo
                     key={image.src}
-                    src={image.src}
-                    alt={image.alt}
+                    {...withPreview(image)}
                     width={600}
                     height={750}
                     sizes="(min-width: 1024px) 324px, 50vw"
                     className={cn(
-                      "aspect-4/5 w-full rounded-xl object-cover",
+                      "aspect-4/5 w-full rounded-xl",
                       detailImages.length > 1 && "lg:aspect-square",
                     )}
                   />
@@ -204,13 +204,12 @@ export default async function TouringVehiclePage({ params }: Props) {
                   className="overflow-hidden rounded-xl bg-card ring-1 ring-border"
                 >
                   {option.image ? (
-                    <Image
-                      src={option.image.src}
-                      alt={option.image.alt}
+                    <Photo
+                      {...withPreview(option.image)}
                       width={960}
                       height={640}
                       sizes="(min-width: 768px) 50vw, 100vw"
-                      className="aspect-3/2 w-full object-cover"
+                      className="aspect-3/2 w-full"
                     />
                   ) : null}
                   <div className="p-6">

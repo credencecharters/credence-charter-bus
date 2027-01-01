@@ -116,6 +116,16 @@ const nextConfig: NextConfig = {
     return [
       { source: "/(.*)", headers: securityHeaders },
       {
+        // Safe for a year: a changed photo always gets a new file name.
+        source: "/sized/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
         source: "/brand/:path*",
         headers: [
           {

@@ -1,11 +1,12 @@
-import Image from "next/image"
 import Link from "next/link"
 
 import type { FleetCategory, FleetImage } from "@/data/fleet"
 import type { TouringVehicle } from "@/data/touring"
 import { touringQuoteLink } from "@/config/nav"
+import { withPreview } from "@/lib/photos"
 import { Button } from "@/components/ui/button"
 import { AmenityTags } from "@/components/site/amenity-tags"
+import { Photo } from "@/components/site/photo"
 import { VehicleQuoteLink } from "@/components/site/vehicle-quote-link"
 
 function VehicleCard({
@@ -32,13 +33,11 @@ function VehicleCard({
         tabIndex={-1}
         className="relative block aspect-3/2 overflow-hidden bg-muted"
       >
-        <Image
-          src={image.src}
-          alt={image.alt}
+        <Photo
+          {...withPreview(image)}
           fill
           sizes="(min-width: 768px) 50vw, 100vw"
-          style={{ objectPosition: image.position }}
-          className="object-cover transition-transform duration-700 ease-settle group-hover/vehicle:scale-[1.03]"
+          className="transition-transform duration-700 ease-settle group-hover/vehicle:scale-[1.03]"
         />
       </Link>
       <div className="flex flex-1 flex-col p-5 sm:p-6">

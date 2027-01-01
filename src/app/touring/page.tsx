@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 import { touringQuoteLink } from "@/config/nav";
@@ -16,6 +15,7 @@ import {
   JsonLd,
   webPageJsonLd,
 } from "@/lib/jsonld";
+import { withPreview } from "@/lib/photos";
 import { pageMetadata } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
@@ -23,6 +23,7 @@ import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { FaqGrid } from "@/components/site/faq-grid";
 import { PageHero } from "@/components/site/page-hero";
+import { Photo } from "@/components/site/photo";
 import { QuoteActions } from "@/components/site/quote-actions";
 import { TouringQuoteSection } from "@/components/site/touring-quote-section";
 import { TouringVehicleCard } from "@/components/site/vehicle-card";
@@ -126,10 +127,9 @@ export default function TouringPage() {
           />
           <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-6">
             {interiors.map((image, index) => (
-              <Image
+              <Photo
                 key={image.src}
-                src={image.src}
-                alt={image.alt}
+                {...withPreview(image)}
                 width={1200}
                 height={800}
                 sizes={
@@ -138,7 +138,7 @@ export default function TouringPage() {
                     : "(min-width: 768px) 33vw, 50vw"
                 }
                 className={cn(
-                  "aspect-3/2 w-full rounded-xl object-cover",
+                  "aspect-3/2 w-full rounded-xl",
                   index < 2 ? "md:col-span-3" : "md:col-span-2",
                   index === 0 && "col-span-2",
                 )}
@@ -150,13 +150,15 @@ export default function TouringPage() {
 
       <Section>
         <Container className="grid items-center gap-10 lg:grid-cols-[1fr_1.5fr] lg:gap-16">
-          <Image
-            src="/touring/live-bass-player.webp"
-            alt="Bass player and drummer performing on a stage"
+          <Photo
+            {...withPreview({
+              src: "/touring/live-bass-player.webp",
+              alt: "Bass player and drummer performing on a stage",
+            })}
             width={800}
             height={1000}
             sizes="(min-width: 1024px) 40vw, 100vw"
-            className="aspect-4/3 w-full rounded-xl object-cover lg:aspect-4/5"
+            className="aspect-4/3 w-full rounded-xl lg:aspect-4/5"
           />
           <div>
             <SectionHeading title="Who we take on tour" />
@@ -199,13 +201,16 @@ export default function TouringPage() {
               <Link href="/touring/equipment-trailers">See the trailers</Link>
             </Button>
           </div>
-          <Image
-            src="/touring/trailer-behind-van.webp"
-            alt="White enclosed trailer behind a black van, with mountains in the distance"
+          <Photo
+            {...withPreview({
+              src: "/touring/trailer-behind-van.webp",
+              alt: "White enclosed trailer behind a black van, with mountains in the distance",
+              position: "8% 50%",
+            })}
             width={960}
             height={720}
             sizes="(min-width: 1024px) 50vw, 100vw"
-            className="aspect-4/3 w-full rounded-xl object-cover object-[8%_50%] max-lg:order-first"
+            className="aspect-4/3 w-full rounded-xl max-lg:order-first"
           />
         </Container>
       </Section>

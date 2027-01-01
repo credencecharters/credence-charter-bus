@@ -1,7 +1,8 @@
-import Image from "next/image"
 import Link from "next/link"
 
+import { withPreview } from "@/lib/photos"
 import { cn } from "@/lib/utils"
+import { Photo } from "@/components/site/photo"
 
 type PhotoCardHeading = "h2" | "h3"
 
@@ -32,13 +33,11 @@ function PhotoCard({
           frameClassName
         )}
       >
-        <Image
-          src={image.src}
-          alt={image.alt}
+        <Photo
+          {...withPreview(image)}
           fill
           sizes={sizes}
-          style={{ objectPosition: image.position }}
-          className="object-cover transition-transform duration-700 ease-settle group-hover/photo:scale-[1.03]"
+          className="transition-transform duration-700 ease-settle group-hover/photo:scale-[1.03]"
         />
       </div>
       <div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
