@@ -103,6 +103,32 @@ Free of copyright: CC0, Public Domain Mark, or a US government work, as the last
 | charter-bus-rental-tampa-1.webp | Downtown Tampa towers and palm trees on the Hillsborough River | https://www.flickr.com/photos/54593278@N03/50904886968 | U.S. Customs and Border Protection | US Government work |
 | charter-bus-rental-washington-dc-1.webp | United States Capitol in early morning light | https://www.flickr.com/photos/41284017@N08/3877636547 | U.S. Department of Agriculture | Public Domain Mark |
 
+## Touring and black car guides, added 2 Jan 2027 (Unsplash)
+
+Unsplash License: free for commercial use, no attribution required. None is marked as AI-made, and none matches a photo in the Liberty repository or on this site (compared on 2 Jan 2027).
+
+| File (`public/blogs/`) | Subject | Source | Photographer |
+|---|---|---|---|
+| tour-bus-etiquette-1.webp | Pile of sneakers left in the corner of a wood-paneled entry | https://unsplash.com/photos/photography-of-assorted-color-shoes-lot-on-box-Np_nvRuhpUo | Jakob Owens |
+| a-day-in-the-life-on-a-tour-bus-1.webp | Band setting up on a club stage with a road case in front | https://unsplash.com/photos/band-setting-up-equipment-on-a-stage-847kWQ7KsZE | Spencer Plouzek |
+| a-day-in-the-life-on-a-tour-bus-2.webp | Guitars, amps and a drum kit ready on a stage with a blue curtain | https://unsplash.com/photos/a-group-of-musical-instruments-sitting-on-top-of-a-stage--CNzKwgiAeI | Fine Photographics |
+| what-to-pack-for-tour-1.webp | Soft brown duffel bag packed and waiting on a wood floor | https://unsplash.com/photos/brown-duffel-bag-beside-white-and-brown-wooden-chair-9XiN0r2NWSM | Erol Ahmed |
+| how-to-sleep-on-a-sleeper-bus-1.webp | Two-lane highway at nightfall seen through a windshield in North Dakota | https://unsplash.com/photos/car-driving-on-highway-at-dusk-vKT2qeBIyXI | Anthony Maw |
+| eating-and-cooking-on-tour-1.webp | Small camper kitchen with a cooktop, a sink and an acoustic guitar | https://unsplash.com/photos/brown-acoustic-guitar-on-black-steel-stand-g4oQpCaX6lw | Clay Banks |
+| star-coach-vs-crew-bus-1.webp | Drum riser and ladder on a dark stage during setup | https://unsplash.com/photos/drum-set-on-stage-with-orange-screen-background-sl60M7GBu0U | Ivan Lom |
+| touring-in-an-rv-1.webp | White Class C motorhome parked in the desert near Joshua Tree, California | https://unsplash.com/photos/white-and-brown-rv-on-brown-field-under-blue-sky-during-daytime-bMXxA60beWs | Barthelemy de Mazenod |
+| touring-in-an-rv-2.webp | Motorhomes in a parking lot below the cliffs of Zion National Park, Utah | https://unsplash.com/photos/a-parking-lot-in-front-of-a-mountain-range-YlGkAsrVRNY | Zoshua Colah |
+| tour-bus-for-comedians-theater-and-podcast-tours-1.webp | Microphone on a stand in front of a red stage curtain | https://unsplash.com/photos/black-microphone-on-red-curtain-DG8kp9B-eRA | Joshua Hoehne |
+| how-to-pack-a-band-trailer-1.webp | Stacked road cases marked No Tip, ready to load | https://unsplash.com/photos/a-room-filled-with-lots-of-different-types-of-cases-u_k1KYobo9k | Mike Dias |
+| where-do-tour-buses-park-1.webp | Loading docks between tall buildings on the Upper East Side of Manhattan | https://unsplash.com/photos/semi-trailer-at-city-loading-dock-O4swH2h7JXQ | Maven Cost Segregation |
+| planning-a-summer-festival-tour-1.webp | Crowd in front of an outdoor festival stage in Denver in the evening | https://unsplash.com/photos/people-gathering-on-concert-during-daytime-AOKgCxezZjY | Colin Lloyd |
+| first-time-band-tour-checklist-1.webp | Small club stage set with amps, drums and guitar cases before a show | https://unsplash.com/photos/a-dark-stage-with-musical-instruments-awaits-1dHjSI6aQZc | Brooke Balentine |
+| first-time-band-tour-checklist-2.webp | Guitar, amp and red drum kit set up on an outdoor stage | https://unsplash.com/photos/a-jazz-guitar-and-drum-set-on-an-outdoor-stage-esrro1YauU0 | Jonathan Borba |
+| black-car-vs-taxi-vs-rideshare-1.webp | Dark car and yellow taxis at a crosswalk in Manhattan | https://unsplash.com/photos/a-busy-city-street-d4ioDQNhDm0 | Diane Picchiottino |
+| black-car-airport-transfer-1.webp | Baggage claim at LaGuardia Airport in New York with a taxi sign in the background | https://unsplash.com/photos/a-luggage-carousel-in-an-airport-with-a-large-screen-nTHnC5-z334 | Eric Prouzet |
+| corporate-black-car-service-1.webp | LaSalle Street in downtown Chicago at night, with a car passing the lit Board of Trade tower | https://unsplash.com/photos/cars-on-road-in-between-high-rise-buildings-during-night-time-w_YR2Ay350s | Dylan LaPierre |
+| black-car-service-for-special-events-1.webp | Radio City Music Hall marquee lit up at night in New York | https://unsplash.com/photos/radio-city-music-hall-marquee-at-night-CLP8pnCUWfU | NIR HIMI |
+
 ## Home hero slideshow — added 9 Aug 2026 (owner-supplied, Pexels)
 
 Pexels License: free for commercial use, no attribution required. Originals are in `assets/background/`. `npm run photos` writes the site files.

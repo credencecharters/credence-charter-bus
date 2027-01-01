@@ -1,0 +1,311 @@
+{
+  "slug": "star-coach-vs-crew-bus",
+  "title": "Star Coach vs. Crew Bus: What's the Difference?",
+  "seoTitle": "Star Coach vs. Crew Bus: How a Two-Bus Tour Works",
+  "excerpt": "A star coach carries the artist, a crew bus carries the crew. See who rides where, when each one leaves, how drivers rest, and where both park.",
+  "date": "2027-01-02",
+  "topic": "touring",
+  "state": "",
+  "stateAbbr": "",
+  "stateSlug": "",
+  "heroImage": {
+    "src": "/blogs/star-coach-vs-crew-bus-1.webp",
+    "alt": "Drum riser and ladder on a dark stage during setup",
+    "width": 1600,
+    "height": 901
+  },
+  "extraImage": {
+    "src": "/touring/star-galley.webp",
+    "alt": "Star coach kitchen with a stone counter, sink and microwave",
+    "width": 1500,
+    "height": 1001
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "On a tour with two vehicles, the star coach carries the artist and the crew bus carries the people who build the show. That is the short answer. The useful part is what follows from it: two departure times, two drivers, two bunk lists, and twice the parking. This guide is about running both. If you are choosing one coach for one group, read our comparison of an [entertainer coach and a star coach](/blogs/entertainer-coach-vs-star-coach) instead."
+    },
+    {
+      "type": "h2",
+      "text": "What is a crew bus?"
+    },
+    {
+      "type": "p",
+      "text": "A crew bus is a job, not a model. It is normally an [entertainer coach](/touring/entertainer-coaches) with rows of bunks, booked for the people who work on the show. Most of the other names you will hear also describe who is inside."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Crew bus: sound, lighting, video, rigging, and backline, with the people who manage them.",
+        "Band bus: the musicians, and often the tour manager.",
+        "Artist bus or star bus: the headliner and a few close people, usually in a star coach.",
+        "Production bus: on a large tour, the crew bus that must get there first. It carries the production manager, the stage manager, and the department heads.",
+        "A party, B party, and C party: some tours use letters. A is the artist's own group, B is the band and dancers, and C is the crew."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Companies do not all use these words in the same way. When you ask for a quote, say how many people and what they do."
+    },
+    {
+      "type": "h2",
+      "text": "Star coach and crew bus side by side"
+    },
+    {
+      "type": "table",
+      "columns": [
+        "What to compare",
+        "Star coach",
+        "Crew bus"
+      ],
+      "rows": [
+        [
+          "Who rides",
+          "The artist, an assistant, security, sometimes family",
+          "Sound, lights, video, backline, and their managers. On many two-bus tours, the band as well"
+        ],
+        [
+          "Sleeps",
+          "About 4 to 8",
+          "Usually 12 to 16"
+        ],
+        [
+          "Layout",
+          "Private bedroom at the rear, lounge, kitchen or kitchenette",
+          "Bunks, front lounge, galley, and a rear lounge on selected coaches"
+        ],
+        [
+          "Leaves",
+          "When the artist is ready, that night or later",
+          "When the last case is loaded"
+        ],
+        [
+          "Must arrive",
+          "Before soundcheck or the first interview",
+          "Before load-in, which can be 7 a.m."
+        ],
+        [
+          "What goes wrong",
+          "The driver waits for hours with nobody on board",
+          "Load-out runs late and the drive is too long for the hours left"
+        ],
+        [
+          "Ask for first",
+          "A quiet place to park, with power",
+          "A shower, one spare bunk, and room for cases"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why do the two buses leave at different times?"
+    },
+    {
+      "type": "p",
+      "text": "Because they wait for different things. The crew cannot go until the stage is empty. The artist can, and does not have to be at the next venue when it opens. Here is one night with a show that ends at 11 p.m. and a 300-mile drive, at an average of 55 miles an hour with one 30-minute stop."
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Time",
+        "Crew bus",
+        "Star coach"
+      ],
+      "rows": [
+        [
+          "11:00 p.m.",
+          "Load-out starts",
+          "The driver checks the coach"
+        ],
+        [
+          "12:15 a.m.",
+          "Cases are still moving",
+          "Leaves"
+        ],
+        [
+          "1:45 a.m.",
+          "Head count, then leaves",
+          "On the road"
+        ],
+        [
+          "6:15 a.m.",
+          "On the road",
+          "Arrives and parks where nobody has to move it"
+        ],
+        [
+          "7:45 a.m.",
+          "Arrives at the venue",
+          "Everyone is asleep"
+        ],
+        [
+          "8:00 a.m.",
+          "Load-in",
+          "Quiet until noon"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Now move load-in to 7 a.m., and the night no longer works for the crew. You need a shorter drive, a faster load-out, or a later call at the next venue. Do this math for every date before you confirm the routing. It finds the bad nights while you can still change them."
+    },
+    {
+      "type": "h2",
+      "text": "How do the drivers' hours work with two buses?"
+    },
+    {
+      "type": "p",
+      "text": "Each driver has a separate clock. Federal rules (49 CFR 395.5) let a bus driver drive for up to 10 hours after 8 hours in a row off duty. Driving must stop after 15 hours on duty. Weekly limits apply as well. Waiting counts as on-duty time when the driver has to stay ready to work, so a star coach driver on standby all evening uses up hours without moving a mile."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Give each driver a firm departure time, and call when it changes.",
+        "Let the driver go off duty once the coach is parked, and do not plan errands.",
+        "Do not move the star coach from the venue to a hotel in the afternoon. It can break the rest that tonight's drive depends on.",
+        "Book two quiet hotel rooms that are ready in the morning. Normal check-in is hours too late.",
+        "Do not count on one driver to cover for the other. Both worked last night."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For daytime runs to a radio station or a hotel, use a van or [event transportation](/services/event-transportation) and leave both coaches where they are. The [guide to overnight drives](/blogs/tour-routing-overnight-drives) covers distances and days off."
+    },
+    {
+      "type": "h2",
+      "text": "Who gets which bunk on a crew bus?"
+    },
+    {
+      "type": "p",
+      "text": "Often, seniority decides. A stage manager who wrote about theater tours for USITT, the United States Institute for Theatre Technology, says that the crew usually picks in that order. It is fair, but it ignores the alarm clocks. A mixed rule works better: put the people who get up first nearest to the door, on the lower levels, so they do not climb over anyone at 6:30."
+    },
+    {
+      "type": "p",
+      "text": "Keep one bunk empty for bags, and post the bunk list beside the door. Once a bunk has a name, it keeps that name until the tour ends."
+    },
+    {
+      "type": "p",
+      "text": "Local stagehands are hired in each city and do not travel. A substitute who joins for a week does, and needs a real bunk, not a sofa that someone else wants to sit on. Guests are the tour manager's decision, and some tours do not allow them overnight. Ask the operator for the highest number of people who may ride, and treat it as fixed."
+    },
+    {
+      "type": "h2",
+      "text": "When should you add a second or third bus?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Stay with one bus while everyone fits with a bunk to spare and can live with one schedule.",
+        "Add a second when you pass that number, or when the artist and the crew need to be in different places at 7 a.m.",
+        "Add it earlier if a voice has to last. Load-in at dawn and sleep until noon do not fit on the same bus.",
+        "Add a third when the crew alone fills one, or when the band wants its own."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Large tours go far beyond three. One arena tour in 2016 moved with 28 trailers of gear and 20 tour buses."
+    },
+    {
+      "type": "h2",
+      "text": "Where do two or three tour buses park?"
+    },
+    {
+      "type": "p",
+      "text": "Many touring coaches are 45 feet long. Two need 90 feet and three need 135 before you add the gaps between them, and a [14-foot trailer](/touring/equipment-trailers) adds its own length and the hitch. Venues differ more than you would think. These two publish their details:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Providence Performing Arts Center, Rhode Island: the loading pad holds one trailer or one tour bus, and up to three buses can park on a nearby street with a traffic permit. There is no shore power.",
+        "The Parker, Fort Lauderdale, Florida: bus parking beside the loading dock, with four 50-amp shore power connections."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "So ask every venue the same five questions. How many coaches can you take? Can a trailer stay attached? How many power connections are there, and of what size? Who applies for the street permit? Where does the second coach wait if the first is late?"
+    },
+    {
+      "type": "h2",
+      "text": "What should each bus carry?"
+    },
+    {
+      "type": "p",
+      "text": "Put the trailer behind the crew bus if that coach can tow one, because the gear is needed at load-in and the artist is not. Give the crew the shower when you can have only one. If neither coach has one, book a shower room, which is a hotel room where the crew can wash after load-out. The production desk belongs on the crew bus too."
+    },
+    {
+      "type": "p",
+      "text": "The [star coach](/touring/star-coaches) needs less than people think: quiet, power, and a place to hang clothes. Put a printed day sheet, a first aid kit, and a phone list on both."
+    },
+    {
+      "type": "h2",
+      "text": "Questions about running two buses"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "Do both buses have to come from the same company?",
+          "answer": "No, and on a busy weekend they may not. It helps when one person handles both bookings. Give both drivers the same day sheet and the same contact."
+        },
+        {
+          "question": "Which bus does the tour manager ride?",
+          "answer": "Often the artist's, while the production manager rides with the crew. Some tours do the opposite. What matters is that each bus has one person in charge."
+        },
+        {
+          "question": "Can the opening act ride on the crew bus?",
+          "answer": "Only if there are free bunks and the tour manager agrees. Settle the dates, the luggage, and the guest rules in writing before the first show."
+        },
+        {
+          "question": "What if one bus breaks down?",
+          "answer": "Ask each operator for the plan before the tour starts. Then decide who must reach load-in no matter what, because the other bus may have room for only a few people."
+        },
+        {
+          "question": "Can a crew member sleep on the star coach for one night?",
+          "answer": "If the artist agrees and there is a bed or a bunk for that person. Ask first, every time."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to put in a request for two buses"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "How many people sleep on each bus, and what they do",
+        "The list of cities, with the end of the show and the next load-in for each date",
+        "The features that each bus must have, and those that would be nice",
+        "Which bus should tow, and the size of your largest case",
+        "Dates when only one bus is needed",
+        "One contact for each bus"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "We arrange both coaches, and a partner company operates them, whether the tour starts in [Charlotte](/locations/north-carolina/charlotte) or Seattle. Floor plans, towing, and driver arrangements are confirmed with the quote. Send the list above through the [touring quote form](/touring#touring-quote), even if half of the dates are still on hold."
+    }
+  ],
+  "planningLinks": [
+    {
+      "label": "Star coaches with a private bedroom",
+      "href": "/touring/star-coaches"
+    },
+    {
+      "label": "Entertainer coaches, sleeping 12 to 16",
+      "href": "/touring/entertainer-coaches"
+    },
+    {
+      "label": "Enclosed trailers for gear",
+      "href": "/touring/equipment-trailers"
+    },
+    {
+      "label": "Request a touring quote",
+      "href": "/touring#touring-quote"
+    }
+  ],
+  "relatedPostSlugs": [
+    "entertainer-coach-vs-star-coach",
+    "tour-routing-overnight-drives",
+    "tour-bus-for-comedians-theater-and-podcast-tours"
+  ],
+  "source": "original",
+  "reviewed": true
+}

@@ -112,7 +112,8 @@ const CHARTER_STANDARD = {
   quote: "/quote",
 }
 const TOURING_STANDARD = {
-  phrase: /tour bus|sleeper (?:bus|coach)|entertainer coach|star coach/i,
+  phrase:
+    /tour bus|sleeper (?:bus|coach)|entertainer coach|star coach|touring in an rv/i,
   vehicles: "/touring/",
   quote: "/touring#touring-quote",
 }

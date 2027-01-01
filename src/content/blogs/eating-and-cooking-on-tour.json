@@ -1,0 +1,301 @@
+{
+  "slug": "eating-and-cooking-on-tour",
+  "title": "Eating and Cooking on the Road",
+  "seoTitle": "Tour Bus Food: Eating and Cooking on the Road",
+  "excerpt": "Plan tour bus food that people will eat: what a galley can cook, a shopping list for 12, safe temperatures, allergies, riders, and buyouts.",
+  "date": "2027-01-02",
+  "topic": "touring",
+  "state": "",
+  "stateAbbr": "",
+  "stateSlug": "",
+  "heroImage": {
+    "src": "/blogs/eating-and-cooking-on-tour-1.webp",
+    "alt": "Small camper kitchen with a cooktop, a sink and an acoustic guitar",
+    "width": 1600,
+    "height": 1067
+  },
+  "extraImage": {
+    "src": "/touring/entertainer-galley.webp",
+    "alt": "Entertainer coach galley between the front sofas and the bunks",
+    "width": 1200,
+    "height": 800
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Tour bus food has two jobs. It has to feed people at strange hours, and it must not make anyone sick a day's drive from home. Both are easier than they sound when somebody plans the week instead of the next meal. This guide covers what you can cook on board, what to buy for a coach of 12, and the temperatures that matter. It also shows how to write a hospitality rider that brings you food you will finish."
+    },
+    {
+      "type": "h2",
+      "text": "Cooking on a tour bus: what can the galley do?"
+    },
+    {
+      "type": "p",
+      "text": "Less than a home kitchen, and more than people expect. Most [entertainer coaches](/touring/entertainer-coaches) have a galley with a refrigerator and storage for food. A microwave or a cooktop comes on selected coaches, so ask before you plan a menu around one."
+    },
+    {
+      "type": "table",
+      "columns": [
+        "What is on board",
+        "Good for",
+        "Leave it out"
+      ],
+      "rows": [
+        [
+          "Refrigerator and counter",
+          "Wraps, salads, yogurt, overnight oats, boiled eggs, cold cooked chicken",
+          "Anything raw"
+        ],
+        [
+          "Microwave, on selected coaches",
+          "Soup, oatmeal, rice pouches, baked potatoes, leftovers",
+          "Fish, popcorn, and other food that the whole coach will smell"
+        ],
+        [
+          "Cooktop, on selected coaches",
+          "Eggs, pasta, quesadillas",
+          "Deep frying, and raw meat for a crowd"
+        ],
+        [
+          "A [touring RV](/touring/touring-rvs) kitchen",
+          "A simple one-pan dinner on a night off",
+          "Cooking while the RV is on the road"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Cook only while the vehicle is parked. Hot oil and a sudden stop do not go together. The US Fire Administration adds two rules for RV kitchens that fit a coach as well: stay with the food or turn the burner off, and keep an extinguisher within reach."
+    },
+    {
+      "type": "p",
+      "text": "Ask the driver before you plug in a toaster, a kettle, or a slow cooker. Anything that makes heat draws a lot of power, and two at once can trip a breaker."
+    },
+    {
+      "type": "h2",
+      "text": "Four food safety numbers to tape inside a cabinet"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "40 °F: the refrigerator stays at this or colder. Put a thermometer inside, because the dial rarely shows the real temperature.",
+        "2 hours: the longest that perishable food may sit out. Above 90 °F, the limit is one hour, and a hot car counts.",
+        "140 °F: hot food stays at this or hotter. Some warming trays hold only 110 to 120 °F, which is not enough.",
+        "165 °F: leftovers are reheated to this. Cover them, stir, let them stand, and check with a food thermometer. Bring soups and sauces to a boil."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The two-hour rule is the one that tours break. Pizza that arrives at 11:30 p.m. belongs in the refrigerator or the trash by 1:30 a.m., and by then most of the coach is in bed. Give one person that job each night."
+    },
+    {
+      "type": "p",
+      "text": "Power matters too. A refrigerator that stays closed keeps food cold for about four hours after the power stops. Ask what runs it when the engine is off. Throw out perishable food that has been above 40 °F for more than two hours, even if it smells fine."
+    },
+    {
+      "type": "h2",
+      "text": "A shopping list for a coach of 12"
+    },
+    {
+      "type": "p",
+      "text": "Shop for two days, not for two weeks. The refrigerator is small, and it only works when air can move around the food. If the venues cover lunch and dinner, the coach has to cover breakfast and the hour after the show. For 12 people and two days, that is 24 breakfasts and 24 late meals."
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Buy",
+        "How much to start with",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Breakfast",
+          "24 portions",
+          "Oatmeal, yogurt, boiled eggs, bread. People wake up hours apart"
+        ],
+        [
+          "Fruit",
+          "36 pieces",
+          "Bananas, apples, clementines: nothing that needs a knife"
+        ],
+        [
+          "Vegetables",
+          "6 large bags, ready to eat",
+          "Carrots, snap peas, washed salad"
+        ],
+        [
+          "Protein",
+          "24 portions",
+          "Cooked chicken, hummus, cheese, bean salad"
+        ],
+        [
+          "Late meals",
+          "24 portions",
+          "Soup, wraps, rice bowls"
+        ],
+        [
+          "Dry shelf",
+          "One box",
+          "Oats, crackers, rice pouches, olive oil, salt, hot sauce"
+        ],
+        [
+          "Water",
+          "One case, plus large jugs",
+          "The jugs are for refills"
+        ],
+        [
+          "Not food",
+          "One bag",
+          "Food thermometer, lidded containers, marker and tape, trash bags, dish soap, paper towels"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Before the first shop, ask everyone three questions. What do you eat for breakfast? What can you not eat? What will you miss by day ten? After two days, cut whatever is left over from the list."
+    },
+    {
+      "type": "h2",
+      "text": "How do you buy groceries with a 45-foot coach?"
+    },
+    {
+      "type": "p",
+      "text": "Mostly, you do not take the coach. Many shows have a runner, a local person hired for the day to fetch things. Hand over the grocery list in the morning, with brands and quantities. Delivery works as well: give the address of the stage door, a name, and a time after load-in."
+    },
+    {
+      "type": "p",
+      "text": "Do not ask the driver to take the coach to the store in the afternoon. That drive can break the driver's rest, and federal rules require eight hours off in a row before a fresh ten hours of driving. Our guide to [overnight drives](/blogs/tour-routing-overnight-drives) explains how those hours work."
+    },
+    {
+      "type": "p",
+      "text": "If you must stop on the way, pick a store beside the highway with a large, open lot, and let the driver decide whether the coach fits. Buy the cold food last and carry it in an insulated bag."
+    },
+    {
+      "type": "h2",
+      "text": "How to write a hospitality rider that gets eaten"
+    },
+    {
+      "type": "p",
+      "text": "A hospitality rider is the part of the contract that lists your meals, drinks, and dressing room needs. The venue shops from it, so write it like an order and not like a wish."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Count people and diets. \"Hot dinner for 12 at 6 p.m.: 8 regular, 3 vegetarian, 1 gluten-free\" can be cooked. \"Healthy food\" cannot.",
+        "Make a second list for the coach. It should arrive before load-out, in closed containers, and go straight into the refrigerator.",
+        "Ask for the after-show order to be placed before the local kitchens close, and say when it should arrive.",
+        "Name a substitute for anything that a small town may not have.",
+        "Review the list every week. Whatever came back unopened twice comes off.",
+        "Confirm it during the advance call, and ask who does the shopping."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What is a buyout?"
+    },
+    {
+      "type": "p",
+      "text": "A buyout is cash for each person instead of a meal. It is common when a venue has no kitchen or caterer. Ask three things in the advance: which meal it replaces, who hands it out, and what is open within a short walk between soundcheck and doors."
+    },
+    {
+      "type": "p",
+      "text": "Then look at who cannot leave. The sound engineer may have 20 minutes, so someone has to bring dinner back. If every kitchen in town closes at 9 p.m., cash after the show is not a meal. Ask for a delivery instead."
+    },
+    {
+      "type": "h2",
+      "text": "Eating healthy on tour when the show ends at 11"
+    },
+    {
+      "type": "p",
+      "text": "Eat the big meal before the show, while food is fresh and stores are open. Keep the late one small: soup, a wrap, a bowl of rice and vegetables. Keep breakfast the same every day, because it is the one meal you control. On the road, the prepared food counter of a grocery store beats the drive-through, and everyone can find something."
+    },
+    {
+      "type": "p",
+      "text": "Water needs a plan, because the air on a coach is dry. Give each person one bottle with a lid and a name on it, and refill it at the venue. Do not drink from the coach's tank unless the operator says that the water is meant for drinking."
+    },
+    {
+      "type": "h2",
+      "text": "How do you handle allergies on a shared coach?"
+    },
+    {
+      "type": "p",
+      "text": "US law names nine major food allergens: milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans, and sesame. Ask about them, and about anything else, in writing before the rider goes out. Put the answers on the rider and on the coach's own list."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Give the person a shelf or a box with a lid that nobody else uses.",
+        "Keep a separate knife and cutting board, and wipe the counter before and after.",
+        "Keep the ingredient labels when you move food to a plain box.",
+        "Keep emergency medicine in the cabin, never in a luggage bay, and make sure that two other people know where it is.",
+        "For a severe allergy, keep that food off the coach. Ask the person what works, and then do that."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "More questions about food on a tour bus"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "Who cleans the galley?",
+          "answer": "The people who use it. The driver's job is the road. Wash dishes right away, wipe the counter, and empty the trash at every stop, because old food smells fast in a closed coach."
+        },
+        {
+          "question": "How long do leftovers keep?",
+          "answer": "Cooked leftovers keep for three to four days in a refrigerator at 40 °F or colder. Write the date on the lid, not only the name."
+        },
+        {
+          "question": "Should we feed the driver?",
+          "answer": "Yes. Count the driver in the late meal, ask what is welcome, and leave it labeled near the front."
+        },
+        {
+          "question": "How much refrigerator space will we have?",
+          "answer": "It differs from coach to coach. Ask for a photo with the door open. Many groups keep drinks in a cooler with ice, so the refrigerator has room for food."
+        },
+        {
+          "question": "Can we grill beside the coach?",
+          "answer": "Ask the venue or the campground first, and then the operator. If both agree, set up well away from the coach and its luggage bays, and never leave the grill alone."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Match the coach to the way you eat"
+    },
+    {
+      "type": "p",
+      "text": "An RV gives you more of a kitchen and more chores, which we cover in [touring in an RV](/blogs/touring-in-an-rv). If everyone sleeps in hotels, a seated coach on a [long-distance charter](/services/long-distance-charter) usually has no galley, so plan meal stops instead."
+    },
+    {
+      "type": "p",
+      "text": "We arrange touring vehicles from [Nashville](/locations/tennessee/nashville) to the coasts, and a partner company operates them, so the exact kitchen is confirmed with the quote. Tell us how many people will eat on board and what you need to cook in the [touring quote form](/touring#touring-quote)."
+    }
+  ],
+  "planningLinks": [
+    {
+      "label": "Entertainer coaches with a galley and lounge",
+      "href": "/touring/entertainer-coaches"
+    },
+    {
+      "label": "Star coaches with a kitchen or kitchenette",
+      "href": "/touring/star-coaches"
+    },
+    {
+      "label": "Touring RVs with room to cook",
+      "href": "/touring/touring-rvs"
+    },
+    {
+      "label": "Request a touring quote",
+      "href": "/touring#touring-quote"
+    }
+  ],
+  "relatedPostSlugs": [
+    "inside-a-tour-bus",
+    "sleeper-bus-rental-guide",
+    "touring-in-an-rv"
+  ],
+  "source": "original",
+  "reviewed": true
+}
