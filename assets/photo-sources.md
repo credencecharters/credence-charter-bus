@@ -15,7 +15,6 @@ Unsplash License: free for commercial use, no credit required (https://unsplash.
 | fleet/suv-cabin | https://unsplash.com/photos/black-leather-car-seats-with-stitching-_-23UenBo2c | Andreas Conrad FrontRowSociety |
 | hero/going-to-the-sun-road | https://unsplash.com/photos/a-winding-road-with-a-mountain-in-the-background-yuYexm4YE7g | Brett Meliti |
 | scenery/airport-travelers | https://unsplash.com/photos/a-man-and-a-woman-walking-through-an-airport-KbeiZcW5byM | Cameron Cox |
-| scenery/american-flags | https://unsplash.com/photos/us-american-flags-under-clear-sky-WHtCDy2CGYU | Kevin Lanceplaine |
 | scenery/arches-window | https://unsplash.com/photos/brown-rock-formation-under-blue-sky-during-daytime-EPyKdwWz67k | Intricate Explorer |
 | scenery/badlands-hikers | https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-dirt-hill-thDsKVIYLlY | Wesley Sharp |
 | scenery/band-on-stage | https://unsplash.com/photos/three-people-playing-assorted-instruments-on-stage-_uDj_lyPVpA | Rocco Dipoppa |

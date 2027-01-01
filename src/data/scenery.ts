@@ -61,6 +61,11 @@ export const scenery = {
     alt: "Silver touring coach parked beside tall trees",
     position: "50% 72%",
   },
+  blueCoach: {
+    src: "/touring/entertainer-blue.webp",
+    alt: "Blue coach parked in an open lot under a clear sky",
+    position: "50% 45%",
+  },
   monumentValleyRoad: {
     src: "/scenery/monument-valley-road.webp",
     alt: "Straight highway leading to the red buttes of Monument Valley",
@@ -70,11 +75,6 @@ export const scenery = {
     src: "/scenery/arches-window.webp",
     alt: "Turret Arch seen through a sandstone window in Arches National Park",
     position: "50% 70%",
-  },
-  americanFlags: {
-    src: "/scenery/american-flags.webp",
-    alt: "Row of American flags flying against a blue sky",
-    position: "50% 78%",
   },
   joshuaTreeRoad: {
     src: "/scenery/joshua-tree-road.webp",

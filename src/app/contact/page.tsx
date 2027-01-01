@@ -59,7 +59,7 @@ export default function ContactPage() {
       <PageHero
         title="Talk to a real person"
         lede="Our dispatch line answers 24/7. For trip planning, the fastest route to a price is a quote request — we usually respond the same day."
-        image={scenery.americanFlags}
+        image={scenery.blueCoach}
       >
         <QuoteActions />
       </PageHero>

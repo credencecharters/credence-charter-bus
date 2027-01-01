@@ -18,7 +18,8 @@ const QUALITY = 82
 const TOP_WIDTHS = [828, 1280, 1536, MAX_WIDTH]
 const HERO_WIDTHS = [828, 1280, 1920, HERO_WIDTH]
 const isTopPhoto = (name) =>
-  /^(scenery|hero)\//.test(name) || name === "touring/star-silver"
+  /^(scenery|hero)\//.test(name) ||
+  ["touring/star-silver", "touring/entertainer-blue"].includes(name)
 
 const blog = (file) => `public/blogs/${file}.webp`
 const original = (file) => `assets/background/${file}.jpg`

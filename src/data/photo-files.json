@@ -92,15 +92,6 @@
    1800
   ]
  },
- "/scenery/american-flags.webp": {
-  "preview": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBQCdASogABgAPu1gp02ppaOiMAgBMB2JZgCdMtB86Cn09/iHv5n9CMrS3klrywDU/gD+6N0kmXXM9EisPbTNMYfa4cfwEXp75uPEzzghkZQuVZmnFYOZk6Fi48vPfmucMibbjO7cLpDroZ17OZy/kOUkq93vhKXEAYc769C4zkAA",
-  "widths": [
-   828,
-   1280,
-   1536,
-   1800
-  ]
- },
  "/scenery/arches-window.webp": {
   "preview": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBQCdASogABYAPu1kqU2ppaOiMAgBMB2JbAC7MsvBgB4flPRp8Of8e0rjmJuX/J31r3ThAAD+qJul2iKZXAHE98Mm2FGqKfavzc+xkUfrsmkq701pxdQ/ddnGfbrn3etAlb62OnWezipiBpaGR/3JUwaeVvg2BhRHFLyEzRSS8WOG+pLmrCzgAAA=",
   "widths": [
@@ -397,7 +388,13 @@
   "preview": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACQAwCdASogABUAPu1iqU2ppaQiMAgBMB2JQBXDgrz2mRz96xaAAPHLMx15+ogXD5VsqPahb2RqAOgo/LaTgh+MHtBFj5UUkVWzG70il1wwjAQNcC2E9UoDbt/7BGGgui97IAg4EAA="
  },
  "/touring/entertainer-blue.webp": {
-  "preview": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBQCdASogABUAPu1iqk2ppaQiMAgBMB2JZgCdMoR86CnAoscQlFmWFtvc8+k/IB60IAD+oeGX1wN/D6/QE4dlykQ5P/4mrJ89UY/QiDUkkAGG6gazPJm22i4j7rjQb7pRF02LgAhls37qT3acW62rtaUnAlGcqvDmMIzFEtB5XdcpNwLWzDcPcBdvyl5YsT6BkAAA"
+  "preview": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBQCdASogABUAPu1iqk2ppaQiMAgBMB2JZgCdMoR86CnAoscQlFmWFtvc8+k/IB60IAD+oeGX1wN/D6/QE4dlykQ5P/4mrJ89UY/QiDUkkAGG6gazPJm22i4j7rjQb7pRF02LgAhls37qT3acW62rtaUnAlGcqvDmMIzFEtB5XdcpNwLWzDcPcBdvyl5YsT6BkAAA",
+  "widths": [
+   828,
+   1280,
+   1536,
+   1800
+  ]
  },
  "/touring/entertainer-bunk-aisle.webp": {
   "preview": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAACwBwCdASogACgAPu1orU+ppiQiKqoBMB2JZgCsOUFUvicOVA4QZ5e135exzqG/v7vFZlKjZP13ippN4vObXMznvHhqToPgAMxwWlZnV3SxD9MsgUXcbLX2/WLEUBc/8eXHG01jPrqGoAARGLEfV2ZSuchiugPr26km+wKAqDmdOFGV0AJQUuvhHBM/y11NV0pFdJwwBwF8nvzRANXJGiuskc5uMc5AY2ZucRGdiB/DEs3v3HywoopW2pY+MZG4/JpcP5gluw1lsP5Obb2keRHWAAA="
