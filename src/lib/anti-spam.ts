@@ -27,6 +27,7 @@ export function isRateLimited(request: Request, endpoint: string): boolean {
     for (const [tracked, times] of hits) {
       if (times.every((time) => now - time >= WINDOW_MS)) hits.delete(tracked)
     }
+    if (hits.size > MAX_TRACKED_KEYS) hits.clear()
   }
   const recent = (hits.get(key) ?? []).filter((time) => now - time < WINDOW_MS)
   recent.push(now)

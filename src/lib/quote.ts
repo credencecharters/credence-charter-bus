@@ -1,3 +1,5 @@
+import { datePattern, isEmail, readStrings } from "@/lib/submissions"
+
 export type QuoteRequest = {
   name: string
   phone: string
@@ -68,33 +70,12 @@ export const emptyQuoteRequest: QuoteRequest = {
 }
 
 export function toQuoteRequest(payload: unknown): QuoteRequest {
-  const source =
-    typeof payload === "object" && payload !== null
-      ? (payload as Record<string, unknown>)
-      : {}
-  const read = (key: keyof QuoteRequest) => {
-    const value = source[key]
-    return typeof value === "string" ? value.trim() : ""
-  }
-  return {
-    name: read("name"),
-    phone: read("phone"),
-    email: read("email"),
-    contactMethod: read("contactMethod"),
-    tripType: read("tripType"),
-    vehicle: read("vehicle"),
-    passengers: read("passengers"),
-    pickupLocation: read("pickupLocation"),
-    destination: read("destination"),
-    departureDate: read("departureDate"),
-    departureTime: read("departureTime"),
-    returnDate: read("returnDate"),
-    returnTime: read("returnTime"),
-    notes: read("notes"),
-  }
+  return readStrings<QuoteRequest>(
+    payload,
+    Object.keys(emptyQuoteRequest) as (keyof QuoteRequest)[]
+  )
 }
 
-const datePattern = /^\d{4}-\d{2}-\d{2}$/
 const timePattern = /^\d{2}:\d{2}$/
 
 /**
@@ -152,7 +133,7 @@ export function validateQuote(data: QuoteRequest): QuoteFieldErrors {
   if (data.phone.replace(/\D/g, "").length < 7) {
     errors.phone = "Enter the phone number we should call about your trip."
   }
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
+  if (!isEmail(data.email)) {
     errors.email = "Enter a valid email address for your written quote."
   }
   return errors

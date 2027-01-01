@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { touringQuoteLink } from "@/config/nav";
 import { siteConfig } from "@/config/site";
 import {
   allBlogPostsSorted,
@@ -19,6 +20,7 @@ import {
 import { blogId, breadcrumbJsonLd, JsonLd, organizationId } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { BulletList } from "@/components/ui/bullet-list";
+import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Container } from "@/components/ui/container";
 import { InlineText } from "@/components/ui/inline-text";
@@ -143,7 +145,8 @@ export default async function BlogPostPage({ params }: Props) {
               alt={post.heroImage.alt}
               width={post.heroImage.width}
               height={post.heroImage.height}
-              priority
+              preload
+              fetchPriority="high"
               sizes="(min-width: 1024px) 56rem, 100vw"
               style={{ aspectRatio: framedAspect(post.heroImage, 1.4, 2) }}
               className="w-full rounded-xl bg-muted object-cover ring-1 ring-foreground/10"
@@ -220,7 +223,18 @@ export default async function BlogPostPage({ params }: Props) {
           )}
         </Container>
       </Section>
-      <CtaBand />
+      {post.topic === "touring" ? (
+        <CtaBand
+          title="Where does your tour go?"
+          lede="Send the dates, the cities, and the number of people who need a bed. We will send back an itemized quote."
+        >
+          <Button asChild size="lg" variant="light">
+            <Link href={touringQuoteLink.href}>{touringQuoteLink.label}</Link>
+          </Button>
+        </CtaBand>
+      ) : (
+        <CtaBand />
+      )}
     </>
   );
 }

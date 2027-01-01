@@ -12,6 +12,7 @@ function slugsFrom(file) {
 
 const fleetSlugs = slugsFrom("src/data/fleet.ts")
 const serviceSlugs = slugsFrom("src/data/services.ts")
+const touringSlugs = slugsFrom("src/data/touring.ts")
 const locations = JSON.parse(
   readFileSync(resolve(root, "src/data/locations/locations.json"), "utf8"),
 )
@@ -50,6 +51,8 @@ const staticPaths = new Set([
   "/locations",
   "/blogs",
   "/how-to-book",
+  "/touring",
+  "/touring#touring-quote",
 ])
 
 const files = readdirSync(contentDir).filter((f) => f.endsWith(".json") && f !== "index.json")
@@ -62,6 +65,11 @@ function checkHref(slug, href, origin) {
   const fleet = href.match(/^\/fleet\/([a-z0-9-]+)$/)
   if (fleet) {
     if (!fleetSlugs.has(fleet[1])) fail(slug, `${origin} → unknown fleet category ${href}`)
+    return
+  }
+  const touring = href.match(/^\/touring\/([a-z0-9-]+)$/)
+  if (touring) {
+    if (!touringSlugs.has(touring[1])) fail(slug, `${origin} → unknown touring vehicle ${href}`)
     return
   }
   const service = href.match(/^\/services\/([a-z0-9-]+)$/)
@@ -98,10 +106,21 @@ function checkHref(slug, href, origin) {
  * failure only on `reviewed: true` posts — the rest are still faithful ports
  * and are reported as a backlog so progress through the corpus is visible.
  */
-const PRIMARY_PHRASE = /charter bus|bus rental|motorcoach|group transportation/i
+const CHARTER_STANDARD = {
+  phrase: /charter bus|bus rental|motorcoach|group transportation/i,
+  vehicles: "/fleet/",
+  quote: "/quote",
+}
+const TOURING_STANDARD = {
+  phrase: /tour bus|sleeper (?:bus|coach)|entertainer coach|star coach/i,
+  vehicles: "/touring/",
+  quote: "/touring#touring-quote",
+}
 
 function seoIssues(post) {
   const issues = []
+  const { phrase, vehicles, quote } =
+    post.topic === "touring" ? TOURING_STANDARD : CHARTER_STANDARD
   const blocks = post.body ?? []
   const text = blocks
     .map((b) => (b.type === "ul" ? b.items.join(" ") : b.text))
@@ -113,13 +132,13 @@ function seoIssues(post) {
   const firstPara = blocks.find((b) => b.type === "p")?.text ?? ""
 
   if (seoTitle.length > 60) issues.push(`seoTitle ${seoTitle.length} chars (max 60)`)
-  if (!PRIMARY_PHRASE.test(seoTitle)) issues.push("seoTitle has no primary phrase")
+  if (!phrase.test(seoTitle)) issues.push("seoTitle has no primary phrase")
   if (post.excerpt.length < 70 || post.excerpt.length > 160)
     issues.push(`excerpt ${post.excerpt.length} chars (want 70-160)`)
   if (/…|\.\.\./.test(post.excerpt)) issues.push("excerpt is truncated prose")
-  if (!PRIMARY_PHRASE.test(post.excerpt)) issues.push("excerpt has no primary phrase")
+  if (!phrase.test(post.excerpt)) issues.push("excerpt has no primary phrase")
   if (
-    !PRIMARY_PHRASE.test(
+    !phrase.test(
       firstPara.replace(/\[([^\]]+)\]\(\/[^)]*\)/g, "$1").split(/\s+/).slice(0, 100).join(" "),
     )
   )
@@ -127,14 +146,14 @@ function seoIssues(post) {
 
   const headings = blocks.filter((b) => b.type === "h2")
   if (headings.length < 4) issues.push(`${headings.length} h2 headings (min 4)`)
-  else if (!headings.some((h) => PRIMARY_PHRASE.test(h.text)))
+  else if (!headings.some((h) => phrase.test(h.text)))
     issues.push("no h2 carries the primary phrase")
 
   if (plain.split(/\s+/).filter(Boolean).length < 800) issues.push("under 800 words")
-  if (count("/fleet/") < 2) issues.push(`${count("/fleet/")} in-body fleet links (min 2)`)
+  if (count(vehicles) < 2) issues.push(`${count(vehicles)} in-body ${vehicles} links (min 2)`)
   if (count("/services/") < 1) issues.push("no in-body service link")
   if (count("/locations") < 1) issues.push("no in-body location link")
-  if (!links.includes("/quote")) issues.push("no in-body /quote link")
+  if (!links.includes(quote)) issues.push(`no in-body ${quote} link`)
 
   const nearMe = (plain.match(/near me/gi) ?? []).length
   if (nearMe > 1) issues.push(`"near me" used ${nearMe}x (max 1)`)

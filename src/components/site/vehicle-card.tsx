@@ -15,7 +15,6 @@ function VehicleCard({
   capacity,
   summary,
   tagGroups,
-  eager,
   children,
 }: {
   href: string
@@ -24,7 +23,6 @@ function VehicleCard({
   capacity: string
   summary: string
   tagGroups: { label: string; tags: string[] }[]
-  eager?: boolean
   children: React.ReactNode
 }) {
   return (
@@ -38,7 +36,6 @@ function VehicleCard({
           src={image.src}
           alt={image.alt}
           fill
-          loading={eager ? "eager" : "lazy"}
           sizes="(min-width: 768px) 50vw, 100vw"
           style={{ objectPosition: image.position }}
           className="object-cover transition-transform duration-700 ease-settle group-hover/vehicle:scale-[1.03]"
@@ -84,10 +81,8 @@ function VehicleCard({
 
 function FleetVehicleCard({
   category,
-  eager,
 }: {
   category: FleetCategory
-  eager?: boolean
 }) {
   return (
     <VehicleCard
@@ -97,7 +92,6 @@ function FleetVehicleCard({
       capacity={category.capacity}
       summary={category.short}
       tagGroups={[{ label: "Common amenities", tags: category.features }]}
-      eager={eager}
     >
       <VehicleQuoteLink slug={category.slug} name={category.name} />
     </VehicleCard>
@@ -106,10 +100,8 @@ function FleetVehicleCard({
 
 function TouringVehicleCard({
   vehicle,
-  eager,
 }: {
   vehicle: TouringVehicle
-  eager?: boolean
 }) {
   const href = `/touring/${vehicle.slug}`
   return (
@@ -120,7 +112,6 @@ function TouringVehicleCard({
       capacity={vehicle.capacity}
       summary={vehicle.short}
       tagGroups={vehicle.highlights}
-      eager={eager}
     >
       <Button asChild>
         <Link

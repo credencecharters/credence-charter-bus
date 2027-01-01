@@ -6,30 +6,33 @@ import { QuoteActions } from "@/components/site/quote-actions"
 function CtaBand({
   title = "Where is your group going?",
   lede = "Send the date, the route, and the head count. We will send back an itemized quote.",
+  children,
 }: {
   title?: string
   lede?: string
+  children?: React.ReactNode
 }) {
   return (
-    <section className="relative bg-primary-deep">
-      <Image
-        src="/scenery/blue-ridge-curve.webp"
-        alt=""
-        fill
-        sizes="100vw"
-        className="object-cover object-[50%_62%]"
-      />
-      <div className="absolute inset-0 bg-linear-to-r from-primary-deep/95 via-primary-deep/65 to-primary-deep/10 max-lg:from-primary-deep/85 max-lg:to-primary-deep/60" />
-      <div className="absolute inset-x-0 bottom-0 h-1/3 bg-linear-to-t from-primary-deep to-transparent" />
-      <Container className="relative flex flex-col items-start justify-center py-16 sm:py-20 lg:min-h-[34rem]">
-        <h2 className="max-w-2xl text-[2rem] leading-[1.08] text-primary-foreground sm:text-4xl lg:text-[3.2rem]">
-          {title}
-        </h2>
-        <p className="mt-5 max-w-xl text-base text-pretty text-primary-foreground sm:text-lg">
-          {lede}
-        </p>
-        <div className="mt-8 w-full">
-          <QuoteActions />
+    <section className="relative overflow-hidden bg-primary-deep">
+      <div className="relative aspect-7/4 md:absolute md:inset-y-0 md:right-0 md:aspect-auto md:w-full md:max-w-[73rem]">
+        <Image
+          src="/fleet/motor-coach-wide.webp"
+          alt=""
+          fill
+          sizes="(min-width: 1314px) 1314px, 168vw"
+          className="object-cover object-right md:object-[46%_50%]"
+        />
+        <div className="absolute inset-0 bg-linear-to-t from-primary-deep to-transparent to-35% md:bg-linear-to-r md:via-primary-deep/75 md:via-35% md:to-62%" />
+      </div>
+      <Container className="relative flex items-center pt-4 pb-12 md:min-h-98 md:py-10">
+        <div className="w-full md:max-w-[17rem] lg:max-w-[23rem] xl:max-w-[29rem]">
+          <h2 className="text-[2rem] leading-[1.08] text-primary-foreground lg:text-[2.4rem] xl:text-[2.6rem]">
+            {title}
+          </h2>
+          <p className="mt-4 mb-7 text-base text-pretty text-primary-foreground sm:text-lg">
+            {lede}
+          </p>
+          <QuoteActions>{children}</QuoteActions>
         </div>
       </Container>
     </section>

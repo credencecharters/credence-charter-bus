@@ -20,8 +20,8 @@ function HomeCoachesSection() {
         <div className="flex flex-col items-start justify-between gap-7 md:flex-row md:items-end">
           <SectionHeading
             size="display"
-            title="Charter coaches for groups"
-            lede="Start with a full-size motor coach, or see every charter vehicle we offer."
+            title="Charter bus rental for groups"
+            lede="Start with a 56-passenger motor coach, or see every charter bus, mini bus, and sprinter van we offer."
           />
           <Button asChild size="lg" className="shrink-0">
             <Link href="/fleet">

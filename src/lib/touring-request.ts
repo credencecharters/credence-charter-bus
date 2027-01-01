@@ -1,6 +1,6 @@
 import {
   datePattern,
-  emailPattern,
+  isEmail,
   readStrings,
   type FieldErrors,
 } from "@/lib/submissions"
@@ -143,7 +143,7 @@ export function validateTouringRequest(
   if (data.phone.replace(/\D/g, "").length < 7) {
     errors.phone = "Enter the phone number we should call about your tour."
   }
-  if (!emailPattern.test(data.email)) {
+  if (!isEmail(data.email)) {
     errors.email = "Enter a valid email address for your quote."
   }
   checkOption("vehicle", touringVehicleTypes)

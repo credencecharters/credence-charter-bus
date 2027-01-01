@@ -16,7 +16,7 @@ function BlogCardGrid({ posts }: { posts: BlogSummary[] }) {
               alt={post.heroImage.alt}
               width={post.heroImage.width}
               height={post.heroImage.height}
-              priority={index < 3}
+              loading={index < 3 ? "eager" : "lazy"}
               sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
               style={{ aspectRatio: framedAspect(post.heroImage, 1.3, 1.9) }}
               className="w-full bg-muted object-cover"

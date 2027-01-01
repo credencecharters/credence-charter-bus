@@ -19,7 +19,7 @@ export const scenery = {
   mountRushmore: {
     src: "/scenery/mount-rushmore.webp",
     alt: "The four presidents carved into Mount Rushmore",
-    position: "50% 40%",
+    position: "50% 70%",
   },
   chicagoCloudGate: {
     src: "/scenery/chicago-cloud-gate.webp",
@@ -45,6 +45,7 @@ export const scenery = {
   weddingCouple: {
     src: "/scenery/wedding-couple.webp",
     alt: "Newlyweds sitting together by a lake at sunset",
+    position: "50% 42%",
   },
   businessMeeting: {
     src: "/scenery/business-meeting.webp",
@@ -55,9 +56,10 @@ export const scenery = {
     src: "/scenery/friends-at-sunset.webp",
     alt: "Four friends standing by the water at sunset",
   },
-  blueRidgeOverlook: {
-    src: "/scenery/blue-ridge-overlook.webp",
-    alt: "Layers of the Blue Ridge Mountains in morning haze",
+  silverCoach: {
+    src: "/touring/star-silver.webp",
+    alt: "Silver touring coach parked beside tall trees",
+    position: "50% 72%",
   },
   monumentValleyRoad: {
     src: "/scenery/monument-valley-road.webp",
@@ -69,10 +71,10 @@ export const scenery = {
     alt: "Turret Arch seen through a sandstone window in Arches National Park",
     position: "50% 70%",
   },
-  mainStreetFlags: {
-    src: "/scenery/main-street-flags.webp",
-    alt: "American flags on the lampposts of a small-town main street",
-    position: "50% 40%",
+  americanFlags: {
+    src: "/scenery/american-flags.webp",
+    alt: "Row of American flags flying against a blue sky",
+    position: "50% 78%",
   },
   joshuaTreeRoad: {
     src: "/scenery/joshua-tree-road.webp",
@@ -121,7 +123,7 @@ export const scenery = {
   vermontChurch: {
     src: "/scenery/vermont-church.webp",
     alt: "White church steeple among fall trees in Vermont",
-    position: "50% 45%",
+    position: "50% 18%",
   },
   lasVegasDusk: {
     src: "/scenery/las-vegas-dusk.webp",

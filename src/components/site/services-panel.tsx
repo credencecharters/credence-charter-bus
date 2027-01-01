@@ -46,6 +46,10 @@ function ServicesPanel({
           <h2 className="text-[2rem] leading-[1.08] sm:text-[2.6rem] lg:text-[3rem]">
             What brings you together?
           </h2>
+          <p className="mt-4 text-base text-primary-foreground/85 sm:text-lg">
+            Group transportation by charter bus: company shuttles, airport
+            pickups, weddings, sports teams, and school field trips.
+          </p>
           <ul className="mt-7">
             {services.map(({ slug, name }) => (
               <li

@@ -8,15 +8,41 @@ import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
 import { PageHero } from "@/components/site/page-hero";
+import { PhotoCard } from "@/components/site/photo-card";
 import { QuoteActions } from "@/components/site/quote-actions";
 import { StatsBand } from "@/components/site/stats-band";
 
+const description =
+  "Credence Charter Bus arranges group transportation in all 50 states: charter buses and touring coaches, licensed drivers, and itemized quotes.";
+
 export const metadata = pageMetadata({
   title: "About Us",
-  description:
-    "Credence Charter Bus arranges group transportation in all 50 states — licensed drivers, well-maintained vehicles, and itemized quotes.",
+  description,
   path: "/about",
 });
+
+const offers = [
+  {
+    href: "/fleet",
+    title: "Charter buses",
+    summary:
+      "Motor coaches, mini buses, vans, and cars with a professional driver, for weddings, company events, school trips, and airport transfers.",
+    image: {
+      src: "/fleet/motor-coach-white.webp",
+      alt: "White motor coach with dark windows, seen from the front",
+    },
+  },
+  {
+    href: "/touring",
+    title: "Touring coaches",
+    summary:
+      "Sleeper coaches and RVs for artists, bands, and crews who live on the road between shows, plus trailers for the gear.",
+    image: {
+      src: "/touring/entertainer-blue.webp",
+      alt: "Blue and silver entertainer coach seen from the front corner",
+    },
+  },
+];
 
 const values = [
   {
@@ -40,8 +66,7 @@ export default function AboutPage() {
         data={webPageJsonLd({
           type: "AboutPage",
           name: "About Us",
-          description:
-            "Credence Charter Bus arranges group transportation in all 50 states — licensed drivers, well-maintained vehicles, and itemized quotes.",
+          description,
           path: "/about",
           breadcrumbPath: "/about",
         })}
@@ -53,13 +78,27 @@ export default function AboutPage() {
         ])}
       />
       <PageHero
-        title="Group travel, done the dependable way"
-        lede={`${siteConfig.name} arranges charter buses, mini buses, and vans for groups across all 50 states.`}
-        image={scenery.blueRidgeOverlook}
+        title="Dependable charter buses and touring"
+        lede="Buses, mini buses, and vans for group travel, and sleeper coaches for bands and crews, in all 50 states."
+        image={scenery.silverCoach}
       >
         <QuoteActions />
       </PageHero>
       <Section>
+        <Container>
+          <SectionHeading title="Two ways to travel with us" />
+          <div className="mt-10 grid gap-x-7 gap-y-10 md:grid-cols-2">
+            {offers.map((offer) => (
+              <PhotoCard
+                key={offer.href}
+                sizes="(min-width: 768px) 50vw, 100vw"
+                {...offer}
+              />
+            ))}
+          </div>
+        </Container>
+      </Section>
+      <Section className="bg-secondary">
         <Container className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="flex flex-col gap-4 text-lg">
             <p>
@@ -72,8 +111,8 @@ export default function AboutPage() {
               Our network pairs well-maintained vehicles with professional,
               courteous drivers in cities across the country. Whether
               it&apos;s a church retreat, a corporate shuttle that runs every
-              quarter, or a wedding weekend with three venues, the same
-              promise applies: a clear quote up front, a clean vehicle on
+              quarter, a wedding weekend with three venues, or a band on tour,
+              the same promise applies: a clear quote up front, a clean vehicle on
               time, and a human being on the phone whenever you need one.
             </p>
           </div>
@@ -88,7 +127,7 @@ export default function AboutPage() {
         </Container>
       </Section>
       <StatsBand />
-      <Section className="bg-secondary">
+      <Section>
         <Container>
           <SectionHeading title="Three promises on every trip" />
           <div className="mt-10 grid gap-10 lg:grid-cols-3">

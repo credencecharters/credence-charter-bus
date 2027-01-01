@@ -8,10 +8,10 @@
   "stateAbbr": "",
   "stateSlug": "",
   "heroImage": {
-    "src": "/hero/still-mountain.jpg",
-    "alt": "White motor coach on a two-lane mountain road",
-    "width": 1200,
-    "height": 630
+    "src": "/hero/going-to-the-sun-road.webp",
+    "alt": "Two-lane road between a rock wall and a mountain valley",
+    "width": 2400,
+    "height": 1600
   },
   "extraImage": {
     "src": "/fleet/motor-coach-cabin.webp",

@@ -1,6 +1,5 @@
 @import "tailwindcss";
 @import "tw-animate-css";
-@import "shadcn/tailwind.css";
 
 @theme inline {
   --breakpoint-nav: 72rem;
@@ -33,35 +32,18 @@
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) * 1.4);
   --ease-settle: cubic-bezier(0.22, 1, 0.36, 1);
-  --animate-road: road 11s linear both;
-  --animate-approach: approach 11s cubic-bezier(0.3, 0.55, 0.45, 1) both;
-  --animate-progress: progress 9s linear both;
-  --animate-wipe: wipe 1.3s cubic-bezier(0.6, 0, 0.3, 1) both;
+  --animate-drift: drift 9s linear both;
+  --animate-progress: progress 7s linear both;
 
-  @keyframes road {
+  @keyframes drift {
     to {
-      scale: 1.05;
-    }
-  }
-
-  @keyframes approach {
-    from {
-      scale: 0.56;
+      scale: 1.06;
     }
   }
 
   @keyframes progress {
     from {
       scale: 0 1;
-    }
-  }
-
-  @keyframes wipe {
-    from {
-      mask-position: 0 0;
-    }
-    to {
-      mask-position: 100% 0;
     }
   }
 }
@@ -115,7 +97,6 @@
   h3,
   h4,
   .font-heading {
-    font-stretch: 112%;
     font-weight: 660;
     letter-spacing: -0.01em;
   }
@@ -145,31 +126,5 @@
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
     }
-  }
-}
-
-.city-panel {
-  --city-cols: 1;
-  content-visibility: auto;
-  contain-intrinsic-size: auto 40rem;
-  contain-intrinsic-size: auto
-    calc(round(up, var(--city-count) / var(--city-cols), 1) * 2.75rem + 6rem);
-}
-
-@media (min-width: 40rem) {
-  .city-panel {
-    --city-cols: 2;
-  }
-}
-
-@media (min-width: 64rem) {
-  .city-panel {
-    --city-cols: 3;
-  }
-}
-
-@media (min-width: 80rem) {
-  .city-panel {
-    --city-cols: 4;
   }
 }

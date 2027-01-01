@@ -32,24 +32,23 @@ const seatedGroups = [
   { title: "Limos and cars", slugs: ["limousines", "suvs", "sedans"] },
 ];
 
+const tourCoachesAndRvs = touringVehicles.filter(
+  (vehicle) => vehicle.slug !== "equipment-trailers",
+);
+
 const groups = [
-  ...seatedGroups.map(({ title, slugs }, groupIndex) => ({
+  ...seatedGroups.map(({ title, slugs }) => ({
     title,
     cards: fleetCategories
       .filter((category) => slugs.includes(category.slug))
-      .map((category, index) => ({
+      .map((category) => ({
         key: category.slug,
-        card: (
-          <FleetVehicleCard
-            category={category}
-            eager={groupIndex === 0 && index < 2}
-          />
-        ),
+        card: <FleetVehicleCard category={category} />,
       })),
   })),
   {
     title: "Touring vehicles",
-    cards: touringVehicles.map((vehicle) => ({
+    cards: tourCoachesAndRvs.map((vehicle) => ({
       key: vehicle.slug,
       card: <TouringVehicleCard vehicle={vehicle} />,
     })),
@@ -82,7 +81,7 @@ export default function FleetPage() {
               name: category.name,
               path: `/fleet/${category.slug}`,
             })),
-            ...touringVehicles.map((vehicle) => ({
+            ...tourCoachesAndRvs.map((vehicle) => ({
               name: vehicle.name,
               path: `/touring/${vehicle.slug}`,
             })),

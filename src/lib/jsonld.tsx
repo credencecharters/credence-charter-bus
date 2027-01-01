@@ -23,16 +23,8 @@ export const organizationJsonLd = {
   url: siteConfig.url,
   telephone: siteConfig.phone.tel,
   email: siteConfig.email,
-  image: `${siteConfig.url}/hero/still-mountain.jpg`,
+  image: `${siteConfig.url}/hero/share.jpg`,
   logo: `${siteConfig.url}/brand/logo-square.png`,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: siteConfig.address.street,
-    addressLocality: siteConfig.address.city,
-    addressRegion: siteConfig.address.state,
-    postalCode: siteConfig.address.zip,
-    addressCountry: "US",
-  },
   areaServed: { "@type": "Country", name: "United States" },
   contactPoint: [
     {

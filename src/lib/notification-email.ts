@@ -14,12 +14,19 @@ function escapeHtml(value: string): string {
     .replace(/"/g, "&quot;")
 }
 
+/** A line break in a subject could add mail headers of its own. */
+function subjectLine(value: string): string {
+  return value.replace(/[\p{Cc}\p{Cf}\s]+/gu, " ").slice(0, 200)
+}
+
 function compose(heading: string, rows: Row[]): { text: string; html: string } {
   const filled = rows.filter(([, value]) => value)
   const text = [
-    heading,
+    subjectLine(heading),
     "",
-    ...filled.map(([label, value]) => `${label}: ${value}`),
+    ...filled.map(
+      ([label, value]) => `${label}: ${value.replace(/\s*\n/g, "\n    ")}`
+    ),
     "",
     `Sent from ${siteConfig.url}`,
   ].join("\n")
@@ -44,7 +51,7 @@ function whenLabel(date: string, time: string): string {
 export function quoteEmail(data: QuoteRequest): NotificationEmail {
   const heading = `New quote request from ${data.name}`
   return {
-    subject: `${heading} — ${data.passengers} passengers`,
+    subject: subjectLine(`${heading} — ${data.passengers} passengers`),
     ...compose(heading, [
       ["Name", data.name],
       ["Phone", data.phone],
@@ -69,7 +76,7 @@ export function submissionEmail(submission: Submission): NotificationEmail {
       const { data } = submission
       const heading = `New contact message from ${data.name}`
       return {
-        subject: `${heading} — ${data.subject}`,
+        subject: subjectLine(`${heading} — ${data.subject}`),
         ...compose(heading, [
           ["Name", data.name],
           ["Email", data.email],
@@ -84,7 +91,7 @@ export function submissionEmail(submission: Submission): NotificationEmail {
       const { data } = submission
       const heading = `New driver application from ${data.firstName} ${data.lastName}`
       return {
-        subject: heading,
+        subject: subjectLine(heading),
         ...compose(heading, [
           ["Name", `${data.firstName} ${data.lastName}`],
           ["Email", data.email],
@@ -109,7 +116,7 @@ export function submissionEmail(submission: Submission): NotificationEmail {
       const { data } = submission
       const heading = `New affiliate inquiry from ${data.company}`
       return {
-        subject: `${heading} — ${data.city}, ${data.state}`,
+        subject: subjectLine(`${heading} — ${data.city}, ${data.state}`),
         ...compose(heading, [
           ["Company", data.company],
           ["Contact", data.contactName],
@@ -126,7 +133,7 @@ export function submissionEmail(submission: Submission): NotificationEmail {
       const { data } = submission
       const heading = `New touring request from ${data.name}`
       return {
-        subject: `${heading} — ${data.vehicle || "vehicle not chosen"}`,
+        subject: subjectLine(`${heading} — ${data.vehicle || "vehicle not chosen"}`),
         ...compose(heading, [
           ["Name", data.name],
           ["Phone", data.phone],
@@ -158,7 +165,7 @@ export function submissionEmail(submission: Submission): NotificationEmail {
       const { data } = submission
       const heading = "New newsletter signup"
       return {
-        subject: `${heading} — ${data.email}`,
+        subject: subjectLine(`${heading} — ${data.email}`),
         ...compose(heading, [["Email", data.email]]),
         replyTo: data.email,
       }

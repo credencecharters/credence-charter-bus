@@ -11,8 +11,6 @@ import { NewsletterForm } from "@/components/site/newsletter-form"
 const footerLinkClass =
   "flex min-h-11 items-center text-primary-foreground/85 underline-offset-4 hover:text-primary-foreground hover:underline"
 
-const contactLabelClass = "text-sm text-primary-foreground/70"
-
 const legalLinks = [
   { label: "Privacy", href: "/privacy" },
   { label: "Terms", href: "/terms" },
@@ -105,24 +103,6 @@ function Footer() {
               <a href={`mailto:${siteConfig.email}`} className={footerLinkClass}>
                 {siteConfig.email}
               </a>
-            </li>
-            <li className="mt-4">
-              <p className={contactLabelClass}>Operations number</p>
-              <a
-                href={`tel:${siteConfig.operationsPhone.tel}`}
-                className={footerLinkClass}
-              >
-                {siteConfig.operationsPhone.display}
-              </a>
-            </li>
-            <li className="mt-4">
-              <p className={contactLabelClass}>Business address</p>
-              <address className="mt-2 not-italic text-primary-foreground/85">
-                {siteConfig.address.street}
-                <br />
-                {siteConfig.address.city}, {siteConfig.address.state}{" "}
-                {siteConfig.address.zip}
-              </address>
             </li>
           </ul>
           <h2 id="payment-methods" className="mt-8 text-lg">

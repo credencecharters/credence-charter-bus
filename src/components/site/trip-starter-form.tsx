@@ -100,7 +100,7 @@ function TripStarterForm({
           </label>
         ))}
       </fieldset>
-      <div className="mt-5 grid gap-4 min-[360px]:grid-cols-2">
+      <div className="mt-5 grid gap-x-3 gap-y-4 min-[360px]:grid-cols-2">
         <Field id="trip-pickupLocation" label={labels.from}>
           <Input {...fieldProps("pickupLocation")} placeholder="City or ZIP" />
         </Field>

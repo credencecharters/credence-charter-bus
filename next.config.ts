@@ -79,11 +79,61 @@ const stateSlugsByAbbr: Record<string, string> = {
   wy: "wyoming",
 };
 
+/**
+ * `connect-src` and `form-action` are what keep customer requests on this site:
+ * the browser refuses to send them to any other address. Scripts stay inline
+ * because a nonce would force every page to render per request.
+ */
+const contentSecurityPolicy = [
+  "default-src 'self'",
+  `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""}`,
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob:",
+  "font-src 'self'",
+  "connect-src 'self'",
+  "form-action 'self'",
+  "base-uri 'self'",
+  "object-src 'none'",
+  "frame-src 'none'",
+  "frame-ancestors 'none'",
+].join("; ");
+
+const securityHeaders = [
+  { key: "Content-Security-Policy", value: contentSecurityPolicy },
+  { key: "X-Frame-Options", value: "DENY" },
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
+  {
+    key: "Permissions-Policy",
+    value: "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+  },
+];
+
 const nextConfig: NextConfig = {
+  poweredByHeader: false,
+  async headers() {
+    return [
+      { source: "/(.*)", headers: securityHeaders },
+      {
+        source: "/brand/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=86400, stale-while-revalidate=604800",
+          },
+        ],
+      },
+    ];
+  },
   images: {
-    // Next 16 rejects any quality not listed here. The hero renders at 50;
-    // without it the LCP image 400s and the optimizer worker dies mid-request.
-    qualities: [50, 75],
+    // Next rejects any quality not listed here, so add a new value here first.
+    qualities: [75],
+    formats: ["image/avif", "image/webp"],
+    // 1280 and 1440 fit phones, which otherwise get the 1920px hero photo.
+    deviceSizes: [640, 750, 828, 1080, 1280, 1440, 1920, 2560],
+    // Safe for a year: a changed photo always gets a new file name.
+    minimumCacheTTL: 31536000,
   },
   async redirects() {
     return [

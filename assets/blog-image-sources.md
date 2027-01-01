@@ -22,27 +22,13 @@ Retrieved via the Openverse API; each row links the source page for verification
 | philadelphia-pennsylvania.webp | Philadelphia skyline from Fairmount Park | https://www.rawpixel.com | Carol M. Highsmith | CC0 / LOC public domain |
 | philadelphia-pennsylvania-2.webp | Liberty Bell with Independence Hall behind | https://www.flickr.com/photos/101561334@N08/10531699353 | Gary Lee Todd | CC0 |
 
-## Owner-supplied AI-generated images (8 Aug 2026)
-
-Not sourced via Openverse — the owner generated these directly and asked for them in place of the stock photos below. No source URL/license applies; the owner holds the generation.
-
-| File (`public/blogs/`) | Subject |
-|---|---|
-| how-to-rent-a-charter-bus.webp | Charter bus crossing the Linn Cove Viaduct, Blue Ridge Parkway NC (replaces the StockSnap "Winding Road" photo) |
-| how-much-does-it-cost-to-rent-a-charter-bus.webp | Charter bus on a misty mountain pass switchback road (replaces the StockSnap "Rural Road" photo) |
-
-The same two files are reused at `public/hero/blue-ridge-parkway.webp` and `public/hero/mountain-pass.webp` for the home hero background slideshow.
-
 ## Home hero slideshow — added 9 Aug 2026 (owner-supplied, Pexels)
 
-Pexels License: free for commercial use, no attribution required. Originals kept in `assets/background/`; `public/hero/*.webp` is generated (1600×1040, `fit: cover`, quality 82).
+Pexels License: free for commercial use, no attribution required. Originals are in `assets/background/`. `npm run photos` writes the site files.
 
-| File (`public/hero/`) | Subject | Original | Photographer |
+| File (`public/`) | Subject | Original | Photographer |
 |---|---|---|---|
-| big-sur-bixby-bridge.webp | Bixby Creek Bridge, Big Sur CA | pexels-lesli-whitecotton-237271934-12422704.jpg | Lesli Whitecotton |
-| pacific-coast-curve.webp | Coastal switchback above the Pacific, double-yellow centre line | pexels-tom-briskey-99375926-12422182.jpg | Tom Briskey |
-| yosemite-tour-coach.webp | Tour coach on a Yosemite valley road in autumn | pexels-stephen-leonardi-587681991-32822203.jpg | Stephen Leonardi |
-
-Cropped to **1800×818 (2.2:1)** — close to the hero's rendered ratio on a wide screen, so `object-cover` trims almost nothing. `pacific-coast-curve.webp` is **mirrored** (`.flop()`): the road curve is on the left in the original and the hero scrim covers the left ~65%, so unflipped it showed only open water. Nothing in the frame reveals the flip — no text, no vehicles, and a double-yellow centre line is symmetric.
+| hero/bixby-bridge.webp, scenery/big-sur-bridge.webp | Bixby Creek Bridge, Big Sur CA | pexels-lesli-whitecotton-237271934-12422704.jpg | Lesli Whitecotton |
+| scenery/coast-highway.webp | Highway curve above the Pacific | pexels-tom-briskey-99375926-12422182.jpg | Tom Briskey |
 
 The six rejected files were deleted; the remaining originals in `assets/background/` are only the three above. See the "US-audience screening" note in CLAUDE.md for why the rest failed.

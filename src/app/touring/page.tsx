@@ -109,9 +109,9 @@ export default function TouringPage() {
       <Section>
         <Container>
           <ul className="grid gap-7 md:grid-cols-2">
-            {touringVehicles.map((vehicle, index) => (
+            {touringVehicles.map((vehicle) => (
               <li key={vehicle.slug} className="flex">
-                <TouringVehicleCard vehicle={vehicle} eager={index < 2} />
+                <TouringVehicleCard vehicle={vehicle} />
               </li>
             ))}
           </ul>

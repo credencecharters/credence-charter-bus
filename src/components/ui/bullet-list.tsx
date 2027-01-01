@@ -21,7 +21,7 @@ function BulletList({
       {items.map((item) => (
         <li key={item.key} className="flex items-start gap-3">
           <BulletDot />
-          {item.content}
+          <div className="min-w-0">{item.content}</div>
         </li>
       ))}
     </ul>

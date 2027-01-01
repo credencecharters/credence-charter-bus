@@ -1,4 +1,4 @@
-import { type LucideIcon, Mail, MapPin, Phone } from "lucide-react";
+import { type LucideIcon, Mail, Phone } from "lucide-react";
 
 import { siteConfig } from "@/config/site";
 import { scenery } from "@/data/scenery";
@@ -59,7 +59,7 @@ export default function ContactPage() {
       <PageHero
         title="Talk to a real person"
         lede="Our dispatch line answers 24/7. For trip planning, the fastest route to a price is a quote request — we usually respond the same day."
-        image={scenery.mainStreetFlags}
+        image={scenery.americanFlags}
       >
         <QuoteActions />
       </PageHero>
@@ -87,14 +87,6 @@ export default function ContactPage() {
               >
                 {siteConfig.email}
               </a>
-            </ContactRow>
-            <ContactRow icon={MapPin} title="Business address">
-              <address className="not-italic">
-                {siteConfig.address.street}
-                <br />
-                {siteConfig.address.city}, {siteConfig.address.state}{" "}
-                {siteConfig.address.zip}
-              </address>
             </ContactRow>
           </ul>
         }

@@ -29,13 +29,27 @@ function PageHero({
   children?: React.ReactNode
 }) {
   return (
-    <section className="overflow-hidden bg-primary-deep text-primary-foreground">
-      <Container
-        className={cn("grid", image && "lg:grid-cols-2 lg:gap-12", className)}
-      >
+    <section className="relative bg-primary-deep text-primary-foreground">
+      {image && (
+        <div className="relative aspect-video lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-3/4">
+          <Image
+            src={image.src}
+            alt={image.alt}
+            fill
+            preload
+            fetchPriority="high"
+            sizes="(min-width: 1024px) 75vw, 100vw"
+            style={{ objectPosition: image.position ?? "50% 60%" }}
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-linear-to-t from-primary-deep to-transparent to-35% lg:bg-linear-to-r lg:via-primary-deep/75 lg:via-30% lg:to-70%" />
+        </div>
+      )}
+      <Container className={cn("relative", className)}>
         <div
           className={cn(
             "flex flex-col items-start justify-center py-10 sm:py-12 lg:py-14",
+            image && "pt-4 sm:pt-6 lg:min-h-[28vw] lg:w-1/2 lg:pr-6",
             overlap && "pb-24 sm:pb-24 lg:pb-28"
           )}
         >
@@ -72,19 +86,6 @@ function PageHero({
           )}
           {children && <div className="mt-7 w-full">{children}</div>}
         </div>
-        {image && (
-          <div className="relative -order-1 -mx-4 before:block before:aspect-video sm:-mx-6 lg:order-none lg:-mr-[calc(max(0px,(100vw-77rem)/2)+2rem)] lg:ml-0">
-            <Image
-              src={image.src}
-              alt={image.alt}
-              fill
-              preload
-              sizes="(min-width: 1024px) 55vw, 100vw"
-              style={{ objectPosition: image.position ?? "50% 60%" }}
-              className="object-cover"
-            />
-          </div>
-        )}
       </Container>
     </section>
   )

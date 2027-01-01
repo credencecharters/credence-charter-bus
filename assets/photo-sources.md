@@ -1,6 +1,6 @@
 # Photo sources
 
-Every photo in `public/fleet`, `public/touring`, `public/services`, `public/scenery` and `public/hero`. None is AI-made. The twelve `scenery` photos that come from blog posts are listed in `blog-image-sources.md`.
+Every photo in `public/fleet`, `public/touring`, `public/services`, `public/scenery` and `public/hero`. None is AI-made except the first home hero photo, listed at the end. The twelve `scenery` photos that come from blog posts are listed in `blog-image-sources.md`.
 
 ## Unsplash
 
@@ -14,15 +14,12 @@ Unsplash License: free for commercial use, no credit required (https://unsplash.
 | fleet/sedan-cabin | https://unsplash.com/photos/kia-stinger-interior-with-black-seats-IZgKmbE70gY | Andreas Conrad FrontRowSociety |
 | fleet/suv-black | https://unsplash.com/photos/black-chevrolet-suburban-suv-on-street-kcjGF7qUQz8 | Andreas Conrad FrontRowSociety |
 | fleet/suv-cabin | https://unsplash.com/photos/black-leather-car-seats-with-stitching-_-23UenBo2c | Andreas Conrad FrontRowSociety |
-| hero/road-canyon | https://unsplash.com/photos/curving-road-through-a-desert-landscape-with-red-rock-formations-zS-ELywAR_8 | Hannah Cole |
-| hero/road-forest | https://unsplash.com/photos/green-leafed-plants-LQVjNckCyzU | Zachary Spears |
-| hero/road-mountain | https://unsplash.com/photos/a-winding-road-with-a-mountain-in-the-background-yuYexm4YE7g | Brett Meliti |
+| hero/going-to-the-sun-road | https://unsplash.com/photos/a-winding-road-with-a-mountain-in-the-background-yuYexm4YE7g | Brett Meliti |
 | scenery/airport-travelers | https://unsplash.com/photos/a-man-and-a-woman-walking-through-an-airport-KbeiZcW5byM | Cameron Cox |
+| scenery/american-flags | https://unsplash.com/photos/us-american-flags-under-clear-sky-WHtCDy2CGYU | Kevin Lanceplaine |
 | scenery/arches-window | https://unsplash.com/photos/brown-rock-formation-under-blue-sky-during-daytime-EPyKdwWz67k | Intricate Explorer |
 | scenery/badlands-hikers | https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-dirt-hill-thDsKVIYLlY | Wesley Sharp |
 | scenery/band-on-stage | https://unsplash.com/photos/three-people-playing-assorted-instruments-on-stage-_uDj_lyPVpA | Rocco Dipoppa |
-| scenery/blue-ridge-curve | https://unsplash.com/photos/a-curved-road-with-a-mountain-in-the-background-s8wnRNE-hMI | Angela Carey |
-| scenery/blue-ridge-overlook | https://unsplash.com/photos/a-landscape-with-trees-and-hills-yFM7GOsre9c | Clark Wilson |
 | scenery/brooklyn-bridge-traffic | https://unsplash.com/photos/traffic-on-brooklyn-bridge-with-new-york-city-skyline-YFvQDp2Hl-I | Tomer Texler |
 | scenery/canyon-road-dusk | https://unsplash.com/photos/car-on-road-fhm5gtC02Gk | Matthias Mullie |
 | scenery/desert-boulders | https://unsplash.com/photos/road-leading-to-joshua-trees-and-rocky-hills-TRK_zW-SPpE | Kevin Schmid |
@@ -32,7 +29,6 @@ Unsplash License: free for commercial use, no credit required (https://unsplash.
 | scenery/interstate-valley | https://unsplash.com/photos/green-trees-and-grass-field-during-daytime-q4CUffPa8TU | nathan kosmak |
 | scenery/joshua-tree-road | https://unsplash.com/photos/gray-asphalt-road-under-blue-sky-during-daytime-o3g9EG2SeLo | Urlaubstracker |
 | scenery/las-vegas-dusk | https://unsplash.com/photos/aerial-photograph-of-high-rise-buildings-NF9s89qIaL0 | Matthias Mullie |
-| scenery/main-street-flags | https://unsplash.com/photos/small-town-street-at-dusk-with-american-flags-MjH55Ef3w_0 | Land O'Lakes, Inc. |
 | scenery/monument-valley-road | https://unsplash.com/photos/desert-highway-leading-to-monument-valley-rock-formations-Rfi7ZbUBSys | Juliann Hervio |
 | scenery/nashville-sunset | https://unsplash.com/photos/body-of-water-near-city-buildings-during-sunset-2jSQEuqLi4U | kortney musselman |
 | scenery/parkway-bend | https://unsplash.com/photos/a-winding-road-through-a-forest-L--Tbbbe2V4 | Wes Hicks |
@@ -66,6 +62,7 @@ License plates are blurred.
 - fleet/mini-bus-cabin
 - fleet/motor-coach-cabin
 - fleet/motor-coach-white
+- fleet/motor-coach-wide (the site version is extended on the left by stretching the edge, see `extendLeft` in `scripts/prepare-photos.mjs`)
 - fleet/party-bus-cabin
 - fleet/party-bus-white
 - fleet/school-bus-cabin
@@ -83,4 +80,8 @@ License plates are blurred.
 - touring/star-silver
 - touring/star-tiled-shower
 - services/staff-shuttle
-- hero/coach (cut out of a photo of a parked white motor coach, then placed on the three road photos)
+
+## Home hero
+
+- hero/blue-ridge-coach: made with AI by the owner in August 2026 for the first landing page. The owner asked for this picture by name on 1 January 2027, so it is the one exception to the rule against AI pictures.
+- hero/bixby-bridge: see "Home hero slideshow" in `blog-image-sources.md`.

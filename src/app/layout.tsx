@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Archivo, DM_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
 import { siteConfig } from "@/config/site";
@@ -9,14 +9,15 @@ import { ContactBar } from "@/components/site/contact-bar";
 import { Footer } from "@/components/site/footer";
 import { Header } from "@/components/site/header";
 
-const archivo = Archivo({
-  subsets: ["latin"],
-  axes: ["wdth"],
+/** Trimmed to the weights and letters in use, a third of the Google files. */
+const archivo = localFont({
+  src: "../fonts/archivo.woff2",
+  weight: "600 700",
   variable: "--font-archivo",
 });
-const dmSans = DM_Sans({
-  subsets: ["latin"],
-  axes: ["opsz"],
+const dmSans = localFont({
+  src: "../fonts/dm-sans.woff2",
+  weight: "400 700",
   variable: "--font-dm-sans",
 });
 

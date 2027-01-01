@@ -3,10 +3,10 @@ import type { Metadata } from "next"
 import { siteConfig } from "@/config/site"
 
 const defaultOgImage = {
-  url: "/hero/still-mountain.jpg",
+  url: "/hero/share.jpg",
   width: 1200,
   height: 630,
-  alt: "White motor coach on a two-lane mountain road",
+  alt: "White motor coach on a curved mountain bridge above fall trees",
 }
 
 export function pageMetadata({

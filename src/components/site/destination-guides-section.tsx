@@ -24,7 +24,7 @@ function DestinationGuidesSection() {
         <SectionHeading
           size="display"
           title="Places worth the drive"
-          lede="Free planning guides: where a coach can park, how long to stay, and which vehicle fits."
+          lede="Free charter bus trip guides: where a coach can park, how long to stay, and which vehicle fits."
         />
         <ul className="mt-12 grid gap-x-7 gap-y-10 md:grid-cols-12">
           {destinations.map(({ post, span }) => (

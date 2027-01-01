@@ -14,7 +14,7 @@ npm run lint    # ESLint
 
 ## Fill in the business details (one file)
 
-Every business fact on the site — name, phone, email, address, stats, founding year — reads from **`src/config/site.ts`**. Change a value there and the whole site updates: header, footer, call bar, quote form, JSON-LD structured data, and sitemaps.
+Every business fact on the site — name, phone, email, stats — reads from **`src/config/site.ts`**. Change a value there and the whole site updates: header, footer, call bar, quote form, JSON-LD structured data, and sitemaps.
 
 The file currently ships with **realistic dummy data**, so nothing looks broken in review. Each fake value carries a `// dummy` comment — replace them all before launch:
 
