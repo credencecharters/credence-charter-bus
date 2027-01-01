@@ -333,10 +333,8 @@ function QuoteForm({ vehicles }: { vehicles: QuoteVehicle[] }) {
           value={website}
           onChange={(event) => setWebsite(event.target.value)}
         />
-      </div>
-      <QuoteSheet trip={data} vehicles={vehicles}>
         {status === "error" && (
-          <FormErrorBanner className="mt-4">
+          <FormErrorBanner className="mt-8">
             Something went wrong sending your request. Please try again, or call{" "}
             <a
               href={`tel:${siteConfig.phone.tel}`}
@@ -347,25 +345,28 @@ function QuoteForm({ vehicles }: { vehicles: QuoteVehicle[] }) {
             and we&apos;ll take the details over the phone.
           </FormErrorBanner>
         )}
-        <Button
-          type="submit"
-          size="lg"
-          disabled={status === "submitting"}
-          className="mt-5 w-full"
-        >
-          {status === "submitting" ? "Sending…" : "Request My Free Quote"}
-          <ArrowRight />
-        </Button>
-        <p className="mt-3 text-center text-muted-foreground">
-          Prefer the phone?{" "}
-          <a
-            href={`tel:${siteConfig.phone.tel}`}
-            className="font-semibold whitespace-nowrap text-primary underline underline-offset-4"
+        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <Button
+            type="submit"
+            size="lg"
+            disabled={status === "submitting"}
+            className="w-full sm:w-auto"
           >
-            {siteConfig.phone.display}
-          </a>
-        </p>
-      </QuoteSheet>
+            {status === "submitting" ? "Sending…" : "Request My Free Quote"}
+            <ArrowRight />
+          </Button>
+          <p className="w-full text-center text-muted-foreground sm:w-auto">
+            Prefer the phone?{" "}
+            <a
+              href={`tel:${siteConfig.phone.tel}`}
+              className="font-semibold whitespace-nowrap text-primary underline underline-offset-4"
+            >
+              {siteConfig.phone.display}
+            </a>
+          </p>
+        </div>
+      </div>
+      <QuoteSheet trip={data} vehicles={vehicles} />
     </form>
   )
 }

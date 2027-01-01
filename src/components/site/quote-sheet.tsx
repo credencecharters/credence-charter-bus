@@ -25,11 +25,9 @@ function formatLeg(date: string, time: string) {
 function QuoteSheet({
   trip,
   vehicles,
-  children,
 }: {
   trip: QuoteRequest
   vehicles: QuoteVehicle[]
-  children: React.ReactNode
 }) {
   const chosen = vehicles.find(({ slug }) => slug === trip.vehicle)
   const { image } = chosen ?? vehicles[0]
@@ -52,7 +50,7 @@ function QuoteSheet({
   return (
     <aside
       aria-labelledby="quote-sheet-title"
-      className="self-start overflow-hidden rounded-xl bg-card ring-1 ring-border lg:sticky lg:top-[min(6.5rem,100svh-39rem)]"
+      className="hidden self-start overflow-hidden rounded-xl bg-card ring-1 ring-border lg:sticky lg:top-[min(6.5rem,100svh-36rem)] lg:block"
     >
       <h2
         id="quote-sheet-title"
@@ -92,7 +90,6 @@ function QuoteSheet({
             </dd>
           </div>
         </dl>
-        {children}
       </div>
     </aside>
   )

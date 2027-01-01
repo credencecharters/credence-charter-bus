@@ -173,10 +173,10 @@ All in `next.config.ts` unless noted.
 
 ## Quote page — steps on the left, live quote sheet on the right (31 Dec 2026)
 
-The user said the old page, one long form with an empty right side, did not look like a quote. Now `quote-form.tsx` holds three numbered steps (trip, group, contact) and `quote-sheet.tsx` shows the chosen vehicle's photo and every answer as it is typed. The submit button sits in the sheet, so on a phone people read their trip back before they send it.
+The user said the old page, one long form with an empty right side, did not look like a quote. Now `quote-form.tsx` holds three numbered steps (trip, group, contact) and `quote-sheet.tsx` shows the chosen vehicle's photo and every answer as it is typed. The submit button sits at the end of the form card, under step 3, never in the sheet (user request, 2 Jan 2027: a button on the side was distracting). The sheet is only a summary, so it is hidden below `lg`, where it would land after the button.
 - The sheet never shows a price or an estimate. Its price row says when the quote arrives.
 - `validateQuote` runs its checks in the order the fields appear, because the form focuses the first error. Reorder both together.
-- The sheet's sticky `top` uses `min(6.5rem, 100svh - 39rem)` so the button stays on screen on short laptops. Change 39rem if rows are added.
+- The sheet's sticky `top` uses `min(6.5rem, 100svh - 36rem)` so the whole sheet stays on screen on short laptops. Change 36rem if rows are added.
 
 ## Quote form — trip type drives the fields (owner spec, 9 Aug 2026)
 
