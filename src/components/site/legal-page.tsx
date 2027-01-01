@@ -2,7 +2,8 @@ import { siteConfig } from "@/config/site"
 import { getLegalDocument, type LegalBlock } from "@/data/legal"
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld"
 import { Container } from "@/components/ui/container"
-import { Section, SectionHeading } from "@/components/ui/section"
+import { Section } from "@/components/ui/section"
+import { PageHero } from "@/components/site/page-hero"
 
 export function fillLegalTokens(text: string) {
   return text
@@ -37,7 +38,7 @@ function LegalPage({ slug }: { slug: string }) {
   if (!doc) return null
   const path = `/${slug}`
   return (
-    <Section>
+    <>
       <JsonLd
         data={webPageJsonLd({
           name: doc.title,
@@ -52,15 +53,14 @@ function LegalPage({ slug }: { slug: string }) {
           { name: doc.title, path },
         ])}
       />
-      <Container>
-        <div className="mx-auto max-w-3xl">
-          <SectionHeading
-            as="h1"
-            eyebrow="Legal"
-            title={doc.title}
-            lede={`Last updated: ${doc.updated}`}
-          />
-          <div className="mt-10 space-y-5">
+      <PageHero
+        className="max-w-4xl"
+        title={doc.title}
+        lede={`Last updated: ${doc.updated}`}
+      />
+      <Section>
+        <Container className="max-w-4xl">
+          <div className="space-y-5">
             {doc.blocks.map((block, index) => (
               <LegalBlockView key={index} block={block} />
             ))}
@@ -85,9 +85,9 @@ function LegalPage({ slug }: { slug: string }) {
               and our team will walk you through it.
             </p>
           </div>
-        </div>
-      </Container>
-    </Section>
+        </Container>
+      </Section>
+    </>
   )
 }
 

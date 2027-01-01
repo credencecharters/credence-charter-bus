@@ -1,12 +1,12 @@
 @import "tailwindcss";
 @import "tw-animate-css";
-@import "shadcn/tailwind.css";
 
 @theme inline {
+  --breakpoint-nav: 72rem;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-bitter), Georgia, serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -22,6 +22,7 @@
   --color-secondary: var(--secondary);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary: var(--primary);
+  --color-primary-deep: var(--primary-deep);
   --color-popover-foreground: var(--popover-foreground);
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
@@ -30,33 +31,47 @@
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) * 1.4);
+  --ease-settle: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-drift: drift 9s linear both;
+  --animate-progress: progress 7s linear both;
+
+  @keyframes drift {
+    to {
+      scale: 1.06;
+    }
+  }
+
+  @keyframes progress {
+    from {
+      scale: 0 1;
+    }
+  }
 }
 
 :root {
-  --background: #f7f5f0;
-  --foreground: #22252b;
+  --background: #ffffff;
+  --foreground: #0a1430;
   --card: #ffffff;
-  --card-foreground: #22252b;
+  --card-foreground: #0a1430;
   --popover: #ffffff;
-  --popover-foreground: #22252b;
-  --primary: #1b2a4a;
-  --primary-hover: #142138;
+  --popover-foreground: #0a1430;
+  --primary: #0b2c74;
+  --primary-deep: #071231;
   --primary-foreground: #ffffff;
-  --secondary: #e9e4d8;
-  --secondary-foreground: #1b2a4a;
-  --muted: #efece4;
-  --muted-foreground: #5a6b82;
-  --accent: #c1a15a;
-  --accent-hover: #b08f49;
-  --accent-deep: #7a612a;
-  --map-coverage: #3d6193;
+  --secondary: #f3f6fb;
+  --secondary-foreground: #0b2c74;
+  --muted: #f3f6fb;
+  --muted-foreground: #414e6b;
+  --accent: #c9d6f3;
+  --accent-deep: #2a56b0;
+  --map-coverage: #4468ad;
   --map-company: #a82c31;
-  --accent-foreground: #22252b;
+  --accent-foreground: #071231;
   --destructive: #9b3b34;
-  --border: #ddd8cc;
-  --input: #857d6d;
-  --ring: #1b2a4a;
-  --radius: 0.5rem;
+  --border: #d3dbe9;
+  --input: #7584a3;
+  --ring: #0b2c74;
+  --radius: 0.375rem;
 }
 
 @layer base {
@@ -76,6 +91,19 @@
   h3,
   h4 {
     @apply font-heading text-balance;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-heading {
+    font-weight: 660;
+    letter-spacing: -0.01em;
+  }
+  h1,
+  h2 {
+    font-weight: 680;
+    letter-spacing: -0.022em;
   }
   :where(button, [role="button"]):not(:disabled) {
     cursor: pointer;
@@ -98,63 +126,5 @@
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
     }
-  }
-}
-
-.city-panel {
-  --city-cols: 1;
-  content-visibility: auto;
-  contain-intrinsic-size: auto 40rem;
-  contain-intrinsic-size: auto
-    calc(round(up, var(--city-count) / var(--city-cols), 1) * 2.75rem + 6rem);
-}
-
-@media (min-width: 40rem) {
-  .city-panel {
-    --city-cols: 2;
-  }
-}
-
-@media (min-width: 64rem) {
-  .city-panel {
-    --city-cols: 3;
-  }
-}
-
-@media (min-width: 80rem) {
-  .city-panel {
-    --city-cols: 4;
-  }
-}
-
-@keyframes hero-slideshow {
-  0%,
-  16.4% {
-    opacity: 1;
-  }
-  20%,
-  96.4% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 1;
-  }
-}
-
-/*
- * Tuned for exactly 5 layers over a 30s cycle (6s share each), so each layer holds
- * for 20% of the cycle and the 3.6% ramps are the crossfade. Change the layer count
- * and all four percentages move: hold ends at 100/N - 3.6, hidden starts at 100/N.
- * HERO_SLIDESHOW_DURATION_S in hero-media.tsx must match this duration.
- *
- * Each layer after the first gets a NEGATIVE inline animation-delay (a fraction of
- * this duration) — negative delay starts the animation already partway through its
- * cycle, so it interpolates from the first frame instead of holding static until a
- * positive delay elapses. That distinction is what makes this an actual crossfade
- * instead of a hard cut.
- */
-@media (prefers-reduced-motion: no-preference) {
-  .hero-slide {
-    animation: hero-slideshow 30s ease-in-out infinite;
   }
 }

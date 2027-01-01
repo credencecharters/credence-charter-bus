@@ -15,6 +15,7 @@ export type BlogSummary = {
   date: string
   /** ISO date of the last substantive content edit, distinct from `date` (the publish date). Stamped by the prose/SEO pass; falls back to `date` when absent. */
   updated?: string
+  topic?: "touring"
   state: string
   stateAbbr: string
   stateSlug: string
@@ -94,9 +95,8 @@ export function getBlogState(slug: string) {
   return stateArchives.get(slug)
 }
 
-export const blogPreviews = summaries.slice(0, 3).map((post) => ({
-  slug: post.slug,
-  title: post.title,
-  excerpt: post.excerpt,
-  date: post.date,
-}))
+/** The home page keeps charter first, so touring guides stay out of its list. */
+export const blogPreviews = summaries
+  .filter((post) => post.topic !== "touring")
+  .slice(0, 3)
+  .map((post) => ({ slug: post.slug, title: post.title }))

@@ -1,15 +1,18 @@
+import { scenery } from "@/data/scenery";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
+import { Button } from "@/components/ui/button";
 import {
   Card,
   CardContent,
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { CheckList } from "@/components/ui/check-list";
 import { Container } from "@/components/ui/container";
-import { Section, SectionHeading } from "@/components/ui/section";
+import { Section } from "@/components/ui/section";
 import { AffiliateForm } from "@/components/site/affiliate-form";
+import { FormSection } from "@/components/site/form-section";
+import { PageHero } from "@/components/site/page-hero";
 
 export const metadata = pageMetadata({
   title: "Affiliate Program",
@@ -66,15 +69,18 @@ export default function AffiliatesPage() {
           { name: "Affiliate Program", path: "/affiliates" },
         ])}
       />
+      <PageHero
+        title="Grow with our affiliate network"
+        lede="We work with vetted operators across the country to serve trips we can't cover with our own fleet. If you run a quality operation, there's work waiting."
+        image={scenery.monumentValleyRoad}
+      >
+        <Button asChild size="lg" variant="light">
+          <a href="#partner">Partner with us</a>
+        </Button>
+      </PageHero>
       <Section>
         <Container>
-          <SectionHeading
-            as="h1"
-            eyebrow="Partnerships"
-            title="Grow with our affiliate network"
-            lede="We work with vetted operators across the country to serve trips we can't cover with our own fleet. If you run a quality operation, there's work waiting."
-          />
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
+          <div className="grid gap-6 md:grid-cols-2">
             {benefits.map((benefit) => (
               <Card key={benefit.title}>
                 <CardHeader>
@@ -88,31 +94,15 @@ export default function AffiliatesPage() {
           </div>
         </Container>
       </Section>
-      <Section className="bg-secondary/40">
-        <Container>
-          <SectionHeading
-            title="What we require"
-            lede="Every partner carries the same credentials we hold ourselves — your vehicles carry our customers."
-          />
-          <CheckList
-            items={requirements}
-            className="mt-8 grid gap-3 sm:grid-cols-2"
-          />
-        </Container>
-      </Section>
-      <Section>
-        <Container>
-          <div className="mx-auto max-w-3xl">
-            <SectionHeading
-              title="Start the conversation"
-              lede="Tell us about your company and fleet. If it looks like a fit, our partnerships team will follow up with next steps and onboarding details."
-            />
-            <div className="mt-10">
-              <AffiliateForm />
-            </div>
-          </div>
-        </Container>
-      </Section>
+      <FormSection
+        id="partner"
+        title="Start the conversation"
+        lede="Tell us about your company and fleet. If it looks like a fit, our partnerships team will follow up with next steps and onboarding details."
+        className="bg-secondary"
+        checklist={{ title: "What we require", items: requirements }}
+      >
+        <AffiliateForm />
+      </FormSection>
     </>
   );
 }

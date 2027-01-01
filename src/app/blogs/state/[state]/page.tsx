@@ -10,7 +10,7 @@ import { Section } from "@/components/ui/section";
 import { BlogCardGrid } from "@/components/site/blog-card-grid";
 import { BlogStateFilter } from "@/components/site/blog-state-filter";
 import { CtaBand } from "@/components/site/cta-band";
-import { DetailPageHeader } from "@/components/site/detail-page-header";
+import { PageHero } from "@/components/site/page-hero";
 
 type Props = {
   params: Promise<{ state: string }>;
@@ -53,15 +53,14 @@ export default async function BlogStatePage({ params }: Props) {
           })),
         )}
       />
+      <PageHero
+        trail={[{ label: "Blog", href: "/blogs" }]}
+        note={`${archive.posts.length} ${archive.posts.length === 1 ? "guide" : "guides"}`}
+        title={`Group travel guides for ${archive.name}`}
+        lede={`Destinations across ${archive.name} worth booking a group trip to, with the vehicle and service that suits each one.`}
+      />
       <Section>
         <Container>
-          <DetailPageHeader
-            backHref="/blogs"
-            backLabel="All guides"
-            eyebrow={`${archive.abbr} · ${archive.posts.length} ${archive.posts.length === 1 ? "guide" : "guides"}`}
-            title={`Group travel guides for ${archive.name}`}
-            lede={`Destinations across ${archive.name} worth booking a group trip to, with the vehicle and service that suits each one.`}
-          />
           <BlogStateFilter activeSlug={archive.slug} />
           <BlogCardGrid posts={archive.posts} />
           <Link
@@ -74,7 +73,7 @@ export default async function BlogStatePage({ params }: Props) {
       </Section>
       <CtaBand
         title={`Planning a trip in ${archive.name}?`}
-        lede="Tell us your route and headcount — your all-in quote is free and usually ready the same day."
+        lede="Tell us your route and headcount. Your itemized quote is free and usually ready the same day."
       />
     </>
   );

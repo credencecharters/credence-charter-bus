@@ -1,3 +1,5 @@
+import "server-only"
+
 import { Resend } from "resend"
 
 import { siteConfig } from "@/config/site"
@@ -13,12 +15,17 @@ export type NotificationEmail = {
  * Sends from siteConfig.email. Its domain must be VERIFIED in Resend — note
  * that is the bare `credencecharterbus.com`; the `www.` host from
  * siteConfig.url is a separate domain to Resend and 403s as unverified.
- * RESEND_FROM overrides this for testing (e.g. `onboarding@resend.dev`).
+ * RESEND_FROM and SUBMISSIONS_TO override the addresses for testing (e.g.
+ * `onboarding@resend.dev`). Production ignores both, so that no setting can
+ * send customer requests to another mailbox.
  */
-const fromAddress =
-  process.env.RESEND_FROM ?? `${siteConfig.name} <${siteConfig.email}>`
+const isProduction = process.env.VERCEL_ENV === "production"
+const overrides: Partial<NodeJS.ProcessEnv> = isProduction ? {} : process.env
 
-const toAddress = process.env.SUBMISSIONS_TO ?? siteConfig.email
+const fromAddress =
+  overrides.RESEND_FROM ?? `${siteConfig.name} <${siteConfig.email}>`
+
+const toAddress = overrides.SUBMISSIONS_TO ?? siteConfig.email
 
 let client: Resend | null = null
 let warned = false
@@ -38,6 +45,10 @@ export async function sendNotificationEmail({
 }: NotificationEmail): Promise<void> {
   const resend = getClient()
   if (!resend) {
+    if (isProduction) {
+      console.error("RESEND_API_KEY is not set, so a form submission was refused.")
+      throw new Error("RESEND_API_KEY is not set")
+    }
     if (!warned) {
       warned = true
       console.warn(

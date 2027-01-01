@@ -111,7 +111,7 @@
     },
     {
       "type": "p",
-      "text": "Send your dates, headcount, lodging address and whether the group is traveling with ski equipment — that determines the vehicle as much as the passenger count does. [Request an all-in quote](/quote) and you will usually have an itemized price back the same day, driver, fuel, tolls and taxes included."
+      "text": "Send your dates, headcount, lodging address and whether the group is traveling with ski equipment — that determines the vehicle as much as the passenger count does. [Request an itemized quote](/quote) and you will usually have it back the same day, with a clear list of what the price covers."
     }
   ],
   "planningLinks": [
@@ -132,7 +132,7 @@
       "href": "/locations/california/mammoth-lakes"
     },
     {
-      "label": "Get an all-in quote for this trip",
+      "label": "Get an itemized quote for this trip",
       "href": "/quote"
     }
   ],

@@ -120,7 +120,7 @@
     },
     {
       "type": "p",
-      "text": "[Request an all-in quote](/quote) and you will usually have an itemized price back the same day, with driver, fuel, tolls and taxes included."
+      "text": "[Request an itemized quote](/quote) and you will usually have it back the same day, with a clear list of what the price covers."
     }
   ],
   "planningLinks": [
@@ -141,7 +141,7 @@
       "href": "/locations/california/los-angeles"
     },
     {
-      "label": "Get an all-in quote for this trip",
+      "label": "Get an itemized quote for this trip",
       "href": "/quote"
     }
   ],

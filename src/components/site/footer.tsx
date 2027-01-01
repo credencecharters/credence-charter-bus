@@ -1,7 +1,9 @@
+import Image from "next/image"
 import Link from "next/link"
 
 import { mainNav } from "@/config/nav"
 import { siteConfig } from "@/config/site"
+import { menus } from "@/data/menus"
 import { Container } from "@/components/ui/container"
 import { Logo } from "@/components/site/logo"
 import { NewsletterForm } from "@/components/site/newsletter-form"
@@ -9,41 +11,29 @@ import { NewsletterForm } from "@/components/site/newsletter-form"
 const footerLinkClass =
   "flex min-h-11 items-center text-primary-foreground/85 underline-offset-4 hover:text-primary-foreground hover:underline"
 
-const contactLabelClass = "text-sm text-primary-foreground/70"
-
 const legalLinks = [
   { label: "Privacy", href: "/privacy" },
   { label: "Terms", href: "/terms" },
   { label: "Refund Policy", href: "/refund" },
 ]
 
-const childrenOf = (href: string) =>
-  mainNav.find((item) => item.href === href)?.children?.filter(
-    (child) => child.href !== href
-  ) ?? []
-
-/**
- * The header renders these only when a dropdown is open, so without them here
- * six of the nine vehicle pages plus /how-to-book, /drivers and /affiliates
- * have no crawlable link from any page.
- */
-const vehicleLinks = childrenOf("/fleet")
-const aboutLinks = childrenOf("/about")
+const vehicleLinks = [...menus["/fleet"].links, ...menus["/touring"].links]
+const aboutLinks = menus["/about"].links
 
 function Footer() {
   return (
-    <footer className="bg-primary text-primary-foreground">
+    <footer className="bg-primary-deep text-primary-foreground">
       <Container className="grid gap-10 py-14 sm:grid-cols-2 xl:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
         <div className="flex flex-col items-start gap-4">
-          <Link href="/">
+          <Link href="/" className="flex min-h-11 items-center">
             <Logo tone="light" />
           </Link>
           <p className="max-w-xs text-primary-foreground/85">
-            Charter buses, mini buses, and vans for groups of every size —
-            serving all 50 states.
+            Charter buses, mini buses, and vans for groups of every size, in all
+            50 states.
           </p>
           <div className="mt-2 w-full max-w-sm">
-            <h2 className="text-sm font-semibold tracking-[0.2em] uppercase text-accent">
+            <h2 className="text-lg">
               Newsletter
             </h2>
             <div className="mt-3">
@@ -52,7 +42,7 @@ function Footer() {
           </div>
         </div>
         <nav aria-label="Footer">
-          <h2 className="text-sm font-semibold tracking-[0.2em] uppercase text-accent">
+          <h2 className="text-lg">
             Explore
           </h2>
           <ul className="mt-3 flex flex-col">
@@ -83,7 +73,7 @@ function Footer() {
           </ul>
         </nav>
         <nav aria-label="Vehicles">
-          <h2 className="text-sm font-semibold tracking-[0.2em] uppercase text-accent">
+          <h2 className="text-lg">
             Vehicles
           </h2>
           <ul className="mt-3 flex flex-col">
@@ -97,14 +87,14 @@ function Footer() {
           </ul>
         </nav>
         <div>
-          <h2 className="text-sm font-semibold tracking-[0.2em] uppercase text-accent">
+          <h2 className="text-lg">
             Contact
           </h2>
           <ul className="mt-3 flex flex-col">
             <li>
               <a
                 href={`tel:${siteConfig.phone.tel}`}
-                className={`${footerLinkClass} font-heading text-xl font-bold`}
+                className={`${footerLinkClass} text-xl font-bold`}
               >
                 {siteConfig.phone.display}
               </a>
@@ -114,24 +104,26 @@ function Footer() {
                 {siteConfig.email}
               </a>
             </li>
-            <li className="mt-4">
-              <p className={contactLabelClass}>Operations number</p>
-              <a
-                href={`tel:${siteConfig.operationsPhone.tel}`}
-                className={footerLinkClass}
-              >
-                {siteConfig.operationsPhone.display}
-              </a>
-            </li>
-            <li className="mt-4">
-              <p className={contactLabelClass}>Business address</p>
-              <address className="mt-2 not-italic text-primary-foreground/85">
-                {siteConfig.address.street}
-                <br />
-                {siteConfig.address.city}, {siteConfig.address.state}{" "}
-                {siteConfig.address.zip}
-              </address>
-            </li>
+          </ul>
+          <h2 id="payment-methods" className="mt-8 text-lg">
+            We accept
+          </h2>
+          <ul
+            aria-labelledby="payment-methods"
+            className="mt-3 flex flex-wrap gap-2"
+          >
+            {siteConfig.paymentMethods.map(({ label, logo }) => (
+              <li key={label} className="rounded-sm bg-card p-1">
+                <Image
+                  src={logo}
+                  alt={label}
+                  width={52}
+                  height={30}
+                  unoptimized
+                  className="h-7 w-12 object-contain"
+                />
+              </li>
+            ))}
           </ul>
         </div>
       </Container>

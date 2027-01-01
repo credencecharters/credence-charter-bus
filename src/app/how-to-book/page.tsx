@@ -1,14 +1,13 @@
-import Link from "next/link";
-
-import { siteConfig } from "@/config/site";
+import { scenery } from "@/data/scenery";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
-import { Button } from "@/components/ui/button";
 import { CheckList } from "@/components/ui/check-list";
 import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { BookingSteps } from "@/components/site/booking-steps";
 import { CtaBand } from "@/components/site/cta-band";
+import { PageHero } from "@/components/site/page-hero";
+import { QuoteActions } from "@/components/site/quote-actions";
 
 export const metadata = pageMetadata({
   title: "How Booking Works",
@@ -34,7 +33,7 @@ const afterSubmit = [
   },
   {
     title: "You get an itemized quote",
-    body: "The estimate covers driver, fuel, tolls, and taxes, with vehicle details and photos, so you can compare with confidence.",
+    body: "The estimate lists what the price covers, with vehicle details and photos, so you can compare with confidence.",
   },
   {
     title: "You confirm and pay securely",
@@ -60,21 +59,21 @@ export default function HowToBookPage() {
           { name: "How Booking Works", path: "/how-to-book" },
         ])}
       />
+      <PageHero
+        title="How to book a charter bus"
+        lede="From first quote to final confirmation, the process is three steps — and the first one takes about two minutes."
+        image={scenery.yosemiteValley}
+      >
+        <QuoteActions />
+      </PageHero>
       <Section>
         <Container>
-          <SectionHeading
-            as="h1"
-            eyebrow="Booking guide"
-            title="How to book a charter bus"
-            lede="From first quote to final confirmation, the process is three steps — and the first one takes about two minutes."
-          />
-          <div className="mt-12">
-            <BookingSteps />
-          </div>
+          <SectionHeading title="Three steps, start to finish" className="mb-10" />
+          <BookingSteps />
         </Container>
       </Section>
-      <Section className="bg-secondary/40">
-        <Container className="grid gap-10 lg:grid-cols-2">
+      <Section className="bg-secondary">
+        <Container className="grid gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
             <SectionHeading
               title="What to have ready"
@@ -96,12 +95,12 @@ export default function HowToBookPage() {
                 <li key={step.title} className="flex items-start gap-4">
                   <span
                     aria-hidden="true"
-                    className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent font-heading text-lg font-bold text-accent-foreground"
+                    className="w-8 shrink-0 font-heading text-4xl leading-none text-primary"
                   >
                     {index + 1}
                   </span>
                   <div>
-                    <h3 className="text-xl font-semibold text-primary">
+                    <h3 className="text-xl">
                       {step.title}
                     </h3>
                     <p className="mt-1 text-muted-foreground">{step.body}</p>
@@ -112,27 +111,9 @@ export default function HowToBookPage() {
           </div>
         </Container>
       </Section>
-      <Section>
-        <Container>
-          <SectionHeading
-            title="Prefer to talk it through?"
-            lede="Our team walks groups through the whole process every day — call and we'll plan it together."
-          />
-          <div className="mt-8 flex flex-wrap gap-4">
-            <Button asChild size="lg">
-              <Link href="/quote">Start My Quote</Link>
-            </Button>
-            <Button asChild size="lg" variant="outline">
-              <a href={`tel:${siteConfig.phone.tel}`}>
-                Call {siteConfig.phone.display}
-              </a>
-            </Button>
-          </div>
-        </Container>
-      </Section>
       <CtaBand
-        title="Ready when you are"
-        lede="Send the trip details and a coordinator will price it — free, no obligation."
+        title="Prefer to talk it through?"
+        lede="Call and we will plan the trip together, or send the details online. The quote is free, with no obligation."
       />
     </>
   );

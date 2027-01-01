@@ -7,7 +7,7 @@ function NetworkHubs() {
     <div className="mt-10 grid gap-8 md:grid-cols-2">
       {hubsByRegion().map((group) => (
         <div key={group.region}>
-          <h3 className="font-heading text-lg font-bold text-primary">
+          <h3 className="text-lg">
             {group.region}
             <span className="ml-2 text-sm font-semibold text-muted-foreground">
               {group.hubs.length} hubs ·{" "}
@@ -19,15 +19,16 @@ function NetworkHubs() {
           </h3>
           <ul className="mt-3 columns-1 gap-6 text-sm sm:columns-2">
             {group.hubs.map((hub) => (
-              <li key={hub.id} className="break-inside-avoid py-1">
+              <li key={hub.id} className="break-inside-avoid">
                 <Link
                   href={`/locations/${hub.stateSlug}/${hub.citySlug}`}
-                  className="flex items-start gap-1.5 text-foreground hover:text-primary hover:underline"
+                  prefetch={false}
+                  className="flex min-h-11 items-center gap-2 text-foreground hover:text-primary hover:underline"
                 >
                   <span
                     aria-hidden="true"
-                    className={`mt-1.5 size-2 shrink-0 rounded-full ${
-                      hub.type === "company" ? "bg-map-company" : "bg-accent"
+                    className={`size-2 shrink-0 rounded-full ${
+                      hub.type === "company" ? "bg-map-company" : "bg-accent-deep"
                     }`}
                   />
                   <span>

@@ -1,20 +1,17 @@
-import Link from "next/link";
-
 import { siteConfig } from "@/config/site";
-import { blogPreviews } from "@/data/blogs";
-import { services } from "@/data/services";
-import { formatBlogDate } from "@/lib/blog-format";
 import { JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
-import { Card, CardContent } from "@/components/ui/card";
-import { Container } from "@/components/ui/container";
-import { Section, SectionHeading } from "@/components/ui/section";
+import { services } from "@/data/services";
+import { CabinsSection } from "@/components/site/cabins-section";
 import { CtaBand } from "@/components/site/cta-band";
-import { FeaturedFleetSection } from "@/components/site/featured-fleet-section";
+import { DestinationGuidesSection } from "@/components/site/destination-guides-section";
 import { Hero } from "@/components/site/hero";
+import { HomeCoachesSection } from "@/components/site/home-coaches-section";
+import { HomeFaqSection } from "@/components/site/home-faq-section";
+import { HomeTouringSection } from "@/components/site/home-touring-section";
 import { HowItWorksSection } from "@/components/site/how-it-works-section";
 import { ReviewsSection } from "@/components/site/reviews-section";
-import { ServiceGrid } from "@/components/site/service-grid";
+import { ServicesPanel } from "@/components/site/services-panel";
 import { StatsBand } from "@/components/site/stats-band";
 
 export const metadata = pageMetadata({
@@ -36,58 +33,22 @@ export default function Home() {
         })}
       />
       <Hero />
-      <FeaturedFleetSection
-        eyebrow="Our fleet"
-        title="The right vehicle for your group"
-        lede="From full-size coaches to sprinter vans, every vehicle comes with a professional driver and clear, all-in pricing."
-      />
-      <Section className="bg-secondary/40">
-        <Container>
-          <SectionHeading
-            eyebrow="Services"
-            title="Wherever your group is headed"
-            lede="Six ways we keep groups moving — each with a dedicated coordinator from first call to final drop-off."
-          />
-          <ServiceGrid services={services} />
-        </Container>
-      </Section>
-      <HowItWorksSection lede="No accounts, no apps, no fine print — just a quote, an agreement, and a bus at your door." />
       <StatsBand />
-      <Section className="bg-secondary/40">
-        <Container>
-          <SectionHeading
-            eyebrow="From the blog"
-            title="Planning help, straight answers"
-            lede="Practical guides for booking group transportation with confidence."
-          />
-          <ul className="mt-10 grid gap-6 lg:grid-cols-3">
-            {blogPreviews.map((post) => (
-              <li key={post.slug}>
-                <Card className="h-full">
-                  <CardContent className="flex h-full flex-col">
-                    <p className="text-sm text-muted-foreground">
-                      {formatBlogDate(post.date)}
-                    </p>
-                    <h3 className="mt-2 text-xl font-semibold text-primary">
-                      <Link
-                        href={`/blogs/${post.slug}`}
-                        className="hover:underline"
-                      >
-                        {post.title}
-                      </Link>
-                    </h3>
-                    <p className="mt-3 flex-1 text-muted-foreground">
-                      {post.excerpt}
-                    </p>
-                  </CardContent>
-                </Card>
-              </li>
-            ))}
-          </ul>
-        </Container>
-      </Section>
+      <HomeCoachesSection />
+      <CabinsSection />
+      <ServicesPanel
+        services={services.map(({ slug, name, image }) => ({
+          slug,
+          name,
+          image,
+        }))}
+      />
+      <HomeTouringSection />
+      <DestinationGuidesSection />
+      <HowItWorksSection className="pt-0 sm:pt-0 lg:pt-0" />
       <ReviewsSection />
-      <CtaBand title={`Ready to plan your trip with ${siteConfig.name}?`} />
+      <HomeFaqSection />
+      <CtaBand />
     </>
   );
 }

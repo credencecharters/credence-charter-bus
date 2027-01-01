@@ -43,9 +43,8 @@ function NewsletterForm() {
         />
         <Button
           type="submit"
-          variant="accent"
+          variant="light"
           disabled={status === "submitting"}
-          className="focus-visible:ring-primary-foreground/60"
         >
           {status === "submitting" ? "Subscribing…" : "Subscribe"}
         </Button>

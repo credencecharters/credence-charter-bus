@@ -50,10 +50,16 @@ export const contactSubjects = [
   "Something else",
 ]
 
-const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
-const datePattern = /^\d{4}-\d{2}-\d{2}$/
+const emailPattern = /^[^\s@,;:<>()"\\]+@[^\s@,;:<>()"\\]+\.[^\s@,;:<>()"\\]+$/
 
-function readStrings<T extends Record<string, string>>(
+/** One plain address only: the value becomes the Reply-To of our email. */
+export function isEmail(value: string): boolean {
+  return value.length <= 254 && emailPattern.test(value)
+}
+
+export const datePattern = /^\d{4}-\d{2}-\d{2}$/
+
+export function readStrings<T extends Record<string, string>>(
   payload: unknown,
   keys: (keyof T)[]
 ): T {
@@ -86,7 +92,7 @@ export function validateContactMessage(
   if (data.name.length < 2) {
     errors.name = "Enter your name so we know who we're writing back to."
   }
-  if (!emailPattern.test(data.email)) {
+  if (!isEmail(data.email)) {
     errors.email = "Enter a valid email address for our reply."
   }
   if (data.phone && data.phone.replace(/\D/g, "").length < 7) {
@@ -132,7 +138,7 @@ export function validateDriverApplication(
   if (data.lastName.length < 2) {
     errors.lastName = "Enter your last name."
   }
-  if (!emailPattern.test(data.email)) {
+  if (!isEmail(data.email)) {
     errors.email = "Enter a valid email address."
   }
   if (data.phone.replace(/\D/g, "").length < 7) {
@@ -195,7 +201,7 @@ export function validateAffiliateInquiry(
   if (data.contactName.length < 2) {
     errors.contactName = "Enter the name of the person we should contact."
   }
-  if (!emailPattern.test(data.email)) {
+  if (!isEmail(data.email)) {
     errors.email = "Enter a valid email address."
   }
   if (data.phone.replace(/\D/g, "").length < 7) {
@@ -218,7 +224,7 @@ export function validateNewsletterSignup(
   data: NewsletterSignup
 ): FieldErrors<NewsletterSignup> {
   const errors: FieldErrors<NewsletterSignup> = {}
-  if (!emailPattern.test(data.email)) {
+  if (!isEmail(data.email)) {
     errors.email = "Enter a valid email address."
   }
   return errors

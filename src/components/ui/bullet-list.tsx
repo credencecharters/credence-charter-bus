@@ -4,7 +4,7 @@ function BulletDot({ className }: { className?: string }) {
   return (
     <span
       aria-hidden="true"
-      className={cn("mt-2.5 size-2 shrink-0 rounded-full bg-accent", className)}
+      className={cn("mt-2.5 size-2 shrink-0 rounded-full bg-accent-deep", className)}
     />
   )
 }
@@ -21,7 +21,7 @@ function BulletList({
       {items.map((item) => (
         <li key={item.key} className="flex items-start gap-3">
           <BulletDot />
-          {item.content}
+          <div className="min-w-0">{item.content}</div>
         </li>
       ))}
     </ul>

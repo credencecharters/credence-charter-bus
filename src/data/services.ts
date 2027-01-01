@@ -1,8 +1,14 @@
+import type { FleetImage } from "@/data/fleet"
+import { scenery } from "@/data/scenery"
+
 export type Service = {
   slug: string
   name: string
+  note: string
   seoTitle: string
   short: string
+  image: FleetImage
+  scene: FleetImage
   intro: string[]
   whatWeHandle: string[]
   relatedFleetSlugs: string[]
@@ -12,9 +18,15 @@ export const services: Service[] = [
   {
     slug: "corporate-travel",
     name: "Corporate Travel",
+    note: "Offsites and conferences",
     seoTitle: "Corporate Bus Rental & Employee Shuttle Service",
     short:
       "Shuttles, offsites, and conference transport that keep your team moving on schedule.",
+    image: {
+      src: "/services/staff-shuttle.webp",
+      alt: "White shuttle bus parked in an open lot",
+    },
+    scene: scenery.businessMeeting,
     intro: [
       "When a team needs to be somewhere, the transportation should be the one thing nobody has to think about. We handle employee shuttles, offsite retreats, conference transfers, and investor days for companies of every size.",
       "One coordinator, one invoice, and a driver who's briefed on your schedule. Recurring routes and last-minute changes are both part of the job.",
@@ -30,9 +42,16 @@ export const services: Service[] = [
   {
     slug: "event-transportation",
     name: "Event Transportation",
+    note: "Concerts and reunions",
     seoTitle: "Event Transportation & Shuttle Bus Service",
     short:
       "Concerts, festivals, reunions, and big days — everyone arrives together, parking solved.",
+    image: {
+      src: "/services/concert-crowd.webp",
+      alt: "Concert crowd with raised hands in front of a lit stage",
+      position: "50% 70%",
+    },
+    scene: scenery.chicagoFerrisWheel,
     intro: [
       "Big events come with parking headaches, staggered arrivals, and someone always running late. A dedicated bus solves all three: your group leaves together, arrives together, and gets picked up at the door when it's over.",
       "We plan pickup points, timing, and routes around your event so the ride is part of the fun rather than a logistics problem.",
@@ -48,9 +67,15 @@ export const services: Service[] = [
   {
     slug: "airport-transfers",
     name: "Airport Transfers",
+    note: "Group pickups and drop-offs",
     seoTitle: "Airport Shuttle Service & Group Airport Transfers",
     short:
       "Group airport pickups and drop-offs with flight tracking and meet-and-greet service.",
+    image: {
+      src: "/services/airport-shuttle-riders.webp",
+      alt: "Passengers seated on an airport shuttle while the driver loads a suitcase",
+    },
+    scene: scenery.airportTravelers,
     intro: [
       "Landing with a group is the worst time to improvise. We track your flight, meet you at arrivals, and load everyone — and everything — into one vehicle sized for the job.",
       "From a single executive sedan to a full coach for a touring group, airport runs are timed around real arrival times, not guesses.",
@@ -66,9 +91,16 @@ export const services: Service[] = [
   {
     slug: "sports-team-travel",
     name: "Sports Team Travel",
+    note: "Players, staff, and gear",
     seoTitle: "Sports Team Transportation & Team Bus Rental",
     short:
       "Team, gear, and staff to the venue on time — game days, tournaments, and full seasons.",
+    image: {
+      src: "/services/baseball-lineup.webp",
+      alt: "Baseball team lined up on the field before a game",
+      position: "50% 85%",
+    },
+    scene: scenery.fieldOfDreams,
     intro: [
       "Coaches have enough to manage on game day. We move teams, equipment, and support staff to venues on time, with luggage bays that swallow gear bags and drivers who know stadium access routes.",
       "Single games, weekend tournaments, or a full season schedule — we build the transportation plan around your fixture list.",
@@ -84,9 +116,15 @@ export const services: Service[] = [
   {
     slug: "wedding-transportation",
     name: "Wedding & Group Celebrations",
+    note: "Guests and wedding parties",
     seoTitle: "Wedding Transportation & Wedding Shuttle Service",
     short:
       "Guest shuttles, wedding-party limos, and send-offs — timed to the minute on the big day.",
+    image: {
+      src: "/services/wedding-limousine.webp",
+      alt: "White stretch limousine outside a stone estate",
+    },
+    scene: scenery.weddingCouple,
     intro: [
       "A wedding runs on a timeline, and transportation is the thread that holds it together. We shuttle guests between hotels, ceremony, and reception, and carry the wedding party in style.",
       "Your coordinator gets a single point of contact and a schedule built around the day — first look to last dance.",
@@ -102,9 +140,16 @@ export const services: Service[] = [
   {
     slug: "city-tours",
     name: "City Tours",
+    note: "Sightseeing with a driver",
     seoTitle: "City Tours, Sightseeing & Tour Bus Rental",
     short:
       "Sightseeing charters with a driver who knows the route — hop between landmarks without hunting for parking.",
+    image: {
+      src: "/services/capitol-visitors.webp",
+      alt: "Visitors looking toward the United States Capitol",
+      position: "50% 60%",
+    },
+    scene: scenery.chicagoCloudGate,
     intro: [
       "Seeing a city with a group is better when nobody has to navigate, park, or count heads across three rideshares. Your driver handles the route while your group watches the city go by together.",
       "We plan tour charters around your list of stops — museums, landmarks, neighborhoods, restaurants — with dwell time at each and a warm bus waiting when you're ready for the next one.",
@@ -120,9 +165,15 @@ export const services: Service[] = [
   {
     slug: "long-distance-charter",
     name: "Long-Distance Charter",
+    note: "Interstate and cross-country",
     seoTitle: "Long-Distance & Interstate Charter Bus Service",
     short:
       "Interstate and cross-country trips with rested drivers, planned stops, and a coach built for the miles.",
+    image: {
+      src: "/services/coach-passengers-sunset.webp",
+      alt: "Passengers riding a coach at sunset",
+    },
+    scene: scenery.tetonHighway,
     intro: [
       "Long trips are where a real coach earns its keep: reclining seats, an on-board restroom, luggage space for everyone, and a driver whose hours are managed so the trip never depends on one person pushing through.",
       "We plan multi-day itineraries end to end — fuel and rest stops, driver lodging, overnight parking — so a 900-mile trip runs as smoothly as a crosstown shuttle.",
@@ -138,9 +189,15 @@ export const services: Service[] = [
   {
     slug: "school-trips",
     name: "School Trips",
+    note: "Field trips and campus visits",
     seoTitle: "School Bus Rental for Field Trips & Student Travel",
     short:
       "Field trips, campus visits, and activity travel with safety-first drivers and clear pricing.",
+    image: {
+      src: "/services/school-bus-row.webp",
+      alt: "Row of yellow school buses parked beside trees",
+    },
+    scene: scenery.mountRushmore,
     intro: [
       "Schools need transportation that's safe, punctual, and easy to book with an approval chain in mind. Our drivers are vetted and experienced with student groups, and our quotes are itemized for administrators.",
       "From single-day field trips to overnight academic travel, we plan routes, rest stops, and chaperone seating with the school's requirements up front.",

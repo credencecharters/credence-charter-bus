@@ -8,16 +8,16 @@
   "stateAbbr": "",
   "stateSlug": "",
   "heroImage": {
-    "src": "/fleet/motor-coach-exterior.webp",
-    "alt": "56-passenger motor coach, the largest standard size in a charter fleet",
-    "width": 1774,
-    "height": 887
+    "src": "/fleet/motor-coach-white.webp",
+    "alt": "White motor coach with dark windows, a common choice for groups over 50",
+    "width": 1000,
+    "height": 666
   },
   "extraImage": {
-    "src": "/fleet/sprinter-van-exterior.webp",
-    "alt": "Sprinter van for ten to fourteen riders, the smallest group vehicle we run",
-    "width": 1672,
-    "height": 941
+    "src": "/fleet/sprinter-van-black.webp",
+    "alt": "Black Sprinter van that seats 10 to 14 passengers",
+    "width": 1100,
+    "height": 723
   },
   "body": [
     {

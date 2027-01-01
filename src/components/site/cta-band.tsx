@@ -1,43 +1,38 @@
-import Link from "next/link"
-import { Phone } from "lucide-react"
+import Image from "next/image"
 
-import { siteConfig } from "@/config/site"
-import { Button } from "@/components/ui/button"
 import { Container } from "@/components/ui/container"
-
-const onNavyFocus =
-  "focus-visible:border-primary-foreground focus-visible:ring-primary-foreground/60"
+import { QuoteActions } from "@/components/site/quote-actions"
 
 function CtaBand({
-  title = "Ready to plan your trip?",
-  lede = "Tell us about your group and route — we'll send back a clear, all-in quote.",
+  title = "Where is your group going?",
+  lede = "Send the date, the route, and the head count. We will send back an itemized quote.",
+  children,
 }: {
   title?: string
   lede?: string
+  children?: React.ReactNode
 }) {
   return (
-    <section className="bg-primary">
-      <Container className="flex flex-col items-center gap-6 py-12 text-center sm:py-16">
-        <h2 className="text-2xl font-bold text-primary-foreground sm:text-3xl lg:text-4xl">
-          {title}
-        </h2>
-        <p className="max-w-xl text-base text-primary-foreground/85 sm:text-lg">
-          {lede}
-        </p>
-        <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:gap-4">
-          <Button asChild size="lg" variant="accent" className={onNavyFocus}>
-            <a href={`tel:${siteConfig.phone.tel}`}>
-              <Phone />
-              Call Now — {siteConfig.phone.display}
-            </a>
-          </Button>
-          <Button
-            asChild
-            size="lg"
-            className={`bg-card text-primary hover:bg-secondary ${onNavyFocus}`}
-          >
-            <Link href="/quote">Get a Free Quote</Link>
-          </Button>
+    <section className="relative overflow-hidden bg-primary-deep">
+      <div className="relative aspect-7/4 md:absolute md:inset-y-0 md:right-0 md:aspect-auto md:w-full md:max-w-[73rem]">
+        <Image
+          src="/fleet/motor-coach-wide.webp"
+          alt=""
+          fill
+          sizes="(min-width: 1314px) 1314px, 168vw"
+          className="object-cover object-right md:object-[46%_50%]"
+        />
+        <div className="absolute inset-0 bg-linear-to-t from-primary-deep to-transparent to-35% md:bg-linear-to-r md:via-primary-deep/75 md:via-35% md:to-62%" />
+      </div>
+      <Container className="relative flex items-center pt-4 pb-12 md:min-h-98 md:py-10">
+        <div className="w-full md:max-w-[17rem] lg:max-w-[23rem] xl:max-w-[29rem]">
+          <h2 className="text-[2rem] leading-[1.08] text-primary-foreground lg:text-[2.4rem] xl:text-[2.6rem]">
+            {title}
+          </h2>
+          <p className="mt-4 mb-7 text-base text-pretty text-primary-foreground sm:text-lg">
+            {lede}
+          </p>
+          <QuoteActions>{children}</QuoteActions>
         </div>
       </Container>
     </section>

@@ -12,12 +12,8 @@ function HowItWorksSection({
   return (
     <Section className={className}>
       <Container>
-        <SectionHeading
-          eyebrow="How it works"
-          title="Booked in three simple steps"
-          lede={lede}
-        />
-        <div className="mt-10">
+        <SectionHeading size="display" title="How booking works" lede={lede} />
+        <div className="mt-12">
           <BookingSteps />
         </div>
       </Container>

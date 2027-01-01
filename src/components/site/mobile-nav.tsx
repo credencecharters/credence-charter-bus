@@ -6,12 +6,19 @@ import { usePathname } from "next/navigation"
 import { Menu, Phone, X } from "lucide-react"
 
 import { siteConfig } from "@/config/site"
+import type { Menu as NavMenu } from "@/data/menus"
 import { Button } from "@/components/ui/button"
-import { NavLinks } from "@/components/site/nav-links"
+import { DrawerNav } from "@/components/site/drawer-nav"
 
 const focusableSelector = "a[href], button:not([disabled])"
 
-function MobileNav({ brand }: { brand: React.ReactNode }) {
+function MobileNav({
+  brand,
+  menus,
+}: {
+  brand: React.ReactNode
+  menus: Record<string, NavMenu>
+}) {
   const [open, setOpen] = React.useState(false)
   const pathname = usePathname()
   const [prevPathname, setPrevPathname] = React.useState(pathname)
@@ -56,7 +63,7 @@ function MobileNav({ brand }: { brand: React.ReactNode }) {
       target.focus()
     }
 
-    const desktop = window.matchMedia("(min-width: 64rem)")
+    const desktop = window.matchMedia("(min-width: 72rem)")
     function onBreakpointChange() {
       if (desktop.matches) setOpen(false)
     }
@@ -71,7 +78,7 @@ function MobileNav({ brand }: { brand: React.ReactNode }) {
   }, [open, close])
 
   return (
-    <div className="lg:hidden">
+    <div className="nav:hidden">
       <Button
         ref={triggerRef}
         variant="outline"
@@ -79,7 +86,7 @@ function MobileNav({ brand }: { brand: React.ReactNode }) {
         aria-controls="mobile-menu"
         onClick={() => setOpen(true)}
       >
-        <Menu />
+        <Menu className="max-[360px]:hidden" />
         Menu
       </Button>
       {open && (
@@ -110,22 +117,18 @@ function MobileNav({ brand }: { brand: React.ReactNode }) {
             </div>
             <nav
               aria-label="Main menu"
-              className="flex-1 overflow-y-auto px-2 py-4"
+              className="flex-1 overflow-y-auto overscroll-contain px-4 py-2"
             >
-              <NavLinks
-                className="flex flex-col gap-1"
-                linkClassName="min-h-12 text-lg"
-                orientation="vertical"
-              />
+              <DrawerNav menus={menus} onNavigate={() => setOpen(false)} />
             </nav>
             <div className="flex flex-col gap-3 border-t px-4 py-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
-              <Button asChild variant="accent" size="lg">
+              <Button asChild size="lg">
                 <a href={`tel:${siteConfig.phone.tel}`}>
                   <Phone />
                   {siteConfig.phone.display}
                 </a>
               </Button>
-              <Button asChild size="lg">
+              <Button asChild variant="outline" size="lg">
                 <Link href="/quote">Get a Free Quote</Link>
               </Button>
             </div>

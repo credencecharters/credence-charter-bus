@@ -2,57 +2,56 @@ import Link from "next/link"
 import { Phone } from "lucide-react"
 
 import { siteConfig } from "@/config/site"
+import { fleetCategories } from "@/data/fleet"
+import { touringVehicleTypes } from "@/lib/touring-request"
 import { Button } from "@/components/ui/button"
 import { Container } from "@/components/ui/container"
-import { HeroMedia } from "@/components/site/hero-media"
+import { HeroSlideshow } from "@/components/site/hero-slideshow"
+import { TripStarterForm } from "@/components/site/trip-starter-form"
 
-const trustPoints = ["All 50 states", "Licensed & insured"]
-
-const onNavyFocus =
-  "focus-visible:border-primary-foreground focus-visible:ring-primary-foreground/60"
+const vehicles = fleetCategories.map(({ slug, name }) => ({
+  value: slug,
+  label: name,
+}))
+const touringVehicles = touringVehicleTypes.map((type) => ({
+  value: type,
+  label: type,
+}))
 
 function Hero() {
+  const { headline, subheadline } = siteConfig.hero
+
   return (
-    <section className="relative isolate bg-primary">
-      <HeroMedia />
-      <Container className="relative py-16 sm:py-24 lg:py-28">
-        <p className="text-sm font-semibold tracking-[0.2em] uppercase text-accent">
-          {siteConfig.name}
-        </p>
-        <h1 className="mt-4 max-w-3xl text-3xl font-bold text-primary-foreground sm:text-4xl lg:text-5xl xl:text-6xl">
-          {siteConfig.hero.fallbackHeadline}
-        </h1>
-        <p className="mt-6 max-w-xl text-base text-primary-foreground/85 sm:text-lg">
-          {siteConfig.hero.fallbackSubheadline}
-        </p>
-        <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:gap-4">
-          <Button asChild size="lg" variant="accent" className={onNavyFocus}>
-            <Link href="/quote">Get a Free Quote</Link>
-          </Button>
-          <Button
-            asChild
-            size="lg"
-            className={`bg-card text-primary hover:bg-secondary ${onNavyFocus}`}
-          >
-            <a href={`tel:${siteConfig.phone.tel}`}>
-              <Phone />
-              Call Now — {siteConfig.phone.display}
-            </a>
-          </Button>
+    <HeroSlideshow>
+      <Container className="relative grid gap-10 pt-4 pb-12 sm:pb-14 lg:min-h-[min(50vw,100svh-7.5rem)] lg:grid-cols-[minmax(0,1fr)_23rem] lg:items-center lg:gap-14 lg:py-7">
+        <div className="flex flex-col items-start">
+          <h1 className="text-[min(2rem,10.5vw)] leading-[1.06] text-balance sm:text-[2.6rem] lg:text-[min(3.6vw,3rem)]">
+            {headline}
+          </h1>
+          <p className="mt-4 max-w-[33rem] text-base text-pretty text-primary-foreground/90 sm:text-lg lg:max-xl:text-base lg:max-nav:max-w-[22rem] nav:max-xl:max-w-[29rem]">
+            {subheadline}
+          </p>
+          <div className="mt-7 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:gap-4">
+            <Button asChild size="lg" variant="light">
+              <Link href="/quote">Get a Free Quote</Link>
+            </Button>
+            <Button asChild size="lg" variant="outline-light">
+              <a href={`tel:${siteConfig.phone.tel}`}>
+                <Phone />
+                Call Now — {siteConfig.phone.display}
+              </a>
+            </Button>
+          </div>
         </div>
-        <ul className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-base text-primary-foreground sm:text-lg">
-          {trustPoints.map((point) => (
-            <li key={point} className="flex items-center gap-2.5">
-              <span
-                aria-hidden="true"
-                className="size-2 shrink-0 rounded-full bg-accent"
-              />
-              {point}
-            </li>
-          ))}
-        </ul>
+        <div className="rounded-xl bg-card p-5 text-card-foreground sm:p-7 lg:p-6">
+          <h2 className="text-2xl">Get a free quote</h2>
+          <TripStarterForm
+            vehicles={vehicles}
+            touringVehicles={touringVehicles}
+          />
+        </div>
       </Container>
-    </section>
+    </HeroSlideshow>
   )
 }
 

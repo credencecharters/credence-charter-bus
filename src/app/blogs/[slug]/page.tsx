@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { touringQuoteLink } from "@/config/nav";
 import { siteConfig } from "@/config/site";
 import {
   allBlogPostsSorted,
@@ -19,12 +20,13 @@ import {
 import { blogId, breadcrumbJsonLd, JsonLd, organizationId } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { BulletList } from "@/components/ui/bullet-list";
+import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Container } from "@/components/ui/container";
 import { InlineText } from "@/components/ui/inline-text";
 import { Section } from "@/components/ui/section";
-import { BackLink } from "@/components/site/back-link";
 import { CtaBand } from "@/components/site/cta-band";
+import { PageHero } from "@/components/site/page-hero";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -56,7 +58,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 function BlockRenderer({ block }: { block: BlogBlock }) {
   switch (block.type) {
     case "h2":
-      return <h2 className="mt-10 text-2xl font-semibold text-primary">{block.text}</h2>;
+      return <h2 className="mt-10 text-2xl">{block.text}</h2>;
     case "ul":
       return (
         <BulletList
@@ -127,28 +129,27 @@ export default async function BlogPostPage({ params }: Props) {
           { name: post.title, path: `/blogs/${post.slug}` },
         ])}
       />
-      <Section>
-        <Container className="max-w-4xl">
-          <BackLink href="/blogs">All articles</BackLink>
-          <article className="mt-6">
-            <p className="text-sm font-semibold tracking-[0.2em] uppercase text-accent-deep">
-              {formatBlogDate(post.date)} · {readingMinutes(post.body)} min read
-            </p>
-            <h1 className="mt-3 text-3xl font-bold text-primary sm:text-4xl lg:text-5xl">
-              {post.title}
-            </h1>
-            <p className="mt-4 text-lg text-muted-foreground">
-              By the {siteConfig.name} team
-            </p>
+      <PageHero
+        overlap
+        className="max-w-4xl"
+        trail={[{ label: "Blog", href: "/blogs" }]}
+        note={`${formatBlogDate(post.date)} · ${readingMinutes(post.body)} min read`}
+        title={post.title}
+        lede={`By the ${siteConfig.name} team`}
+      />
+      <Section className="flow-root pt-0 sm:pt-0 lg:pt-0">
+        <Container className="relative -mt-14 max-w-4xl lg:-mt-16">
+          <article>
             <Image
               src={post.heroImage.src}
               alt={post.heroImage.alt}
               width={post.heroImage.width}
               height={post.heroImage.height}
-              priority
+              preload
+              fetchPriority="high"
               sizes="(min-width: 1024px) 56rem, 100vw"
               style={{ aspectRatio: framedAspect(post.heroImage, 1.4, 2) }}
-              className="mt-8 w-full rounded-xl bg-muted object-cover ring-1 ring-foreground/10"
+              className="w-full rounded-xl bg-muted object-cover ring-1 ring-foreground/10"
             />
             <div className="mt-4">
               {post.body.slice(0, breakAt).map((block, index) => (
@@ -172,8 +173,8 @@ export default async function BlogPostPage({ params }: Props) {
               ))}
             </div>
           </article>
-          <aside className="mt-12 rounded-xl bg-secondary/40 p-6">
-            <h2 className="text-xl font-semibold text-primary">
+          <aside className="mt-12 rounded-xl bg-secondary p-6">
+            <h2 className="text-xl">
               Plan this trip
             </h2>
             <ul className="mt-3 flex flex-col gap-1">
@@ -191,7 +192,7 @@ export default async function BlogPostPage({ params }: Props) {
           </aside>
           {related.length > 0 && (
             <div className="mt-12">
-              <h2 className="text-2xl font-semibold text-primary">
+              <h2 className="text-2xl">
                 Keep reading
               </h2>
               <ul className="mt-6 grid gap-6 sm:grid-cols-2">
@@ -205,7 +206,7 @@ export default async function BlogPostPage({ params }: Props) {
                         <p className="text-sm text-muted-foreground">
                           {formatBlogDate(entry.date)}
                         </p>
-                        <h3 className="mt-2 font-heading text-lg font-semibold text-primary">
+                        <h3 className="mt-2 text-lg">
                           <Link
                             href={`/blogs/${entry.slug}`}
                             className="after:absolute after:inset-0 group-hover/card:underline"
@@ -222,7 +223,18 @@ export default async function BlogPostPage({ params }: Props) {
           )}
         </Container>
       </Section>
-      <CtaBand />
+      {post.topic === "touring" ? (
+        <CtaBand
+          title="Where does your tour go?"
+          lede="Send the dates, the cities, and the number of people who need a bed. We will send back an itemized quote."
+        >
+          <Button asChild size="lg" variant="light">
+            <Link href={touringQuoteLink.href}>{touringQuoteLink.label}</Link>
+          </Button>
+        </CtaBand>
+      ) : (
+        <CtaBand />
+      )}
     </>
   );
 }

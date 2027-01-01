@@ -2,7 +2,7 @@ import { networkDescription, networkSummary } from "@/data/network"
 
 function NetworkMap() {
   return (
-    <figure className="mt-10">
+    <figure>
       <div className="rounded-xl border border-border bg-card shadow-sm">
         {/* Chrome does not pass prefers-reduced-motion into an <img>-embedded SVG,
             so the still map is swapped in by <picture>, which the page does evaluate.
@@ -35,7 +35,7 @@ function NetworkMap() {
             <li className="flex items-center gap-2.5 text-sm">
               <span
                 aria-hidden="true"
-                className="size-4 shrink-0 rounded-full border-2 border-card bg-accent ring-1 ring-accent-deep/40"
+                className="size-4 shrink-0 rounded-full border-2 border-card bg-accent-deep ring-1 ring-accent-deep/40"
               />
               <span className="font-semibold text-foreground">
                 Partner operations hub

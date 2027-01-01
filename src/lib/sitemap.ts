@@ -3,6 +3,7 @@ import { allBlogPostsSorted, blogStates } from "@/data/blogs"
 import { fleetCategories } from "@/data/fleet"
 import { cities, isIndexableCity, states } from "@/data/locations"
 import { services } from "@/data/services"
+import { touringVehicles } from "@/data/touring"
 
 export const LOCATION_URLS_PER_SITEMAP = 50000
 
@@ -12,6 +13,8 @@ export const LOCATION_URLS_PER_SITEMAP = 50000
  * would move every URL on every deploy, which is what makes Google discard lastmod.
  */
 export const CONTENT_REVISION = "2026-08-23"
+
+const TOURING_ADDED = "2026-12-31"
 
 export type SitemapEntry = { path: string; lastmod: string }
 
@@ -43,6 +46,10 @@ export function coreEntries(): SitemapEntry[] {
       "/blogs",
       ...blogStates().map((state) => `/blogs/state/${state.slug}`),
     ].map(revised),
+    ...[
+      "/touring",
+      ...touringVehicles.map((vehicle) => `/touring/${vehicle.slug}`),
+    ].map((path) => ({ path, lastmod: TOURING_ADDED })),
     ...allBlogPostsSorted().map((post) => ({
       path: `/blogs/${post.slug}`,
       lastmod: post.updated ?? post.date,

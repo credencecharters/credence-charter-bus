@@ -10,7 +10,11 @@ import { Button } from "@/components/ui/button"
 import { Field } from "@/components/ui/field"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
-import { FormErrorBanner, FormSuccessCard } from "@/components/site/form-status"
+import {
+  FormErrorBanner,
+  FormSuccessCard,
+  formCardClass,
+} from "@/components/site/form-status"
 import { HoneypotField } from "@/components/site/honeypot-field"
 
 const emptyInquiry: AffiliateInquiry = {
@@ -61,7 +65,12 @@ function AffiliateForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate aria-busy={status === "submitting"}>
+    <form
+      onSubmit={handleSubmit}
+      noValidate
+      aria-busy={status === "submitting"}
+      className={formCardClass}
+    >
       <HoneypotField
         id="affiliate-website"
         value={website}

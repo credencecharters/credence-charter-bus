@@ -1,12 +1,14 @@
 import { blogPage, blogPageCount } from "@/data/blogs";
+import { scenery } from "@/data/scenery";
 import { blogJsonLd, breadcrumbJsonLd, itemListJsonLd, JsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
-import { Section, SectionHeading } from "@/components/ui/section";
+import { Section } from "@/components/ui/section";
 import { BlogCardGrid } from "@/components/site/blog-card-grid";
 import { BlogPagination } from "@/components/site/blog-pagination";
 import { BlogStateFilter } from "@/components/site/blog-state-filter";
 import { CtaBand } from "@/components/site/cta-band";
+import { PageHero } from "@/components/site/page-hero";
 
 const title = "Charter Bus Travel Blog — Group Trip Guides";
 const description =
@@ -31,14 +33,13 @@ export default function BlogsPage() {
           { name: "Blog", path: "/blogs" },
         ])}
       />
+      <PageHero
+        title="Planning help, straight answers"
+        lede="Destination guides and booking advice written by the people who plan these trips every day — no filler, no jargon, just what works."
+        image={scenery.archesWindow}
+      />
       <Section>
         <Container>
-          <SectionHeading
-            as="h1"
-            eyebrow="Blog"
-            title="Planning help, straight answers"
-            lede="Destination guides and booking advice written by the people who plan these trips every day — no filler, no jargon, just what works."
-          />
           <BlogStateFilter />
           <BlogCardGrid posts={posts} />
           <BlogPagination page={1} totalPages={blogPageCount()} />
@@ -46,7 +47,7 @@ export default function BlogsPage() {
       </Section>
       <CtaBand
         title="Done reading, ready to plan?"
-        lede="Send your trip details and get an itemized, all-in quote — usually the same day."
+        lede="Send your trip details and get an itemized quote, usually the same day."
       />
     </>
   );

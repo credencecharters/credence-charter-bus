@@ -1,38 +1,23 @@
 import Image from "next/image"
 
-import { cn } from "@/lib/utils"
+import { siteConfig } from "@/config/site"
+
+const logoSrc = {
+  dark: "/brand/credence-logo.svg",
+  light: "/brand/credence-logo-light.svg",
+}
 
 function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
   return (
-    <span className="flex items-center gap-2 sm:gap-2.5">
-      <Image
-        src="/brand/credence-mark.svg"
-        alt=""
-        width={994}
-        height={608}
-        priority
-        unoptimized
-        className="h-9 w-auto max-[360px]:hidden sm:h-10"
-      />
-      <span className="flex flex-col">
-        <span
-          className={cn(
-            "font-heading text-2xl leading-none font-bold",
-            tone === "dark" ? "text-primary" : "text-background"
-          )}
-        >
-          Credence
-        </span>
-        <span
-          className={cn(
-            "text-[0.65rem] leading-normal font-semibold tracking-[0.32em] uppercase",
-            tone === "dark" ? "text-accent-deep" : "text-accent"
-          )}
-        >
-          Charter Bus
-        </span>
-      </span>
-    </span>
+    <Image
+      src={logoSrc[tone]}
+      alt={siteConfig.name}
+      width={367}
+      height={100}
+      unoptimized
+      loading={tone === "dark" ? "eager" : "lazy"}
+      className="h-auto w-36 max-[360px]:w-32 sm:w-44 nav:w-38 xl:w-46"
+    />
   )
 }
 

@@ -4,68 +4,40 @@ import { cn } from "@/lib/utils"
 
 function Section({ className, ...props }: React.ComponentProps<"section">) {
   return (
-    <section className={cn("py-10 sm:py-14 lg:py-20", className)} {...props} />
-  )
-}
-
-function RouteLine({ className }: { className?: string }) {
-  return (
-    <span
-      aria-hidden="true"
-      className={cn("mt-5 flex items-center gap-1.5", className)}
-    >
-      <span className="size-2 rounded-full bg-accent" />
-      <span className="h-0.5 w-14 rounded-full bg-accent/70" />
-      <span className="size-2 rounded-full border-2 border-accent" />
-    </span>
+    <section className={cn("py-12 sm:py-14 lg:py-20", className)} {...props} />
   )
 }
 
 function SectionHeading({
-  as: Heading = "h2",
-  eyebrow,
+  size = "default",
   title,
   lede,
-  align = "start",
   className,
 }: {
-  as?: "h1" | "h2"
-  eyebrow?: string
+  size?: "default" | "display"
   title: string
   lede?: string
-  align?: "start" | "center"
   className?: string
 }) {
   return (
-    <div
-      className={cn(
-        "max-w-2xl",
-        align === "center" && "mx-auto text-center",
-        className
-      )}
-    >
-      {eyebrow ? (
-        <p className="text-sm font-semibold tracking-[0.2em] uppercase text-accent-deep">
-          {eyebrow}
-        </p>
-      ) : null}
-      <Heading
+    <div className={cn("max-w-3xl", className)}>
+      <h2
         className={cn(
-          "font-bold text-primary",
-          eyebrow && "mt-3",
-          Heading === "h1"
-            ? "text-3xl sm:text-4xl lg:text-5xl"
-            : "text-2xl sm:text-3xl lg:text-4xl"
+          size === "display"
+            ? "text-[2rem] sm:text-[2.6rem] lg:text-[3rem]"
+            : "text-[1.75rem] sm:text-3xl lg:text-[2.4rem]",
+          "leading-[1.08]"
         )}
       >
         {title}
-      </Heading>
-      <RouteLine className={align === "center" ? "justify-center" : undefined} />
+      </h2>
       {lede ? (
-        <p className="mt-5 text-base text-muted-foreground sm:text-lg">{lede}</p>
+        <p className="mt-4 max-w-2xl text-base text-pretty text-muted-foreground sm:text-lg">
+          {lede}
+        </p>
       ) : null}
     </div>
   )
 }
 
-export { Section, SectionHeading, RouteLine }
+export { Section, SectionHeading }

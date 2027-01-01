@@ -3,10 +3,10 @@ import type { Metadata } from "next"
 import { siteConfig } from "@/config/site"
 
 const defaultOgImage = {
-  url: "/fleet/charter-bus-exterior.webp",
-  width: 1602,
-  height: 982,
-  alt: "Credence charter bus ready for boarding",
+  url: "/hero/share.jpg",
+  width: 1200,
+  height: 630,
+  alt: "White motor coach on a curved mountain bridge above fall trees",
 }
 
 export function pageMetadata({

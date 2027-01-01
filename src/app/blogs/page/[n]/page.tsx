@@ -4,11 +4,12 @@ import { notFound } from "next/navigation";
 import { blogPage, blogPageCount } from "@/data/blogs";
 import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
-import { Section, SectionHeading } from "@/components/ui/section";
+import { Section } from "@/components/ui/section";
 import { BlogCardGrid } from "@/components/site/blog-card-grid";
 import { BlogPagination } from "@/components/site/blog-pagination";
 import { BlogStateFilter } from "@/components/site/blog-state-filter";
 import { CtaBand } from "@/components/site/cta-band";
+import { PageHero } from "@/components/site/page-hero";
 
 type Props = {
   params: Promise<{ n: string }>;
@@ -49,14 +50,14 @@ export default async function BlogsPaginatedPage({ params }: Props) {
 
   return (
     <>
+      <PageHero
+        trail={[{ label: "Blog", href: "/blogs" }]}
+        note={`Page ${page} of ${totalPages}`}
+        title="More group travel guides"
+        lede="Every guide pairs a destination with the vehicles and services that suit the trip."
+      />
       <Section>
         <Container>
-          <SectionHeading
-            as="h1"
-            eyebrow={`Blog · page ${page} of ${totalPages}`}
-            title="More group travel guides"
-            lede="Every guide pairs a destination with the vehicles and services that suit the trip."
-          />
           <BlogStateFilter />
           <BlogCardGrid posts={blogPage(page)} />
           <BlogPagination page={page} totalPages={totalPages} />
@@ -64,7 +65,7 @@ export default async function BlogsPaginatedPage({ params }: Props) {
       </Section>
       <CtaBand
         title="Done reading, ready to plan?"
-        lede="Send your trip details and get an itemized, all-in quote — usually the same day."
+        lede="Send your trip details and get an itemized quote, usually the same day."
       />
     </>
   );

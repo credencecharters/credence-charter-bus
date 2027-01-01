@@ -38,6 +38,11 @@ export function useFormSubmission<T extends FormValues>({
 
   const patch = (values: Partial<T>) => {
     setData((current) => ({ ...current, ...values }))
+    setErrors((current) => {
+      const remaining = { ...current }
+      for (const key in values) delete remaining[key]
+      return remaining
+    })
     setStatus((current) => (current === "success" ? "idle" : current))
   }
 

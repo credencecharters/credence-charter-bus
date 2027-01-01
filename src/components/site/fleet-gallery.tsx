@@ -8,14 +8,16 @@ import type { FleetImage } from "@/data/fleet"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
-const frameClass = "aspect-2/1 w-full object-cover"
+const frameClass = "aspect-3/2 object-cover"
 
 function FleetGallery({
   images,
   label,
+  sizes = "(min-width: 1200px) 1200px, 100vw",
 }: {
   images: FleetImage[]
   label: string
+  sizes?: string
 }) {
   const trackRef = React.useRef<HTMLDivElement>(null)
   const [index, setIndex] = React.useState(0)
@@ -51,10 +53,10 @@ function FleetGallery({
         src={images[0].src}
         alt={images[0].alt}
         width={1600}
-        height={800}
-        priority
-        sizes="(min-width: 1200px) 1200px, 100vw"
-        className={cn(frameClass, "rounded-xl ring-1 ring-foreground/10")}
+        height={1067}
+        sizes={sizes}
+        style={{ objectPosition: images[0].position }}
+        className={cn(frameClass, "w-full rounded-xl ring-1 ring-foreground/10")}
       />
     )
   }
@@ -72,16 +74,16 @@ function FleetGallery({
           onScroll={handleScroll}
           className="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain rounded-xl ring-1 ring-foreground/10 scrollbar-none [&::-webkit-scrollbar]:hidden"
         >
-          {images.map((image, position) => (
+          {images.map((image) => (
             <Image
               key={image.src}
               src={image.src}
               alt={image.alt}
               width={1600}
-              height={800}
-              priority={position === 0}
-              sizes="(min-width: 1200px) 1200px, 100vw"
-              className={cn(frameClass, "shrink-0 snap-center")}
+              height={1067}
+              sizes={sizes}
+              style={{ objectPosition: image.position }}
+              className={cn(frameClass, "w-full shrink-0 snap-center")}
             />
           ))}
         </div>
@@ -133,9 +135,10 @@ function FleetGallery({
                 src={image.src}
                 alt=""
                 width={320}
-                height={160}
+                height={213}
                 sizes="160px"
-                className="aspect-2/1 w-20 object-cover sm:w-28"
+                style={{ objectPosition: image.position }}
+                className={cn(frameClass, "w-20 sm:w-28")}
               />
             </button>
           </li>

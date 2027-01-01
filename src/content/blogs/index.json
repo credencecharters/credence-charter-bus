@@ -1,5 +1,157 @@
 [
   {
+    "slug": "band-equipment-trailer-rental",
+    "title": "Band Trailer Rental: What Fits in a 6 × 12 or a 7 × 14",
+    "seoTitle": "Band Trailer Rental: Enclosed Trailers for Tour Bus Gear",
+    "excerpt": "Band trailer rental made simple: what fits in a 6 × 12 or 7 × 14 enclosed trailer, how to load it, and what to check before a tour bus or RV tows one.",
+    "date": "2027-01-01",
+    "topic": "touring",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/touring/trailer-enclosed.webp",
+      "alt": "Black enclosed cargo trailer with a side door and two axles on a gravel lot",
+      "width": 1800,
+      "height": 1200
+    },
+    "source": "original"
+  },
+  {
+    "slug": "entertainer-coach-vs-star-coach",
+    "title": "Entertainer Coach or Star Coach: Which One Fits Your Tour?",
+    "seoTitle": "Entertainer Coach vs. Star Coach: Tour Bus Comparison",
+    "excerpt": "Entertainer coach or star coach? Compare beds, privacy, cost, and layout for bands, headline artists, film sets, and VIP or campaign tour bus rentals.",
+    "date": "2027-01-01",
+    "topic": "touring",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/touring/star-silver.webp",
+      "alt": "Silver star coach parked in front of tall green trees",
+      "width": 1800,
+      "height": 1202
+    },
+    "source": "original"
+  },
+  {
+    "slug": "festival-and-concert-transportation",
+    "title": "Festival and Concert Transportation for Artists, Crews, and Fans",
+    "seoTitle": "Festival Transportation: Tour Bus & Concert Shuttle Guide",
+    "excerpt": "Festival transportation for everyone involved: tour bus rental for artists, vans for the airport run, crew buses, and concert shuttles that move the crowd.",
+    "date": "2027-01-01",
+    "topic": "touring",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/services/concert-crowd.webp",
+      "alt": "Concert crowd with raised hands in front of a lighted stage",
+      "width": 1800,
+      "height": 1350
+    },
+    "source": "original"
+  },
+  {
+    "slug": "how-to-rent-a-tour-bus-for-a-band",
+    "title": "How to Rent a Tour Bus for Your Band",
+    "seoTitle": "Tour Bus Rental for Bands: How to Book, Step by Step",
+    "excerpt": "How to rent a tour bus for a band: count the bunks, write the route, list the gear, compare quotes, and get the crew ready for the first overnight drive.",
+    "date": "2027-01-01",
+    "topic": "touring",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/scenery/band-on-stage.webp",
+      "alt": "Three musicians playing on a smoky stage under blue and orange lights",
+      "width": 1800,
+      "height": 1140
+    },
+    "source": "original"
+  },
+  {
+    "slug": "sleeper-bus-rental-guide",
+    "title": "What Is a Sleeper Bus? A Look Inside a Coach With Beds",
+    "seoTitle": "Sleeper Bus Rental Guide: Bunks, Showers & Layouts",
+    "excerpt": "A plain guide to sleeper bus rental: how many people a coach with bunk beds sleeps, what the lounge, galley, and shower are like, and who rents one.",
+    "date": "2027-01-01",
+    "topic": "touring",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/touring/entertainer-front-lounge.webp",
+      "alt": "Front lounge of a sleeper bus with black leather sofas and a table",
+      "width": 1200,
+      "height": 800
+    },
+    "source": "original"
+  },
+  {
+    "slug": "tour-bus-rental-cost",
+    "title": "How Much Does It Cost to Rent a Tour Bus?",
+    "seoTitle": "Tour Bus Rental Cost: Sleeper Coach Prices Explained",
+    "excerpt": "What it costs to rent a tour bus: day rates, driver pay, mileage, fuel, and trailers, plus the questions that make two sleeper coach quotes comparable.",
+    "date": "2027-01-01",
+    "topic": "touring",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/touring/entertainer-blue.webp",
+      "alt": "Blue and silver entertainer coach parked on an open lot",
+      "width": 1800,
+      "height": 1200
+    },
+    "source": "original"
+  },
+  {
+    "slug": "tour-bus-vs-rv-vs-sprinter-van",
+    "title": "Tour Bus, RV, or Sprinter Van: What Should Your Band Rent?",
+    "seoTitle": "Tour Bus vs. RV vs. Sprinter Van for Touring Bands",
+    "excerpt": "Should your band rent a tour bus, an RV, or a sprinter van with a trailer? Compare beds, cost, overnight drives, gear, and parking by group size.",
+    "date": "2027-01-01",
+    "topic": "touring",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/touring/rv-red-rocks.webp",
+      "alt": "White motorhome driving toward red rock cliffs on a desert road",
+      "width": 1800,
+      "height": 706
+    },
+    "source": "original"
+  },
+  {
+    "slug": "tour-routing-overnight-drives",
+    "title": "Tour Routing: How to Plan Shows Around Overnight Drives",
+    "seoTitle": "Tour Routing Guide: Planning Overnight Tour Bus Drives",
+    "excerpt": "A practical tour routing guide: how far a tour bus can drive overnight, driver rest rules, bus call, parking, and a sample run with real distances.",
+    "date": "2027-01-01",
+    "topic": "touring",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/scenery/nashville-sunset.webp",
+      "alt": "Downtown Nashville skyline above the Cumberland River at sunset",
+      "width": 1800,
+      "height": 1350
+    },
+    "source": "original"
+  },
+  {
     "slug": "church-group-transportation-guide",
     "title": "Church Group Transportation: A Planning Guide",
     "seoTitle": "Church Bus Rental & Church Group Transportation Guide",
@@ -46,10 +198,10 @@
     "stateSlug": "",
     "stateRegion": "",
     "heroImage": {
-      "src": "/fleet/motor-coach-exterior.webp",
-      "alt": "56-passenger motor coach, the largest standard size in a charter fleet",
-      "width": 1774,
-      "height": 887
+      "src": "/fleet/motor-coach-white.webp",
+      "alt": "White motor coach with dark windows, a common choice for groups over 50",
+      "width": 1000,
+      "height": 666
     },
     "source": "original"
   },
@@ -64,10 +216,10 @@
     "stateSlug": "",
     "stateRegion": "",
     "heroImage": {
-      "src": "/blogs/how-to-rent-a-charter-bus.webp",
-      "alt": "A charter bus crossing the Linn Cove Viaduct on North Carolina's Blue Ridge Parkway in autumn",
-      "width": 1551,
-      "height": 1014
+      "src": "/hero/going-to-the-sun-road.webp",
+      "alt": "Two-lane road between a rock wall and a mountain valley",
+      "width": 2400,
+      "height": 1600
     },
     "source": "original"
   },
@@ -82,10 +234,10 @@
     "stateSlug": "",
     "stateRegion": "",
     "heroImage": {
-      "src": "/blogs/how-much-does-it-cost-to-rent-a-charter-bus.webp",
-      "alt": "A charter bus descending a misty mountain pass road through switchback turns",
-      "width": 1551,
-      "height": 1014
+      "src": "/hero/bixby-bridge.webp",
+      "alt": "Arched highway bridge above the California coast",
+      "width": 2400,
+      "height": 1472
     },
     "source": "original"
   },
@@ -190,10 +342,10 @@
     "stateSlug": "",
     "stateRegion": "",
     "heroImage": {
-      "src": "/fleet/mini-bus-exterior.webp",
-      "alt": "A mini bus parked alongside a full-size charter bus, showing the difference in length and door height",
-      "width": 1622,
-      "height": 970
+      "src": "/fleet/mini-bus-black.webp",
+      "alt": "Black mini bus with its door open on a city street",
+      "width": 1018,
+      "height": 651
     },
     "source": "original"
   },

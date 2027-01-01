@@ -1,17 +1,24 @@
 import type { Metadata } from "next";
-import { Bitter, Source_Sans_3 } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
 import { siteConfig } from "@/config/site";
 import { JsonLd, organizationJsonLd, websiteJsonLd } from "@/lib/jsonld";
 import { CallBar } from "@/components/site/call-bar";
+import { ContactBar } from "@/components/site/contact-bar";
 import { Footer } from "@/components/site/footer";
 import { Header } from "@/components/site/header";
 
-const bitter = Bitter({ subsets: ["latin"], variable: "--font-bitter" });
-const sourceSans = Source_Sans_3({
-  subsets: ["latin"],
-  variable: "--font-source-sans",
+/** Trimmed to the weights and letters in use, a third of the Google files. */
+const archivo = localFont({
+  src: "../fonts/archivo.woff2",
+  weight: "600 700",
+  variable: "--font-archivo",
+});
+const dmSans = localFont({
+  src: "../fonts/dm-sans.woff2",
+  weight: "400 700",
+  variable: "--font-dm-sans",
 });
 
 export const metadata: Metadata = {
@@ -30,7 +37,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${bitter.variable} ${sourceSans.variable}`}>
+    <html lang="en" className={`${archivo.variable} ${dmSans.variable}`}>
       <body className="flex min-h-svh flex-col pb-24 antialiased md:pb-0">
         <JsonLd data={organizationJsonLd} />
         <JsonLd data={websiteJsonLd} />
@@ -40,6 +47,7 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
+        <ContactBar />
         <Header />
         <main id="main" className="flex-1">
           {children}

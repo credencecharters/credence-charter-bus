@@ -1,19 +1,48 @@
 import Image from "next/image";
 
 import { siteConfig } from "@/config/site";
+import { scenery } from "@/data/scenery";
 import { breadcrumbJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
+import { PageHero } from "@/components/site/page-hero";
+import { PhotoCard } from "@/components/site/photo-card";
+import { QuoteActions } from "@/components/site/quote-actions";
 import { StatsBand } from "@/components/site/stats-band";
+
+const description =
+  "Credence Charter Bus arranges group transportation in all 50 states: charter buses and touring coaches, licensed drivers, and itemized quotes.";
 
 export const metadata = pageMetadata({
   title: "About Us",
-  description:
-    "Credence Charter Bus arranges group transportation in all 50 states — licensed drivers, well-maintained vehicles, and quotes without surprises.",
+  description,
   path: "/about",
 });
+
+const offers = [
+  {
+    href: "/fleet",
+    title: "Charter buses",
+    summary:
+      "Motor coaches, mini buses, vans, and cars with a professional driver, for weddings, company events, school trips, and airport transfers.",
+    image: {
+      src: "/fleet/motor-coach-white.webp",
+      alt: "White motor coach with dark windows, seen from the front",
+    },
+  },
+  {
+    href: "/touring",
+    title: "Touring coaches",
+    summary:
+      "Sleeper coaches and RVs for artists, bands, and crews who live on the road between shows, plus trailers for the gear.",
+    image: {
+      src: "/touring/entertainer-blue.webp",
+      alt: "Blue and silver entertainer coach seen from the front corner",
+    },
+  },
+];
 
 const values = [
   {
@@ -22,7 +51,7 @@ const values = [
   },
   {
     title: "Straight answers",
-    body: "Our quotes are itemized and all-in. If fuel, tolls, or driver lodging apply, they're on the page before you sign — never on the invoice after.",
+    body: "Our quotes are itemized. If fuel, tolls, or driver lodging apply, you see them before you sign.",
   },
   {
     title: "Reachable, start to finish",
@@ -37,8 +66,7 @@ export default function AboutPage() {
         data={webPageJsonLd({
           type: "AboutPage",
           name: "About Us",
-          description:
-            "Credence Charter Bus arranges group transportation in all 50 states — licensed drivers, well-maintained vehicles, and quotes without surprises.",
+          description,
           path: "/about",
           breadcrumbPath: "/about",
         })}
@@ -49,52 +77,63 @@ export default function AboutPage() {
           { name: "About", path: "/about" },
         ])}
       />
+      <PageHero
+        title="Dependable charter buses and touring"
+        lede="Buses, mini buses, and vans for group travel, and sleeper coaches for bands and crews, in all 50 states."
+        image={scenery.silverCoach}
+      >
+        <QuoteActions />
+      </PageHero>
       <Section>
         <Container>
-          <SectionHeading
-            as="h1"
-            eyebrow="About us"
-            title="Group travel, done the dependable way"
-            lede={`${siteConfig.name} arranges charter buses, mini buses, and vans for groups across all 50 states.`}
-          />
-          <div className="mt-10 grid items-center gap-10 lg:grid-cols-2">
-            <div className="flex flex-col gap-4 text-lg">
-              <p>
-                Booking a bus shouldn&apos;t feel like a gamble. Too many groups
-                have stories about vague quotes, unreachable dispatchers, or a
-                vehicle that didn&apos;t match the photos. We built {siteConfig.name}{" "}
-                to be the company those stories aren&apos;t about.
-              </p>
-              <p>
-                Our network pairs well-maintained vehicles with professional,
-                courteous drivers in cities across the country. Whether
-                it&apos;s a church retreat, a corporate shuttle that runs every
-                quarter, or a wedding weekend with three venues, the same
-                promise applies: a clear quote up front, a clean vehicle on
-                time, and a human being on the phone whenever you need one.
-              </p>
-            </div>
-            <Image
-              src="/fleet/motor-coach-exterior.webp"
-              alt="Motorcoach from the Credence network on the road"
-              width={1774}
-              height={887}
-              sizes="(min-width: 1024px) 50vw, 100vw"
-              className="aspect-2/1 w-full rounded-xl object-cover ring-1 ring-foreground/10"
-            />
+          <SectionHeading title="Two ways to travel with us" />
+          <div className="mt-10 grid gap-x-7 gap-y-10 md:grid-cols-2">
+            {offers.map((offer) => (
+              <PhotoCard
+                key={offer.href}
+                sizes="(min-width: 768px) 50vw, 100vw"
+                {...offer}
+              />
+            ))}
           </div>
+        </Container>
+      </Section>
+      <Section className="bg-secondary">
+        <Container className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+          <div className="flex flex-col gap-4 text-lg">
+            <p>
+              Booking a bus shouldn&apos;t feel like a gamble. Too many groups
+              have stories about vague quotes, unreachable dispatchers, or a
+              vehicle that didn&apos;t match the photos. We built {siteConfig.name}{" "}
+              to be the company those stories aren&apos;t about.
+            </p>
+            <p>
+              Our network pairs well-maintained vehicles with professional,
+              courteous drivers in cities across the country. Whether
+              it&apos;s a church retreat, a corporate shuttle that runs every
+              quarter, a wedding weekend with three venues, or a band on tour,
+              the same promise applies: a clear quote up front, a clean vehicle on
+              time, and a human being on the phone whenever you need one.
+            </p>
+          </div>
+          <Image
+            src="/services/coach-passengers.webp"
+            alt="Passengers in blue and tan leather seats on a coach"
+            width={1800}
+            height={1200}
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            className="aspect-3/2 w-full rounded-xl object-cover ring-1 ring-foreground/10"
+          />
         </Container>
       </Section>
       <StatsBand />
       <Section>
         <Container>
-          <SectionHeading eyebrow="What we stand by" title="Three promises on every trip" />
+          <SectionHeading title="Three promises on every trip" />
           <div className="mt-10 grid gap-10 lg:grid-cols-3">
             {values.map((value) => (
-              <div key={value.title}>
-                <h3 className="text-xl font-semibold text-primary">
-                  {value.title}
-                </h3>
+              <div key={value.title} className="border-t-2 border-primary pt-6">
+                <h3 className="text-xl lg:text-2xl">{value.title}</h3>
                 <p className="mt-3 text-muted-foreground">{value.body}</p>
               </div>
             ))}

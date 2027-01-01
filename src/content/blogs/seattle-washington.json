@@ -121,7 +121,7 @@
     },
     {
       "type": "p",
-      "text": "Send your dates, headcount, hotel and stops. We run pickups across [Seattle](/locations/washington/seattle), [Tacoma](/locations/washington/tacoma) and [Everett](/locations/washington/everett), and [request an all-in quote](/quote) will usually get you an itemized price back the same day."
+      "text": "Send your dates, headcount, hotel and stops. We run pickups across [Seattle](/locations/washington/seattle), [Tacoma](/locations/washington/tacoma) and [Everett](/locations/washington/everett), and if you [request an itemized quote](/quote), you will usually have it back the same day."
     }
   ],
   "planningLinks": [
@@ -146,7 +146,7 @@
       "href": "/locations/washington/pacific"
     },
     {
-      "label": "Get an all-in quote for this trip",
+      "label": "Get an itemized quote for this trip",
       "href": "/quote"
     }
   ],

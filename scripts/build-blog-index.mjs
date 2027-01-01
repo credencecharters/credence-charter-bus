@@ -21,6 +21,7 @@ export function buildBlogIndex() {
       seoTitle: post.seoTitle ?? post.title,
       excerpt: post.excerpt,
       date: post.date,
+      topic: post.topic,
       state: post.state,
       stateAbbr: post.stateAbbr,
       stateSlug: post.stateSlug,

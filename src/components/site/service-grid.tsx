@@ -1,11 +1,19 @@
 import type { Service } from "@/data/services"
-import { ServiceCard } from "@/components/site/service-card"
+import { PhotoCard } from "@/components/site/photo-card"
 
 function ServiceGrid({ services }: { services: Service[] }) {
   return (
-    <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="grid gap-x-7 gap-y-12 md:grid-cols-2">
       {services.map((service) => (
-        <ServiceCard key={service.slug} service={service} />
+        <PhotoCard
+          key={service.slug}
+          as="h2"
+          href={`/services/${service.slug}`}
+          image={service.image}
+          title={service.name}
+          summary={service.short}
+          sizes="(min-width: 768px) 50vw, 100vw"
+        />
       ))}
     </div>
   )
