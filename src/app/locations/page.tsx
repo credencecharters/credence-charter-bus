@@ -10,7 +10,6 @@ import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { CtaBand } from "@/components/site/cta-band";
 import { NetworkHubs } from "@/components/site/network-hubs";
-import { NetworkMap } from "@/components/site/network-map";
 import { NetworkSummary } from "@/components/site/network-summary";
 import { PageHero } from "@/components/site/page-hero";
 import { QuoteActions } from "@/components/site/quote-actions";
@@ -60,7 +59,6 @@ export default function LocationsPage() {
       </PageHero>
       <Section>
         <Container>
-          <NetworkMap />
           <NetworkSummary />
         </Container>
       </Section>

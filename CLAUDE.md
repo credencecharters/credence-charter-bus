@@ -306,6 +306,8 @@ Full audit at `SCHEMA-JSONLD-AUDIT.md` (findings, impact, prioritization) — ev
 
 ## Operations network map (`/locations`)
 
+**The map was removed from the page on 1 Jan 2027 (user request).** The user also gave new numbers: 12 company-owned and 105 partner hubs, 117 in total. They are set in `src/data/network/index.ts`; `network-map.json` and the roster below still hold the old 124. The user rejected every other change to this page (a new number box, a state list at the top, city photo tiles, region photos), so change only what is asked here.
+
 Marketing visualisation of the existing 16,397-city directory, shown as the owner's fixed roster of 124 hubs. It does **not** replace the location pages — every hub links to its real city page, and the full state/city browser still sits below it.
 
 ### Why the map is an `<img>`, not inline SVG

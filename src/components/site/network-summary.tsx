@@ -9,7 +9,7 @@ const stats = [
 
 function NetworkSummary() {
   return (
-    <dl className="mt-12 grid grid-cols-2 gap-x-6 gap-y-8 rounded-xl border border-border bg-card px-6 py-8 text-center shadow-sm md:grid-cols-4">
+    <dl className="grid grid-cols-2 gap-x-6 gap-y-8 rounded-xl border border-border bg-card px-6 py-8 text-center shadow-sm md:grid-cols-4">
       {stats.map((stat) => (
         <div key={stat.label}>
           <dt className="sr-only">{stat.label}</dt>

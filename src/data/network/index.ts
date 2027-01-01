@@ -15,8 +15,12 @@ export type NetworkHub = {
 }
 
 export const networkHubs = networkMap.hubs as NetworkHub[]
-export const networkSummary = networkMap.summary
-export const networkDescription = networkMap.description
+export const networkSummary = {
+  ...networkMap.summary,
+  company: 12,
+  partner: 105,
+  hubs: 117,
+}
 
 export function hubsByRegion() {
   const regions = ["Northeast", "Midwest", "South", "West"] as const
