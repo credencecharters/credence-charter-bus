@@ -69,7 +69,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - Stats: 250K+ passengers, 10K+ trips, 7.5M+ miles (owner's revision, 26 Aug 2026). **Hidden site-wide since 31 Dec 2026** through `stats.visible: false` in `src/config/site.ts` (`StatsBand` then renders nothing on the home and About pages); the user will say when to show them again. Do not write the numbers into any copy meanwhile.
 
 ## Client directives (from owner's notes, 31 Jul 2026) — treat as binding
-- **No USDOT/SAFER/DOT-number references anywhere (7 Aug 2026).** The owner does not want the site telling customers to verify operators via federal registries ("we don't provide this"). Removed from `how-to-rent-a-charter-bus` (verification paragraph rewritten around practical questions), `planning-a-school-trip-by-charter-bus` (USDOT dropped, insurance/CDL kept), and the affiliates page ("Valid DOT number"/"Valid MC number" requirement rows deleted). Do not re-add operator-verification copy.
+- **No USDOT/SAFER/DOT-number references anywhere (7 Aug 2026).** The owner does not want the site telling customers to verify operators via federal registries ("we don't provide this"). Removed from `how-to-rent-a-charter-bus` (verification paragraph rewritten around practical questions), `planning-a-school-trip-by-charter-bus` (USDOT dropped, insurance/CDL kept), and the affiliates page ("Valid DOT number"/"Valid MC number" requirement rows deleted). Do not re-add operator-verification copy. **Exception (2 Jan 2027, user): blog posts may explain how to look up a USDOT number on the FMCSA website, as the city guides do. Nowhere else on the site.**
 - **No social media links anywhere.** `siteConfig.social` was REMOVED; JSON-LD has no `sameAs`. Do not re-add.
 - **Reviews are live again.** The July 2026 "no reviews" note was reversed when the owner's reviews were added on 26 Aug 2026 (`src/data/reviews.ts`, `/reviews`, home section). The owner confirmed on 18 Dec 2026 that they are real. Never write or edit a review.
 - **Neutral palette only — no orange, green, yellow.** The Coast Road redesign (29 Dec 2026) drops bronze and cream for royal navy, pale blue and white; it stays inside this rule. The user picked the blue `#0B2C74` on 31 Dec 2026, replacing the teal the layout was first built in. The same client owns Liberty Charter Bus, so Credence must never pick up its burgundy/ivory/gold palette or torch mark. The fonts are the exception: on 31 Dec 2026 the user asked for the same fonts as Liberty.
@@ -215,6 +215,16 @@ Nine blog posts on topics the user supplied, one search intent each: `bank-outin
 - Each service in `src/data/services.ts` has `trips` (four titled paragraphs) and `guideSlugs` (posts shown as cards). The pages had about 200 words before. Keep the number of guides at three or six, so the row is full.
 - The keyword list from the client ("SEO (1).docx", 228 phrases) is covered where it reads naturally. Do not paste in the rest. "Near me" phrases match by the searcher's location, not by page text.
 - Every photo has alt text, the closing banner and gallery thumbnails included (user request). Most migrated blog pictures still only repeat the post title.
+
+## City guides (2 Jan 2027)
+25 blog posts, one per large city, written to the user's brief: `charter-bus-rental-<city>` in `src/content/blogs/`. They carry `"topic": "city"`, which keeps them out of the home page list and switches `check-blogs.mjs` to its city rules (`cityIssues`): 1,000 to 1,800 words, 8 to 10 FAQs, a vehicle table and a route table, two quote blocks.
+- **No prices of any kind**, parking and permit fees included. No phone number typed into a post: the `quote` block takes it from `siteConfig`.
+- They say that Credence arranges the trip and that a local partner company operates it. Never add an office, an owned fleet, a guarantee or a policy. An unknown policy is "confirmed with the quote".
+- Minibuses are "about 15 to 39, depending on the operator" here, from the user's brief. The fleet page says 20 to 32.
+- Three block types exist for them: `table`, `faq` (also gives the FAQ structured data) and `quote`. The FAQ text must stay free of links.
+- `assets/city-guide-sources/` holds the sources of every guide. `[CHECK]` there marks what no official source confirmed. Add a source when adding a fact.
+- **They expire.** Every guide has a list of 2027 events, and many quote airport, stadium and city bus rules. Check all 25 in December 2027. New York also quotes the city's holiday bus rules of 2026, which change every November.
+- Each guide and its `/locations` city page target the same phrase. The guide links to the city page. If Google swaps the two in the results, change the title of one of them.
 
 ## Assets
 - `assets/photos/` holds the source photos, `assets/photo-sources.md` and `assets/blog-image-sources.md` where each one came from. Add a line when adding a photo.

@@ -1,9 +1,14 @@
 import blogIndex from "@/content/blogs/index.json"
 
+export type BlogFaq = { question: string; answer: string }
+
 export type BlogBlock =
   | { type: "p"; text: string }
   | { type: "h2"; text: string }
   | { type: "ul"; items: string[] }
+  | { type: "table"; columns: string[]; rows: string[][] }
+  | { type: "faq"; items: BlogFaq[] }
+  | { type: "quote" }
 
 export type BlogImage = { src: string; alt: string; width: number; height: number }
 
@@ -15,7 +20,7 @@ export type BlogSummary = {
   date: string
   /** ISO date of the last substantive content edit, distinct from `date` (the publish date). Stamped by the prose/SEO pass; falls back to `date` when absent. */
   updated?: string
-  topic?: "touring" | "executive"
+  topic?: "touring" | "executive" | "city"
   state: string
   stateAbbr: string
   stateSlug: string
@@ -95,7 +100,7 @@ export function getBlogState(slug: string) {
   return stateArchives.get(slug)
 }
 
-/** The home page keeps charter first, so touring and black car guides stay out of its list. */
+/** The home page keeps charter first, so touring, black car and city rental guides stay out of its list. */
 export const blogPreviews = summaries
   .filter((post) => !post.topic)
   .slice(0, 3)

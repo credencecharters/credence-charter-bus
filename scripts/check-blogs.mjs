@@ -121,16 +121,64 @@ const EXECUTIVE_STANDARD = {
   vehicles: "/fleet/",
   quote: "/quote",
 }
-const STANDARDS = { touring: TOURING_STANDARD, executive: EXECUTIVE_STANDARD }
+const CITY_STANDARD = {
+  phrase: /charter bus rental/i,
+  vehicles: "/fleet/",
+  quote: "/quote",
+}
+const STANDARDS = {
+  touring: TOURING_STANDARD,
+  executive: EXECUTIVE_STANDARD,
+  city: CITY_STANDARD,
+}
+
+function blockTexts(block) {
+  switch (block.type) {
+    case "ul":
+      return block.items
+    case "table":
+      return [block.columns, ...block.rows].flat()
+    case "faq":
+      return block.items.flatMap((faq) => [faq.question, faq.answer])
+    case "quote":
+      return []
+    default:
+      return [block.text]
+  }
+}
+
+/** The client's brief for the city rental guides, 2 Jan 2027. */
+function cityIssues(post, plain) {
+  const issues = []
+  const words = plain.split(/\s+/).filter(Boolean).length
+  const blocks = (type) => post.body.filter((block) => block.type === type)
+  const faqs = blocks("faq").flatMap((block) => block.items)
+
+  if (words < 1000 || words > 1800) issues.push(`${words} words (want 1000-1800)`)
+  if (post.excerpt.length > 155) issues.push(`excerpt ${post.excerpt.length} chars (max 155)`)
+  if (faqs.length < 8 || faqs.length > 10) issues.push(`${faqs.length} FAQs (want 8-10)`)
+  if (faqs.some((faq) => /\]\(/.test(faq.answer))) issues.push("link inside an FAQ answer")
+  if (blocks("table").length < 2) issues.push("needs a vehicle table and a route table")
+  if (
+    blocks("table").some((table) =>
+      table.rows.some((row) => row.length !== table.columns.length),
+    )
+  )
+    issues.push("table row does not match its columns")
+  if (blocks("quote").length !== 2) issues.push("needs two quote blocks, after the intro and at the end")
+  if (/\$\s?\d|\b\d+ dollars\b/i.test(plain)) issues.push("shows a price")
+  if (/\(?\d{3}\)?[ -]\d{3}-\d{4}/.test(plain)) issues.push("phone number in the text, use a quote block")
+  if (!/local (?:partner|operator)/i.test(plain)) issues.push("does not say who operates the trip")
+  if (!/USDOT/.test(plain)) issues.push("no USDOT check")
+  return issues
+}
 
 function seoIssues(post) {
   const issues = []
   const { phrase, vehicles, quote } =
     STANDARDS[post.topic] ?? CHARTER_STANDARD
   const blocks = post.body ?? []
-  const text = blocks
-    .map((b) => (b.type === "ul" ? b.items.join(" ") : b.text))
-    .join(" ")
+  const text = blocks.flatMap(blockTexts).join(" ")
   const plain = text.replace(/\[([^\]]+)\]\(\/[^)]*\)/g, "$1")
   const links = [...text.matchAll(/\[[^\]]+\]\((\/[^)]*)\)/g)].map((m) => m[1])
   const count = (prefix) => links.filter((l) => l.startsWith(prefix)).length
@@ -171,6 +219,7 @@ function seoIssues(post) {
   }
   if (post.extraImage && post.extraImage.alt.trim() === post.heroImage.alt.trim())
     issues.push("both images share one alt")
+  if (post.topic === "city") issues.push(...cityIssues(post, plain))
   if ((post.relatedPostSlugs ?? []).length < 2) issues.push("fewer than 2 related posts")
 
   return issues
@@ -225,8 +274,7 @@ for (const file of files) {
   }
 
   for (const block of post.body ?? []) {
-    const texts = block.type === "ul" ? block.items : [block.text]
-    for (const text of texts) {
+    for (const text of blockTexts(block)) {
       for (const match of text.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)) {
         inlineLinks += 1
         if (!match[2].startsWith("/")) fail(slug, `inline link is not site-relative: ${match[2]}`)

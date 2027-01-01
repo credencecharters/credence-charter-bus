@@ -1,5 +1,480 @@
 [
   {
+    "slug": "charter-bus-rental-atlanta",
+    "title": "Charter Bus Rental in Atlanta: The Airport, the Stadiums, and Where Buses Wait",
+    "seoTitle": "Charter Bus Rental Atlanta: Airport, Stadiums & Parking",
+    "excerpt": "Charter bus rental in Atlanta explained: the Marshalling Yard, stadium and museum drop-offs, airport pickups, 2027 event dates, and day trips by bus.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Georgia",
+    "stateAbbr": "GA",
+    "stateSlug": "georgia",
+    "stateRegion": "South",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-atlanta-1.webp",
+      "alt": "Midtown Atlanta skyline across the lake in Piedmont Park",
+      "width": 1024,
+      "height": 683
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-austin",
+    "title": "Charter Bus Rental in Austin: Festivals, the Capitol, and Hill Country Days",
+    "seoTitle": "Charter Bus Rental Austin: Airport, Festivals & Routes",
+    "excerpt": "Charter bus rental in Austin while I-35 and the convention center are rebuilt: bus stops at the Capitol and UT, city licenses, 2027 dates, and routes.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "stateSlug": "texas",
+    "stateRegion": "South",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-austin-1.webp",
+      "alt": "Austin skyline and the boardwalk on Lady Bird Lake",
+      "width": 1023,
+      "height": 628
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-boston",
+    "title": "Charter Bus Rental in Boston: Legal Stops, Banned Roads, and Logan Pickups",
+    "seoTitle": "Charter Bus Rental Boston: Stops, Banned Roads & Logan",
+    "excerpt": "Planning a charter bus rental in Boston? See the 15-minute bus stops, the river roads buses can't use, Logan rules, and drive times to Salem.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Massachusetts",
+    "stateAbbr": "MA",
+    "stateSlug": "massachusetts",
+    "stateRegion": "Northeast",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-boston-1.webp",
+      "alt": "Downtown Boston skyline seen from the harbor",
+      "width": 1024,
+      "height": 768
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-charlotte",
+    "title": "Charter Bus Rental in Charlotte: Uptown Curb Rules, Race Days, and CLT Pickups",
+    "seoTitle": "Charter Bus Rental Charlotte: Uptown Rules & Race Days",
+    "excerpt": "Charter bus rental in Charlotte: Uptown curb rules, stadium and speedway bus lots, CLT pickups, and 2027 race and tournament dates.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "North Carolina",
+    "stateAbbr": "NC",
+    "stateSlug": "north-carolina",
+    "stateRegion": "South",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-charlotte-1.webp",
+      "alt": "Interstate traffic heading toward the Charlotte skyline",
+      "width": 1024,
+      "height": 609
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-chicago",
+    "title": "Charter Bus Rental in Chicago: O'Hare Pickups, Lakefront Venues, and Where Buses Park",
+    "seoTitle": "Charter Bus Rental in Chicago: O'Hare, Venues, Parking",
+    "excerpt": "Planning a charter bus rental in Chicago? See where buses load at O'Hare and Midway, which stadium lots take them, street rules, and a sample day.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Illinois",
+    "stateAbbr": "IL",
+    "stateSlug": "illinois",
+    "stateRegion": "Midwest",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-chicago-1.webp",
+      "alt": "Chicago skyline seen from Lake Michigan",
+      "width": 1024,
+      "height": 683
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-columbus",
+    "title": "Charter Bus Rental in Columbus: Game Days, Downtown Bus Stops, and a 2027 Calendar",
+    "seoTitle": "Charter Bus Rental in Columbus, Ohio: Group Guide",
+    "excerpt": "Planning a charter bus rental in Columbus, Ohio? See Ohio Stadium bus limits, downtown bus parking, airport pickup, day trips, and 2027 dates.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Ohio",
+    "stateAbbr": "OH",
+    "stateSlug": "ohio",
+    "stateRegion": "Midwest",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-columbus-1.webp",
+      "alt": "Ohio Stadium and the twin towers on the Ohio State campus in Columbus",
+      "width": 1024,
+      "height": 768
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-dallas",
+    "title": "Charter Bus Rental in Dallas: Airport Curbs, Stadium Lots, and Fort Worth Runs",
+    "seoTitle": "Charter Bus Rental Dallas: Airports, Stadiums & Routes",
+    "excerpt": "Charter bus rental in Dallas, explained: DFW and Love Field pickups, Arlington stadium lots, the smaller convention center, idling rules, and routes.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "stateSlug": "texas",
+    "stateRegion": "South",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-dallas-1.webp",
+      "alt": "Downtown Dallas towers behind a busy freeway",
+      "width": 1024,
+      "height": 683
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-denver",
+    "title": "Charter Bus Rental in Denver: Airport Pickups, Red Rocks Nights, and Mountain Roads",
+    "seoTitle": "Charter Bus Rental Denver: Airport, Red Rocks, Ski Trips",
+    "excerpt": "Charter bus rental in Denver: how DEN pickups work, the bus lot at Red Rocks, chain rules on I-70, drive times to the mountains, and 2027 dates.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Colorado",
+    "stateAbbr": "CO",
+    "stateSlug": "colorado",
+    "stateRegion": "West",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-denver-1.webp",
+      "alt": "Downtown Denver skyline behind the Speer Boulevard bridge",
+      "width": 1024,
+      "height": 576
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-houston",
+    "title": "Charter Bus Rental in Houston: Two Airports, Reliant Park, and the Road to Galveston",
+    "seoTitle": "Charter Bus Rental Houston: Airports, Venues & Galveston",
+    "excerpt": "Charter bus rental in Houston for cruises, rodeo nights, and conventions: where buses load at IAH and Hobby, closed downtown streets, and drive times.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "stateSlug": "texas",
+    "stateRegion": "South",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-houston-1.webp",
+      "alt": "Houston skyline above a tree-lined road on a sunny day",
+      "width": 1023,
+      "height": 554
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-indianapolis",
+    "title": "Charter Bus Rental in Indianapolis: Race Weekend, Conventions, and Downtown Bus Parking",
+    "seoTitle": "Charter Bus Rental in Indianapolis: Race Day to Downtown",
+    "excerpt": "Charter bus rental in Indianapolis for race weekend, conventions, and school trips: bus lots, airport pickup, 2027 road closures, and a sample plan.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Indiana",
+    "stateAbbr": "IN",
+    "stateSlug": "indiana",
+    "stateRegion": "Midwest",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-indianapolis-1.webp",
+      "alt": "Downtown Indianapolis seen across American Legion Mall in winter",
+      "width": 1024,
+      "height": 682
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-las-vegas",
+    "title": "Charter Bus Rental in Las Vegas: Hotel Bus Doors, the Airport, and the Dam",
+    "seoTitle": "Charter Bus Rental Las Vegas: Hotels, Airport & Dam",
+    "excerpt": "Charter bus rental in Las Vegas: which door to use at Strip hotels, airport pickups, stadium drop-off, Hoover Dam bus rules, drive times, and 2027 dates.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Nevada",
+    "stateAbbr": "NV",
+    "stateSlug": "nevada",
+    "stateRegion": "West",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-las-vegas-1.webp",
+      "alt": "Traffic on the Las Vegas Strip in front of Caesars Palace",
+      "width": 1024,
+      "height": 741
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-los-angeles",
+    "title": "Charter Bus Rental in Los Angeles: LAX, Stadium Lots, and Street Rules",
+    "seoTitle": "Charter Bus Rental Los Angeles: LAX, Stadiums & Rules",
+    "excerpt": "Charter bus rental in Los Angeles: how LAX pickups work, which stadium lots take a coach, where buses are ticketed, drive times, and a sample Saturday.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "California",
+    "stateAbbr": "CA",
+    "stateSlug": "california",
+    "stateRegion": "West",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-los-angeles-1.webp",
+      "alt": "Santa Monica Pier with its Ferris wheel above the Pacific",
+      "width": 1024,
+      "height": 763
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-miami",
+    "title": "Charter Bus Rental in Miami: Cruise Ships, Causeways, and Stadium Days",
+    "seoTitle": "Charter Bus Rental Miami: Cruise Port, Beach & Stadiums",
+    "excerpt": "Charter bus rental in Miami for cruise groups, conventions, and games: PortMiami rules, bus parking, causeways, 2027 events, and Florida day trips.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Florida",
+    "stateAbbr": "FL",
+    "stateSlug": "florida",
+    "stateRegion": "South",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-miami-1.webp",
+      "alt": "Miami skyline across Biscayne Bay under a blue sky",
+      "width": 1024,
+      "height": 683
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-nashville",
+    "title": "Charter Bus Rental in Nashville: Broadway Closures, the New Stadium, and BNA Pickup",
+    "seoTitle": "Charter Bus Rental in Nashville: Group Travel Guide",
+    "excerpt": "How a charter bus rental in Nashville works in 2027: BNA pickup, Broadway closures, the new Nissan Stadium, music stops, routes, and booking times.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Tennessee",
+    "stateAbbr": "TN",
+    "stateSlug": "tennessee",
+    "stateRegion": "South",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-nashville-1.webp",
+      "alt": "Honky-tonk bars and traffic on Broadway in Nashville",
+      "width": 1024,
+      "height": 768
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-new-orleans",
+    "title": "Charter Bus Rental in New Orleans: French Quarter Limits, Festivals, and Parking",
+    "seoTitle": "Charter Bus Rental New Orleans: French Quarter Rules",
+    "excerpt": "Charter bus rental in New Orleans: the 31-foot rule in the French Quarter, where coaches park, festival dates for 2027, airport pickups, and day trips.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Louisiana",
+    "stateAbbr": "LA",
+    "stateSlug": "louisiana",
+    "stateRegion": "South",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-new-orleans-1.webp",
+      "alt": "Horse carriages in front of Jackson Square and St. Louis Cathedral in New Orleans",
+      "width": 1024,
+      "height": 659
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-new-york-city",
+    "title": "Charter Bus Rental in New York City: Airports, Venues, and Bus Rules",
+    "seoTitle": "Charter Bus Rental New York City: Venues & Bus Rules",
+    "excerpt": "Charter bus rental in New York City: where buses may stop, wait, and park, airport pickups, stadium lots, day trips, and a sample plan for your group.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "New York",
+    "stateAbbr": "NY",
+    "stateSlug": "new-york",
+    "stateRegion": "Northeast",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-new-york-city-1.webp",
+      "alt": "Midtown Manhattan towers with the Hudson River and New Jersey behind them",
+      "width": 1024,
+      "height": 777
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-orlando",
+    "title": "Charter Bus Rental in Orlando: Park Days, MCO Pickups, and Convention Shuttles",
+    "seoTitle": "Charter Bus Rental Orlando: Theme Parks, MCO & Events",
+    "excerpt": "Charter bus rental in Orlando made simple: where buses stop at Disney, Universal, and MCO, driver hours on park days, 2027 dates, and coast trips.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Florida",
+    "stateAbbr": "FL",
+    "stateSlug": "florida",
+    "stateRegion": "South",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-orlando-1.webp",
+      "alt": "Green roller coaster above the lagoon at Islands of Adventure in Orlando",
+      "width": 1024,
+      "height": 768
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-philadelphia",
+    "title": "Charter Bus Rental in Philadelphia: Old City Stops, Stadium Lots, and Parking",
+    "seoTitle": "Charter Bus Rental Philadelphia: Stops, Lots & Parking",
+    "excerpt": "Charter bus rental in Philadelphia, step by step: where coaches stop in Old City, where they must park, PHL pickups, stadium lots, and 2027 events.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Pennsylvania",
+    "stateAbbr": "PA",
+    "stateSlug": "pennsylvania",
+    "stateRegion": "Northeast",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-philadelphia-1.webp",
+      "alt": "Philadelphia skyline and the expressway along the Schuylkill River",
+      "width": 1024,
+      "height": 671
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-phoenix",
+    "title": "Charter Bus Rental in Phoenix: Sky Harbor, Stadiums, and Desert Day Trips",
+    "seoTitle": "Charter Bus Rental Phoenix: Airport, Stadiums, Sedona",
+    "excerpt": "Charter bus rental in Phoenix: airport curbs, stadium bus lots, idling limits in the heat, Sedona and Grand Canyon drives, and a packed February 2027.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Arizona",
+    "stateAbbr": "AZ",
+    "stateSlug": "arizona",
+    "stateRegion": "West",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-phoenix-1.webp",
+      "alt": "Phoenix neighborhoods and the Papago Buttes seen from Camelback Mountain",
+      "width": 1024,
+      "height": 657
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-san-antonio",
+    "title": "Charter Bus Rental in San Antonio: Alamo Stops, Mission Days, and Fiesta Crowds",
+    "seoTitle": "Charter Bus Rental San Antonio: Alamo Stops & Routes",
+    "excerpt": "Charter bus rental in San Antonio, stop by stop: where buses unload near the Alamo, airport curb changes in 2027, mission parking, and drive times.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "stateSlug": "texas",
+    "stateRegion": "South",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-san-antonio-1.webp",
+      "alt": "Stone front of the Alamo church in San Antonio",
+      "width": 1024,
+      "height": 640
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-san-diego",
+    "title": "Charter Bus Rental in San Diego: Waterfront, Airport, and Ballpark Rules",
+    "seoTitle": "Charter Bus Rental San Diego: Airport, Venues, Parking",
+    "excerpt": "Charter bus rental in San Diego: where buses stop at Petco Park, the USS Midway, and the new Terminal 1, overnight parking rules, routes, and 2027 dates.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "California",
+    "stateAbbr": "CA",
+    "stateSlug": "california",
+    "stateRegion": "West",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-san-diego-1.webp",
+      "alt": "San Diego Convention Center and the bayfront seen from above",
+      "width": 1024,
+      "height": 768
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-san-francisco",
+    "title": "Charter Bus Rental in San Francisco: Which Streets, Stops, and Airports Work",
+    "seoTitle": "Charter Bus Rental San Francisco: Streets and Stops",
+    "excerpt": "Charter bus rental in San Francisco starts with the map: streets closed to buses, legal tour bus zones, SFO and Oakland pickups, and day trip times.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "California",
+    "stateAbbr": "CA",
+    "stateSlug": "california",
+    "stateRegion": "West",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-san-francisco-1.webp",
+      "alt": "Golden Gate Bridge seen from the Marin Headlands with San Francisco beyond",
+      "width": 1024,
+      "height": 768
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-seattle",
+    "title": "Charter Bus Rental in Seattle: SEA Pickups, Loading Zones, Stadiums, and Day Trips",
+    "seoTitle": "Charter Bus Rental Seattle: SEA, Cruises, Day Trips",
+    "excerpt": "Charter bus rental in Seattle: the SEA garage pickup, 15-minute bus zones downtown, stadium parking, the 2027 work on I-5, and drives to Mount Rainier.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Washington",
+    "stateAbbr": "WA",
+    "stateSlug": "washington",
+    "stateRegion": "West",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-seattle-1.webp",
+      "alt": "Space Needle and downtown Seattle in evening light",
+      "width": 1024,
+      "height": 680
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-tampa",
+    "title": "Charter Bus Rental in Tampa: Airport, Cruise Port, and Game Day Guide",
+    "seoTitle": "Charter Bus Rental Tampa: Airport, Port & Game Days",
+    "excerpt": "Charter bus rental in Tampa: where buses load at TPA, the port, and Raymond James Stadium, plus Ybor City parking, beach routes, and a sample day.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "Florida",
+    "stateAbbr": "FL",
+    "stateSlug": "florida",
+    "stateRegion": "South",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-tampa-1.webp",
+      "alt": "Downtown Tampa towers and palm trees on the Hillsborough River",
+      "width": 1024,
+      "height": 683
+    },
+    "source": "original"
+  },
+  {
+    "slug": "charter-bus-rental-washington-dc",
+    "title": "Charter Bus Rental in Washington, DC: Where Buses Load, Park, and Wait",
+    "seoTitle": "Charter Bus Rental Washington DC: Drop-Offs & Bus Rules",
+    "excerpt": "Charter bus rental in Washington, DC: Mall and Capitol drop-off points, pickup rules at DCA and Dulles, Union Station parking, and key 2027 dates.",
+    "date": "2027-01-02",
+    "topic": "city",
+    "state": "District of Columbia",
+    "stateAbbr": "DC",
+    "stateSlug": "district-of-columbia",
+    "stateRegion": "South",
+    "heroImage": {
+      "src": "/blogs/charter-bus-rental-washington-dc-1.webp",
+      "alt": "United States Capitol in early morning light",
+      "width": 1024,
+      "height": 670
+    },
+    "source": "original"
+  },
+  {
     "slug": "airport-bus-and-van-charter",
     "title": "Getting a Group to the Airport: Bus and Van Charter Guide",
     "seoTitle": "Airport Charter Bus & Van Rental: Group Transfer Guide",

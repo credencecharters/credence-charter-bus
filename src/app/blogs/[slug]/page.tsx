@@ -16,7 +16,13 @@ import {
   readingMinutes,
   wordCount,
 } from "@/lib/blog-format";
-import { blogId, breadcrumbJsonLd, JsonLd, organizationId } from "@/lib/jsonld";
+import {
+  blogId,
+  breadcrumbJsonLd,
+  faqJsonLd,
+  JsonLd,
+  organizationId,
+} from "@/lib/jsonld";
 import { withPreview } from "@/lib/photos";
 import { pageMetadata } from "@/lib/seo";
 import { BulletList } from "@/components/ui/bullet-list";
@@ -25,9 +31,12 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Container } from "@/components/ui/container";
 import { InlineText } from "@/components/ui/inline-text";
 import { Section } from "@/components/ui/section";
+import { BlogTable } from "@/components/site/blog-table";
 import { CtaBand } from "@/components/site/cta-band";
+import { FaqGrid } from "@/components/site/faq-grid";
 import { PageHero } from "@/components/site/page-hero";
 import { Photo } from "@/components/site/photo";
+import { QuoteButtons } from "@/components/site/quote-buttons";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -69,6 +78,12 @@ function BlockRenderer({ block }: { block: BlogBlock }) {
           }))}
         />
       );
+    case "table":
+      return <BlogTable columns={block.columns} rows={block.rows} />;
+    case "faq":
+      return <FaqGrid faqs={block.items} />;
+    case "quote":
+      return <QuoteButtons />;
     default:
       return (
         <p className="mt-4 text-lg">
@@ -92,6 +107,10 @@ export default async function BlogPostPage({ params }: Props) {
     (block, index) => index >= midpoint && block.type === "h2",
   );
   const breakAt = nextHeading === -1 ? midpoint : nextHeading;
+
+  const faqs = post.body.flatMap((block) =>
+    block.type === "faq" ? block.items : [],
+  );
 
   const url = `${siteConfig.url}/blogs/${post.slug}`;
   const jsonLd = {
@@ -130,6 +149,9 @@ export default async function BlogPostPage({ params }: Props) {
           { name: post.title, path: `/blogs/${post.slug}` },
         ])}
       />
+      {faqs.length > 0 && (
+        <JsonLd data={faqJsonLd(`/blogs/${post.slug}`, faqs)} />
+      )}
       <PageHero
         overlap
         className="max-w-4xl"

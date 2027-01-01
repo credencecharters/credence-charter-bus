@@ -25,12 +25,25 @@ export function stripInlineLinks(text: string) {
   return text.replace(/\[([^\]]+)\]\(\/[^)]*\)/g, "$1")
 }
 
+function blockText(block: BlogBlock) {
+  switch (block.type) {
+    case "ul":
+      return block.items.join(" ")
+    case "table":
+      return [block.columns, ...block.rows].flat().join(" ")
+    case "faq":
+      return block.items.map((faq) => `${faq.question} ${faq.answer}`).join(" ")
+    case "quote":
+      return ""
+    default:
+      return block.text
+  }
+}
+
 export function wordCount(body: BlogBlock[]) {
-  return stripInlineLinks(
-    body
-      .map((block) => (block.type === "ul" ? block.items.join(" ") : block.text))
-      .join(" ")
-  ).split(/\s+/).filter(Boolean).length
+  return stripInlineLinks(body.map(blockText).join(" "))
+    .split(/\s+/)
+    .filter(Boolean).length
 }
 
 export function readingMinutes(body: BlogBlock[]) {

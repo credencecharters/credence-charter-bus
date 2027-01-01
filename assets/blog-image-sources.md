@@ -71,6 +71,38 @@ Unsplash License: free for commercial use, no attribution required. None is mark
 | wisconsin-dells-wisconsin-1.webp | Sandstone cliff above the Wisconsin River in the Dells | https://unsplash.com/photos/a-cliff-with-trees-on-it-WR-47mgEJkc | Ray Graciano |
 | wisconsin-dells-wisconsin-2.webp | Boardwalk through a narrow sandstone canyon in Wisconsin Dells | https://unsplash.com/photos/a-wooden-bridge-over-a-river-nYl8W9xCkLM | Ray Graciano |
 
+## City guides, added 2 Jan 2027 (Flickr)
+
+Free of copyright: CC0, Public Domain Mark, or a US government work, as the last column shows. The license was checked on each photo's own Flickr page. Flickr gives 1,024 pixels to visitors who are not signed in.
+
+| File | Subject | Source page | Photographer | License |
+|---|---|---|---|---|
+| charter-bus-rental-atlanta-1.webp | Midtown Atlanta skyline across the lake in Piedmont Park | https://www.flickr.com/photos/93558439@N05/39317266380 | Thomson20192 | CC0 |
+| charter-bus-rental-austin-1.webp | Austin skyline and the boardwalk on Lady Bird Lake | https://www.flickr.com/photos/142289055@N04/29752166282 | sbmeaper1 | CC0 |
+| charter-bus-rental-boston-1.webp | Downtown Boston skyline seen from the harbor | https://www.flickr.com/photos/97462521@N08/41294516864 | Doug Snider | Public Domain Mark |
+| charter-bus-rental-charlotte-1.webp | Interstate traffic heading toward the Charlotte skyline | https://www.flickr.com/photos/125122378@N05/25614134034 | Brandon Dolley | CC0 |
+| charter-bus-rental-chicago-1.webp | Chicago skyline seen from Lake Michigan | https://www.flickr.com/photos/58167807@N00/29359979023 | Núria | CC0 |
+| charter-bus-rental-columbus-1.webp | Ohio Stadium and the twin towers on the Ohio State campus in Columbus | https://www.flickr.com/photos/140641142@N05/48794254976 | Dan Keck | CC0 |
+| charter-bus-rental-dallas-1.webp | Downtown Dallas towers behind a busy freeway | https://www.flickr.com/photos/101561334@N08/53894941282 | Gary Todd | Public Domain Mark |
+| charter-bus-rental-denver-1.webp | Downtown Denver skyline behind the Speer Boulevard bridge | https://www.flickr.com/photos/131370540@N03/50828861071 | Foreign Press Center | Public Domain Mark |
+| charter-bus-rental-houston-1.webp | Houston skyline above a tree-lined road on a sunny day | https://www.flickr.com/photos/49952487@N08/26397286176 | HyunJae Park | Public Domain Mark |
+| charter-bus-rental-indianapolis-1.webp | Downtown Indianapolis seen across American Legion Mall in winter | https://www.flickr.com/photos/189307012@N07/50908920693 | INvets | Public Domain Mark |
+| charter-bus-rental-las-vegas-1.webp | Traffic on the Las Vegas Strip in front of Caesars Palace | https://www.flickr.com/photos/88123769@N02/31018453450 | Bernard Spragg. NZ | CC0 |
+| charter-bus-rental-los-angeles-1.webp | Santa Monica Pier with its Ferris wheel above the Pacific | https://www.flickr.com/photos/125843178@N06/21861764259 | Marc Cooper | CC0 |
+| charter-bus-rental-miami-1.webp | Miami skyline across Biscayne Bay under a blue sky | https://www.flickr.com/photos/141247217@N02/42800055891 | Julian Lenze | Public Domain Mark |
+| charter-bus-rental-nashville-1.webp | Honky-tonk bars and traffic on Broadway in Nashville | https://www.flickr.com/photos/49399018@N00/36748574755 | amanderson2 | Public Domain Mark |
+| charter-bus-rental-new-orleans-1.webp | Horse carriages in front of Jackson Square and St. Louis Cathedral in New Orleans | https://www.flickr.com/photos/88123769@N02/48801927721 | Bernard Spragg. NZ | CC0 |
+| charter-bus-rental-new-york-city-1.webp | Midtown Manhattan towers with the Hudson River and New Jersey behind them | https://www.flickr.com/photos/76515327@N08/37353588614 | Bruce.Emmerling | CC0 |
+| charter-bus-rental-orlando-1.webp | Green roller coaster above the lagoon at Islands of Adventure in Orlando | https://www.flickr.com/photos/134944831@N02/21782405008 | Makeshift_Tripods | Public Domain Mark |
+| charter-bus-rental-philadelphia-1.webp | Philadelphia skyline and the expressway along the Schuylkill River | https://www.flickr.com/photos/76515327@N08/40786976601 | Bruce.Emmerling | CC0 |
+| charter-bus-rental-phoenix-1.webp | Phoenix neighborhoods and the Papago Buttes seen from Camelback Mountain | https://www.flickr.com/photos/59724445@N07/55725630744 | litt26 | CC0 |
+| charter-bus-rental-san-antonio-1.webp | Stone front of the Alamo church in San Antonio | https://www.flickr.com/photos/101561334@N08/10531137926 | Gary Todd | CC0 |
+| charter-bus-rental-san-diego-1.webp | San Diego Convention Center and the bayfront seen from above | https://www.flickr.com/photos/44124284226@N01/5492126964 | Mike Linksvayer | CC0 |
+| charter-bus-rental-san-francisco-1.webp | Golden Gate Bridge seen from the Marin Headlands with San Francisco beyond | https://www.flickr.com/photos/154957955@N07/34642432020 | Marion Volt | CC0 |
+| charter-bus-rental-seattle-1.webp | Space Needle and downtown Seattle in evening light | https://www.flickr.com/photos/96541566@N06/53041705711 | Jan Helebrant | CC0 |
+| charter-bus-rental-tampa-1.webp | Downtown Tampa towers and palm trees on the Hillsborough River | https://www.flickr.com/photos/54593278@N03/50904886968 | U.S. Customs and Border Protection | US Government work |
+| charter-bus-rental-washington-dc-1.webp | United States Capitol in early morning light | https://www.flickr.com/photos/41284017@N08/3877636547 | U.S. Department of Agriculture | Public Domain Mark |
+
 ## Home hero slideshow — added 9 Aug 2026 (owner-supplied, Pexels)
 
 Pexels License: free for commercial use, no attribution required. Originals are in `assets/background/`. `npm run photos` writes the site files.
