@@ -1549,8 +1549,8 @@ export const fleetCategories: FleetCategory[] = [
         alt: "White stretch limousine in a driveway",
       },
       interior: {
-        src: "/fleet/limousine-toast.webp",
-        alt: "Friends raising champagne glasses inside a limousine",
+        src: "/fleet/limousine-lounge.webp",
+        alt: "Black leather seating and a lit beverage bar inside a stretch limousine",
       },
     },
     scene: scenery.brooklynBridgeTraffic,

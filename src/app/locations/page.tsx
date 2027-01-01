@@ -134,6 +134,24 @@ export default function LocationsPage() {
               </div>
             ))}
           </div>
+          <p className="mt-10 text-sm text-muted-foreground">
+            Based on city data from{" "}
+            <a
+              href="https://www.geonames.org/"
+              rel="noopener"
+              className="underline underline-offset-4 hover:text-foreground"
+            >
+              GeoNames
+            </a>
+            ,{" "}
+            <a
+              href="https://creativecommons.org/licenses/by/4.0/"
+              rel="noopener"
+              className="underline underline-offset-4 hover:text-foreground"
+            >
+              CC BY 4.0
+            </a>
+          </p>
         </Container>
       </Section>
       <CtaBand

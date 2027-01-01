@@ -128,45 +128,26 @@ function Footer() {
         </div>
       </Container>
       <div className="border-t border-primary-foreground/15">
-        <Container className="flex flex-col gap-2 py-6 text-sm text-primary-foreground/70">
-          <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+        <Container className="flex flex-col justify-between gap-x-8 gap-y-2 py-6 text-sm text-primary-foreground/70 md:flex-row md:items-center">
+          <div className="flex flex-col gap-x-8 gap-y-1 nav:flex-row">
             <p>
               © {new Date().getFullYear()} {siteConfig.legalName}. All rights
               reserved.
-              <br />
-              State Registration Number: {siteConfig.stateRegistrationNumber}
             </p>
-            <ul className="flex flex-wrap gap-x-6">
-              {legalLinks.map((item) => (
-                <li key={item.href}>
-                  <Link
-                    href={item.href}
-                    className="flex min-h-11 items-center underline-offset-4 hover:text-primary-foreground hover:underline"
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <p>{siteConfig.tagline}</p>
           </div>
-          <p>
-            {siteConfig.tagline} · City data ©{" "}
-            <a
-              href="https://www.geonames.org/"
-              rel="noopener"
-              className="underline underline-offset-4 hover:text-primary-foreground"
-            >
-              GeoNames
-            </a>
-            ,{" "}
-            <a
-              href="https://creativecommons.org/licenses/by/4.0/"
-              rel="noopener"
-              className="underline underline-offset-4 hover:text-primary-foreground"
-            >
-              CC BY 4.0
-            </a>
-          </p>
+          <ul className="flex flex-wrap gap-x-6">
+            {legalLinks.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="flex min-h-11 items-center underline-offset-4 hover:text-primary-foreground hover:underline"
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </Container>
       </div>
     </footer>

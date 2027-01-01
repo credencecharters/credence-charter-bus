@@ -25,6 +25,7 @@ const edits = {
   "fleet/motor-coach-wide": { area: [0, 15, 100, 91.2], extendLeft: 667 },
   "fleet/coach-bus-white": { area: [0, 4, 100, 92.9] },
   "fleet/coach-bus-cabin": { area: [0, 8, 100, 96.9], brightness: 1.25 },
+  "fleet/limousine-lounge": { from: "assets/fleet-source/stretch-limo-interior.png" },
   "fleet/sprinter-van-cabin": { area: [4, 7, 100, 92.4] },
   "fleet/school-bus-cabin": { area: [0, 9, 100, 97.9] },
   "fleet/party-bus-white": { area: [0, 9, 100, 97.9] },

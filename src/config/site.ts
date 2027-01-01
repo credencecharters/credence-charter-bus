@@ -6,7 +6,6 @@
 export const siteConfig = {
   name: "Credence Charter Bus",
   legalName: "Credence Charter Bus LLC",
-  stateRegistrationNumber: "L26000318019",
   tagline: "Charter Bus & Coach Rentals Nationwide",
   url: "https://www.credencecharterbus.com", // dummy
   phone: {

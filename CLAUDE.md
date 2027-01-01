@@ -31,7 +31,7 @@ All in `src/config/site.ts`, each marked with a `// dummy` comment. Change them 
 
 **Phone — real, updated 6 Oct 2026:** `phone.display` (772) 202-3921 / `phone.tel` +17722023921 (owner-supplied; `// dummy` comment removed). Everything else below is still invented.
 
-**Legal identity — real, owner-confirmed 18 Dec 2026:** `legalName` and `stateRegistrationNumber`. See section 4.
+**Legal identity — real, owner-confirmed 18 Dec 2026:** `legalName`.
 
 | Field | Current dummy value |
 |---|---|
@@ -57,16 +57,15 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 ### 3. Placeholder content — REVIEW
 - **Blog post dates** (`data/blogs.ts`) — invented June–July 2026 dates; set real publish dates.
 - **Blog author** — renders "By the {siteConfig.name} team"; swap if real bylines are wanted.
-- **Locations dataset** (`data/locations/locations.json`) — now the full national set: 16,397 cities / 50 states + DC, built from GeoNames on 1 Aug 2026. **Attribution is a licence condition** (see SEO rules below) and is not yet on the site.
+- **Locations dataset** (`data/locations/locations.json`) — now the full national set: 16,397 cities / 50 states + DC, built from GeoNames on 1 Aug 2026. **Attribution is a licence condition** (see SEO rules below).
 - **Fleet + service descriptions** — original copy written for this site (intentionally not copied from the model site); owner should approve wording.
 - **Logo** — shield cut by one road line, drawn 31 Dec 2026 (see "Brand logo" below). Owner has not signed it off yet.
 - **Vehicle photos** — 23 came from the owner. Swap in photos of Credence's own vehicles when they exist. `assets/photo-sources.md` lists every photo.
-- **AI pictures in the destination guides** — the ported blog posts in `public/blogs/` still use about 350 AI-made images. Everything else on the site is a real photo, except the first home hero slide.
+- **AI pictures in the destination guides** — the ported blog posts in `public/blogs/` still use about 350 AI-made images. Everything else on the site is a real photo, except the first home hero slide and the limousine interior.
 - **Quote delivery — wired to Resend 8 Aug 2026, verified end-to-end.** All seven forms email `siteConfig.email`; the first six confirmed `delivered` by the Resend API, the touring form not yet sent for real, so `info@credencecharterbus.com` is a live mailbox (it accepted the mail), not just a placeholder. **`RESEND_API_KEY` must be set in the environment** (`.env.local` locally, host env vars in production) or submissions silently fall back to a console log — see "Form delivery" below.
 
 ### 4. Confirmed real client data ✅ (do not change without owner)
-- **No business address and no operations number on the site (1 Jan 2027, user request).** Both were added on 18 Dec 2026 for the bank and are now gone from the footer, the contact page, the JSON-LD and `siteConfig`. Ask before adding them again; the old values are in git history (`d56f0c2`).
-- **`stateRegistrationNumber` L26000318019** — footer legal line, labelled "State Registration Number". The owner does not want "Florida" in that label.
+- **No business address, operations number or state registration number on the site (1 Jan 2027, user request).** All three were added on 18 Dec 2026 for the bank and are now gone from the pages, the JSON-LD and `siteConfig`. Ask before adding them again; the old values are in git history (`d56f0c2`).
 - Stats: 250K+ passengers, 10K+ trips, 7.5M+ miles (owner's revision, 26 Aug 2026). **Hidden site-wide since 31 Dec 2026** through `stats.visible: false` in `src/config/site.ts` (`StatsBand` then renders nothing on the home and About pages); the user will say when to show them again. Do not write the numbers into any copy meanwhile.
 
 ## Client directives (from owner's notes, 31 Jul 2026) — treat as binding
@@ -75,7 +74,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - **Reviews are live again.** The July 2026 "no reviews" note was reversed when the owner's reviews were added on 26 Aug 2026 (`src/data/reviews.ts`, `/reviews`, home section). The owner confirmed on 18 Dec 2026 that they are real. Never write or edit a review.
 - **Neutral palette only — no orange, green, yellow.** The Coast Road redesign (29 Dec 2026) drops bronze and cream for royal navy, pale blue and white; it stays inside this rule. The user picked the blue `#0B2C74` on 31 Dec 2026, replacing the teal the layout was first built in. The same client owns Liberty Charter Bus, so Credence must never pick up its burgundy/ivory/gold palette or torch mark. The fonts are the exception: on 31 Dec 2026 the user asked for the same fonts as Liberty.
 - **No business age anywhere (18 Dec 2026).** The owner does not want the site to say how long the company has operated. `siteConfig.established`, the "12+ years" stat and the JSON-LD `foundingDate` were removed. Do not re-add "since 2013" or similar.
-- **No AI-made pictures, and no photo that Liberty also uses (1 Jan 2027, user and client).** People in AI pictures are the worst case. Never generate or AI-edit a picture for this site. The 18 owner PNGs in `assets/fleet-source/`, long described here as real photos, are AI-made (they carry an OpenAI signature) and are no longer used. Before adding a photo, compare it with the Liberty site. Never use a photo that carries a stock-agency watermark or another operator's name.
+- **No AI-made pictures, and no photo that Liberty also uses (1 Jan 2027, user and client).** People in AI pictures are the worst case. Never generate or AI-edit a picture for this site. The 18 owner PNGs in `assets/fleet-source/`, long described here as real photos, are AI-made (they carry an OpenAI signature) and are no longer used, except the limousine interior, which the user asked to have back on 1 Jan 2027. Before adding a photo, compare it with the Liberty site. Never use a photo that carries a stock-agency watermark or another operator's name.
 - **Charter and touring stay apart, charter first (1 Jan 2027, client).** On the home page the charter fleet comes right after the hero and touring has its own section further down.
 - **We accept:** Visa, Mastercard, Discover, American Express, and PayPal, in the footer like on Liberty (`siteConfig.paymentMethods`). The fleet FAQ answer reads the same list.
 - **Locations = "exactly same as vanguard"** — all states/cities/connecting pages. Current engine covers this; needs the owner's full city CSV via the ingestion script.
@@ -207,7 +206,7 @@ Eight blog posts, one keyword group each, so they do not compete with each other
 ## Home hero — a photo slideshow, trip starter card on the right (1 Jan 2027)
 
 Three full-width road photos that fade into each other with a slow zoom (`hero-slideshow.tsx`). The first is the coach on the Blue Ridge bridge from the first landing page, which the user asked for by name. A coach cut out of a photo and animated along the road was built first, and the user rejected it as "very pathetic". Never animate a vehicle in the hero again: "animation" means a slideshow.
-- The first photo is AI-made (no people in it). It is the only exception to the AI rule, by the user's own request. The user removed a yellow Yosemite coach photo earlier, so leave it out.
+- The first photo is AI-made (no people in it). It is an exception to the AI rule, by the user's own request. The user removed a yellow Yosemite coach photo earlier, so leave it out.
 - Its coach sits at 68% of the width, where the form is, so its frame is wider than the screen (`frame` in the `slides` list). From `lg` the coach must stay between the text and the form: check 1024, 1280, 1440 and 1920px after changing the form width or the headline.
 - The progress bar's `animationend` moves to the next slide. With reduced motion it does not animate, so the first photo stays. Keep the pause button (WCAG 2.2.2).
 - Only the first photo is in the HTML; the others load after it. Sources are in `assets/photos/hero/`, and `npm run photos` also writes `public/hero/share.jpg`, the default share image.
@@ -280,7 +279,7 @@ US audience, US spelling everywhere. The 177 migrated posts arrived with British
 - JSON-LD: Organization/LocalBusiness site-wide; Service, BreadcrumbList, FAQPage, Article per page type.
 - Location pages must be substantive (unique tokenized intros, nearby-city links, fleet/services blocks) — no thin doorway pages.
 - Sitemap index shards location URLs ≤50k per child sitemap; robots.txt. Currently 16,397 location URLs (one shard) + 80 core URLs.
-- **GeoNames attribution is outstanding.** The city dataset is CC BY 4.0, which requires visible credit. Add a line such as "City data © GeoNames, CC BY 4.0" to the footer or `/locations` before launch — this is a licence obligation, not a nicety.
+- **GeoNames credit sits under the city list on `/locations`**, not in the footer (user request, 1 Jan 2027). The city data is CC BY 4.0, so the credit and its two links must stay somewhere on the site.
 - **Scaled-content risk is live now.** 16k programmatic city pages is the exact pattern Google's scaled-content-abuse policy targets. Mitigations in place: per-city population and real inter-city distances in the copy, a 4-tier scale paragraph, and 720 body-template combinations. If rankings stall or pages get deindexed, the fix is fewer/better pages (raise the population floor in the prep step), not more templates.
 
 ### Structured data / JSON-LD (audited + hardened 13 Aug 2026)
@@ -337,7 +336,7 @@ The written brief asked for 20–30 company hubs; the owner revised the split tw
 - [x] Phase 4 — Blogs (index + detail, Article JSON-LD, rewritten + new SEO posts)
 - [x] Phase 5 — Technical SEO + performance (metadata everywhere, JSON-LD validation, sitemaps, Lighthouse ≥90/95/95)
 - [x] Phase 6 — Final QA (build, link check, no Vanguard tokens, swap-ability confirmed, README)
-- [ ] Coast Road redesign — on branch `redesign/coast-road`, awaiting owner approval before merge
+- [x] Coast Road redesign — merged into `main` and live since 1 Jan 2027
 - [ ] Phase 9 — Blog migration (177 legacy destination guides → 183 posts total). See "Phase 9" below.
 
 ## Phase 4–6 additions

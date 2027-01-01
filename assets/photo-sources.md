@@ -1,6 +1,6 @@
 # Photo sources
 
-Every photo in `public/fleet`, `public/touring`, `public/services`, `public/scenery` and `public/hero`. None is AI-made except the first home hero photo, listed at the end. The twelve `scenery` photos that come from blog posts are listed in `blog-image-sources.md`.
+Every photo in `public/fleet`, `public/touring`, `public/services`, `public/scenery` and `public/hero`. None is AI-made except two, listed at the end. The twelve `scenery` photos that come from blog posts are listed in `blog-image-sources.md`.
 
 ## Unsplash
 
@@ -8,7 +8,6 @@ Unsplash License: free for commercial use, no credit required (https://unsplash.
 
 | File | Page | Photographer |
 |---|---|---|
-| fleet/limousine-toast | https://unsplash.com/photos/person-holding-clear-wine-glass-eiJfBem7cPw | Michael Benz |
 | fleet/limousine-white | https://unsplash.com/photos/a-white-car-parked-on-the-side-of-a-road-x5qgprHf8fI | Richard R |
 | fleet/sedan-black | https://unsplash.com/photos/black-mercedes-benz-c-class-parked-on-road-during-daytime-PKdQIG4goQc | Talia |
 | fleet/sedan-cabin | https://unsplash.com/photos/kia-stinger-interior-with-black-seats-IZgKmbE70gY | Andreas Conrad FrontRowSociety |
@@ -83,5 +82,9 @@ License plates are blurred.
 
 ## Home hero
 
-- hero/blue-ridge-coach: made with AI by the owner in August 2026 for the first landing page. The owner asked for this picture by name on 1 January 2027, so it is the one exception to the rule against AI pictures.
+- hero/blue-ridge-coach: made with AI by the owner in August 2026 for the first landing page. The owner asked for this picture by name on 1 January 2027, as an exception to the rule against AI pictures.
 - hero/bixby-bridge: see "Home hero slideshow" in `blog-image-sources.md`.
+
+## Limousine interior
+
+- fleet/limousine-lounge: made with AI (OpenAI signature in the file), from `assets/fleet-source/stretch-limo-interior.png`. The owner asked on 1 January 2027 to use this earlier picture again.
