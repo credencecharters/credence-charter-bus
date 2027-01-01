@@ -18,7 +18,7 @@ import { ReviewGrid } from "@/components/site/review-card"
 
 const reviewsPath = "/reviews"
 const description =
-  "Read verified customer reviews of Credence Charter Bus for last-minute trips, ADA-accessible transportation, weddings, corporate events, airport transfers, and group travel."
+  "Read customer reviews of Credence Charter Bus for last-minute trips, accessible transportation, weddings, corporate events, and airport transfers."
 
 export const metadata = pageMetadata({
   title: "Credence Charter Bus Reviews",

@@ -11,7 +11,9 @@ export type Service = {
   scene: FleetImage
   intro: string[]
   whatWeHandle: string[]
+  trips: { title: string; body: string }[]
   relatedFleetSlugs: string[]
+  guideSlugs: string[]
 }
 
 export const services: Service[] = [
@@ -37,7 +39,37 @@ export const services: Service[] = [
       "Offsite retreats and team events",
       "Client and investor transportation",
     ],
+    trips: [
+      {
+        title: "Employee shuttle services",
+        body:
+          "A corporate shuttle service takes staff between a train station, a remote parking lot, and the office on a fixed timetable. Employee transportation can run for a single week, by the month, or on a two to three month contract.",
+      },
+      {
+        title: "Conference and convention transportation",
+        body:
+          "Shuttles run between hotels and the convention center in loops, so attendees never wait long. We plan conference transportation around the program, with more vehicles for the opening session and the closing dinner.",
+      },
+      {
+        title: "Executive transportation services",
+        body:
+          "Senior leaders and clients travel by chauffeured sedan or black SUV, and a sprinter van keeps a small executive team together. One coordinator handles the cars and the coaches, so the whole visit sits on one schedule.",
+      },
+      {
+        title: "Company and bank outings",
+        body:
+          "Branch teams and departments ride to a ball game, a golf day, or a holiday dinner in one vehicle. Nobody has to park, and nobody has to drive home afterward.",
+      },
+    ],
     relatedFleetSlugs: ["coach-buses", "mini-buses", "sprinter-vans"],
+    guideSlugs: [
+      "bank-outing-transportation",
+      "monthly-shuttle-bus-rental",
+      "short-term-bus-rental-contracts",
+      "executive-black-car-service",
+      "black-suv-service-for-executives",
+      "corporate-event-transportation-guide",
+    ],
   },
   {
     slug: "event-transportation",
@@ -62,7 +94,34 @@ export const services: Service[] = [
       "Church and community events",
       "Convention and expo shuttles",
     ],
+    trips: [
+      {
+        title: "Event shuttle service",
+        body:
+          "An event shuttle bus runs between a parking area or a hotel and the venue, for as long as the event lasts. We set the number of vehicles from your headcount and the length of the loop.",
+      },
+      {
+        title: "Marathons, races, and festivals",
+        body:
+          "Runners and festival guests need to arrive before the roads close. We plan drop-off points and return times around the event's own traffic plan, which often changes the normal route.",
+      },
+      {
+        title: "Church, nonprofit, and senior group transportation",
+        body:
+          "Congregations, charities, and senior living communities book buses for services, fundraisers, and day trips. Vehicles with wheelchair lifts are available on request.",
+      },
+      {
+        title: "Private event transportation",
+        body:
+          "Family reunions, anniversaries, and birthday parties can hold a bus for the whole evening. Guests travel together, and the vehicle is waiting when the party ends.",
+      },
+    ],
     relatedFleetSlugs: ["coach-buses", "party-buses", "mini-buses"],
+    guideSlugs: [
+      "marathon-transportation-guide",
+      "church-group-transportation-guide",
+      "festival-and-concert-transportation",
+    ],
   },
   {
     slug: "airport-transfers",
@@ -86,7 +145,34 @@ export const services: Service[] = [
       "Meet-and-greet at baggage claim",
       "Crew and team transfers",
     ],
+    trips: [
+      {
+        title: "Airport shuttle bus for groups",
+        body:
+          "A mini bus or an airport charter bus carries 20 to 56 people with their luggage in one trip. It suits conference teams, school groups, and wedding guests who land close together.",
+      },
+      {
+        title: "Vans and black cars",
+        body:
+          "A sprinter van takes 10 to 14 passengers, a black SUV up to 7, and a sedan up to 4. They use the same curb as any other car at most airports, which keeps the pickup short.",
+      },
+      {
+        title: "Hotel shuttle service",
+        body:
+          "Hotels and event planners book a shuttle loop between the airport and the lobby on busy arrival days. Guests receive a timetable, and the front desk gets one number to call.",
+      },
+      {
+        title: "Cruise port transfers",
+        body:
+          "Groups that fly in before a cruise can ride from the airport to the port in one vehicle. Under-bus bays hold the large suitcases that do not fit in a row of taxis.",
+      },
+    ],
     relatedFleetSlugs: ["sprinter-vans", "suvs", "sedans", "mini-buses"],
+    guideSlugs: [
+      "airport-bus-and-van-charter",
+      "black-car-service-guide",
+      "black-suv-service-for-executives",
+    ],
   },
   {
     slug: "sports-team-travel",
@@ -111,7 +197,34 @@ export const services: Service[] = [
       "Equipment and gear hauling",
       "Fan and booster shuttles",
     ],
+    trips: [
+      {
+        title: "Team bus rental for away games",
+        body:
+          "One coach carries the roster, the staff, and the equipment, so everyone is on site for warm-up. Tell us the gear list with the headcount, because bags often decide the size of the bus.",
+      },
+      {
+        title: "School and college athletic teams",
+        body:
+          "Athletic team transportation for schools needs a firm return time and a quote that the district or the athletic department can approve. We itemize each trip for that reason.",
+      },
+      {
+        title: "Tournaments and overnight trips",
+        body:
+          "The bus can stay with the team for the weekend and cover the hotel, the fields, and meals. Long days are planned around the driver's legal hours from the start.",
+      },
+      {
+        title: "Fan transportation",
+        body:
+          "Families and boosters travel on a bus of their own, with a later departure and a relaxed return. The team keeps a quiet ride, and supporters do not have to find stadium parking.",
+      },
+    ],
     relatedFleetSlugs: ["motor-coaches", "mini-buses", "school-buses"],
+    guideSlugs: [
+      "sports-team-travel-guide",
+      "marathon-transportation-guide",
+      "charter-bus-sizes-seating-capacity-guide",
+    ],
   },
   {
     slug: "wedding-transportation",
@@ -135,7 +248,34 @@ export const services: Service[] = [
       "Bachelor and bachelorette outings",
       "End-of-night send-offs",
     ],
+    trips: [
+      {
+        title: "Wedding guest transportation",
+        body:
+          "A wedding shuttle bus runs between the hotel, the ceremony, and the reception. Guests who do not know the area have no directions to follow, and nobody drives after the toast.",
+      },
+      {
+        title: "The couple and the wedding party",
+        body:
+          "A limousine carries up to 10 people for the ceremony and the photos. For a larger wedding party, a sprinter van or a party bus keeps everyone together between locations.",
+      },
+      {
+        title: "Bachelor and bachelorette party transportation",
+        body:
+          "One vehicle stays with the group for the evening, so nobody is left waiting for a ride between stops. Send the list of places, and we will time the route.",
+      },
+      {
+        title: "Rehearsal dinners and farewell brunches",
+        body:
+          "The days around the wedding need rides too. Book them together with the main shuttle, and one coordinator will have the whole weekend on a single schedule.",
+      },
+    ],
     relatedFleetSlugs: ["limousines", "party-buses", "mini-buses", "school-buses"],
+    guideSlugs: [
+      "how-to-rent-a-charter-bus-for-a-wedding",
+      "charter-bus-vs-mini-bus",
+      "how-much-does-it-cost-to-rent-a-charter-bus",
+    ],
   },
   {
     slug: "city-tours",
@@ -160,7 +300,34 @@ export const services: Service[] = [
       "Food and neighborhood tours",
       "Visiting groups, reunions, and conventions",
     ],
+    trips: [
+      {
+        title: "Sightseeing tours with your own driver",
+        body:
+          "A sightseeing charter bus follows your list of stops instead of a fixed loop. You decide how long to stay at each place, and the bus picks you up where you got off.",
+      },
+      {
+        title: "Senior groups and social clubs",
+        body:
+          "Short walks, unhurried boarding, and regular breaks make a day out comfortable. Ask for a vehicle with a wheelchair lift when you request the quote, if anyone in the group needs one.",
+      },
+      {
+        title: "Visitors from out of town",
+        body:
+          "Tour operators and travel planners use city tour transportation for groups that fly in. The same vehicle can cover the airport, the hotel, and the sights over several days.",
+      },
+      {
+        title: "Conference and convention add-ons",
+        body:
+          "An afternoon tour gives attendees a reason to stay an extra day. A mini bus seats 20 to 32 and can stop in streets where a full-size coach cannot wait.",
+      },
+    ],
     relatedFleetSlugs: ["mini-buses", "coach-buses", "sprinter-vans"],
+    guideSlugs: [
+      "chicago-illinois",
+      "philadelphia-pennsylvania",
+      "six-group-trips-worth-chartering-a-bus-for",
+    ],
   },
   {
     slug: "long-distance-charter",
@@ -184,7 +351,34 @@ export const services: Service[] = [
       "Relief drivers and rest compliance on long hauls",
       "Route planning with fuel and meal stops",
     ],
+    trips: [
+      {
+        title: "Interstate bus transportation",
+        body:
+          "A long-distance charter bus crosses state lines without a change of vehicle. Bags stay in the same bay from the first pickup to the last stop.",
+      },
+      {
+        title: "University and alumni travel",
+        body:
+          "College transportation covers academic trips, conferences, and away games. Students can work on the way, because full-size coaches have Wi-Fi and power outlets.",
+      },
+      {
+        title: "Military and government groups",
+        body:
+          "Units, agencies, and their families need group transportation with clear paperwork and fixed times. Send the itinerary and any base access rules with the request, so the driver has them in advance.",
+      },
+      {
+        title: "Multi-city tours",
+        body:
+          "One coach and one plan can link several cities over a week or more. We work out drive days, rest stops, and driver changes before you book the hotels.",
+      },
+    ],
     relatedFleetSlugs: ["motor-coaches", "coach-buses", "sprinter-vans"],
+    guideSlugs: [
+      "how-to-rent-a-charter-bus",
+      "what-a-charter-bus-quote-should-include",
+      "mount-rushmore-south-dakota",
+    ],
   },
   {
     slug: "school-trips",
@@ -208,7 +402,34 @@ export const services: Service[] = [
       "Band, choir, and club travel",
       "Graduation and event transport",
     ],
+    trips: [
+      {
+        title: "School field trip transportation",
+        body:
+          "A school bus rental suits a museum or a park within an hour of campus. It seats 28 to 60 students and has the lowest cost per seat of any vehicle we offer.",
+      },
+      {
+        title: "Longer student trips",
+        body:
+          "For a state capital or an overnight visit, a charter bus with reclining seats and a restroom is easier on students and chaperones. We plan meal stops that can serve a full bus.",
+      },
+      {
+        title: "College and campus visits",
+        body:
+          "Student transportation for campus tours often means three schools in two days. The bus waits during each tour, so the group leaves together and on time.",
+      },
+      {
+        title: "Band, choir, and club travel",
+        body:
+          "Instruments, uniforms, and risers need space of their own. List the large cases with your headcount, and we will check that the luggage bays can hold them.",
+      },
+    ],
     relatedFleetSlugs: ["school-buses", "coach-buses", "mini-buses"],
+    guideSlugs: [
+      "planning-a-school-trip-by-charter-bus",
+      "gettysburg-pennsylvania",
+      "charter-bus-sizes-seating-capacity-guide",
+    ],
   },
 ]
 

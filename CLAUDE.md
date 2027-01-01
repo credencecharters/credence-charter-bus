@@ -52,6 +52,7 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - **Wi-Fi, power outlets, restrooms, seat capacities per vehicle** — `data/fleet.ts` (`capacity`, `amenities`)
 - **Cancellation policy + deposit terms** — `data/faq.ts`
 - **Everything on `/touring`** — bed counts, equipment lists, trailer sizes and "All 50 states" in `data/touring.ts` came from the owner's Liberty site. Confirm that Credence offers the same vehicles.
+- **Monthly bookings, 2 to 3 month contracts, and government, military and cruise port trips** — `data/services.ts`, `app/services/page.tsx` and the two contract posts. Confirm that Credence takes this work.
 - **Booking lead time "4–8 weeks"** — `data/faq.ts`, `data/blogs.ts`
 
 ### 3. Placeholder content — REVIEW
@@ -202,6 +203,13 @@ Eight blog posts, one keyword group each, so they do not compete with each other
 - They carry `"topic": "touring"`. That field sends the closing banner to the touring form, keeps them out of the home page list (charter first), and switches `check-blogs.mjs` to the touring standard (tour bus phrases, `/touring/` links, `/touring#touring-quote`).
 - Bed counts, features, and trailer sizes must match `src/data/touring.ts`. If that file changes, change the posts.
 - `festival-and-concert-transportation` names real festivals and their locations. Do not suggest that any of them works with Credence.
+
+## Service guides and deeper service pages (1 Jan 2027)
+Nine blog posts on topics the user supplied, one search intent each: `bank-outing-transportation`, `sports-team-travel-guide`, `marathon-transportation-guide`, `airport-bus-and-van-charter`, `monthly-shuttle-bus-rental` (rolling), `short-term-bus-rental-contracts` (fixed 2 to 3 months), and three on black cars: `black-car-service-guide` (what it is), `executive-black-car-service` (for the assistant who books) and `black-suv-service-for-executives` (SUV against sedan and van). Do not add a second post on any of these.
+- The black car posts carry `"topic": "executive"`. That gives them their own phrase check in `check-blogs.mjs` and, like touring, keeps them out of the home page list.
+- Each service in `src/data/services.ts` has `trips` (four titled paragraphs) and `guideSlugs` (posts shown as cards). The pages had about 200 words before. Keep the number of guides at three or six, so the row is full.
+- The keyword list from the client ("SEO (1).docx", 228 phrases) is covered where it reads naturally. Do not paste in the rest. "Near me" phrases match by the searcher's location, not by page text.
+- Every photo has alt text, the closing banner and gallery thumbnails included (user request). Most migrated blog pictures still only repeat the post title.
 
 ## Assets
 - `assets/photos/` holds the source photos, `assets/photo-sources.md` and `assets/blog-image-sources.md` where each one came from. Add a line when adding a photo.

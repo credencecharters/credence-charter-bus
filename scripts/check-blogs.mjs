@@ -116,11 +116,17 @@ const TOURING_STANDARD = {
   vehicles: "/touring/",
   quote: "/touring#touring-quote",
 }
+const EXECUTIVE_STANDARD = {
+  phrase: /black car|black suv|executive (?:sedan|suv|transportation)/i,
+  vehicles: "/fleet/",
+  quote: "/quote",
+}
+const STANDARDS = { touring: TOURING_STANDARD, executive: EXECUTIVE_STANDARD }
 
 function seoIssues(post) {
   const issues = []
   const { phrase, vehicles, quote } =
-    post.topic === "touring" ? TOURING_STANDARD : CHARTER_STANDARD
+    STANDARDS[post.topic] ?? CHARTER_STANDARD
   const blocks = post.body ?? []
   const text = blocks
     .map((b) => (b.type === "ul" ? b.items.join(" ") : b.text))

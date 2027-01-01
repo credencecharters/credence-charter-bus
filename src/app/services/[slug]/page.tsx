@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 import { siteConfig } from "@/config/site";
+import { getBlogSummary } from "@/data/blogs";
 import { getFleetCategory } from "@/data/fleet";
 import { getService, services } from "@/data/services";
 import { breadcrumbJsonLd, JsonLd, serviceJsonLd } from "@/lib/jsonld";
@@ -9,6 +10,7 @@ import { pageMetadata } from "@/lib/seo";
 import { CheckList } from "@/components/ui/check-list";
 import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
+import { BlogCardGrid } from "@/components/site/blog-card-grid";
 import { CtaBand } from "@/components/site/cta-band";
 import { FleetGrid } from "@/components/site/fleet-grid";
 import { PageHero } from "@/components/site/page-hero";
@@ -41,6 +43,9 @@ export default async function ServicePage({ params }: Props) {
   const relatedFleet = service.relatedFleetSlugs
     .map(getFleetCategory)
     .filter((category) => category !== undefined);
+  const guides = service.guideSlugs
+    .map(getBlogSummary)
+    .filter((post) => post !== undefined);
 
   return (
     <>
@@ -87,10 +92,32 @@ export default async function ServicePage({ params }: Props) {
       </Section>
       <Section className="bg-secondary">
         <Container>
+          <SectionHeading title="Trips we plan" />
+          <ul className="mt-10 grid gap-5 md:grid-cols-2">
+            {service.trips.map((trip) => (
+              <li
+                key={trip.title}
+                className="rounded-xl bg-card p-6 ring-1 ring-border"
+              >
+                <h3 className="text-xl">{trip.title}</h3>
+                <p className="mt-3 text-muted-foreground">{trip.body}</p>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </Section>
+      <Section>
+        <Container>
           <SectionHeading
             title={`Popular choices for ${service.name.toLowerCase()}`}
           />
           <FleetGrid categories={relatedFleet} />
+        </Container>
+      </Section>
+      <Section className="bg-secondary">
+        <Container>
+          <SectionHeading title="Planning guides" />
+          <BlogCardGrid posts={guides} heading="h3" />
         </Container>
       </Section>
       <CtaBand

@@ -16,7 +16,10 @@ function CtaBand({
     <section className="relative overflow-hidden bg-primary-deep">
       <div className="relative aspect-7/4 md:absolute md:inset-y-0 md:right-0 md:aspect-auto md:w-full md:max-w-[73rem]">
         <Photo
-          {...withPreview({ src: "/fleet/motor-coach-wide.webp", alt: "" })}
+          {...withPreview({
+            src: "/fleet/motor-coach-wide.webp",
+            alt: "White motor coach parked outside a garage",
+          })}
           fill
           sizes="(min-width: 1314px) 1314px, 168vw"
           className="bg-right object-right md:bg-[46%_50%] md:object-[46%_50%]"

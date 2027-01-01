@@ -1,5 +1,23 @@
 [
   {
+    "slug": "airport-bus-and-van-charter",
+    "title": "Getting a Group to the Airport: Bus and Van Charter Guide",
+    "seoTitle": "Airport Charter Bus & Van Rental: Group Transfer Guide",
+    "excerpt": "How to get a group to the airport by van or charter bus: vehicle sizes, luggage, when to leave, pickup rules and flights that land apart.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/scenery/airport-travelers.webp",
+      "alt": "Two travelers walking past the windows of an airport terminal",
+      "width": 1800,
+      "height": 1200
+    },
+    "source": "original"
+  },
+  {
     "slug": "band-equipment-trailer-rental",
     "title": "Band Trailer Rental: What Fits in a 6 × 12 or a 7 × 14",
     "seoTitle": "Band Trailer Rental: Enclosed Trailers for Tour Bus Gear",
@@ -13,6 +31,62 @@
     "heroImage": {
       "src": "/touring/trailer-enclosed.webp",
       "alt": "Black enclosed cargo trailer with a side door and two axles on a gravel lot",
+      "width": 1800,
+      "height": 1200
+    },
+    "source": "original"
+  },
+  {
+    "slug": "bank-outing-transportation",
+    "title": "Bank Outing Transportation: Planning a Day Out for Your Team",
+    "seoTitle": "Bank Outing Bus Rental: Plan a Bank Employee Outing",
+    "excerpt": "Planning a bank outing? How to book a charter bus for branch teams, pick the right vehicle, set pickup points and get staff home on time.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/services/coach-passengers-sunset.webp",
+      "alt": "Passengers riding together on a coach as the sun sets",
+      "width": 1800,
+      "height": 1200
+    },
+    "source": "original"
+  },
+  {
+    "slug": "black-car-service-guide",
+    "title": "Black Car Service Explained: What It Is and How to Book It",
+    "seoTitle": "Black Car Service: What It Is and How to Book It",
+    "excerpt": "What black car service means, how it differs from a taxi or a rideshare, which black car fits your trip, and what to send when you book.",
+    "date": "2027-01-01",
+    "topic": "executive",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/fleet/sedan-black.webp",
+      "alt": "Black Cadillac sedan parked in front of city buildings",
+      "width": 1800,
+      "height": 1201
+    },
+    "source": "original"
+  },
+  {
+    "slug": "black-suv-service-for-executives",
+    "title": "Black SUV Service for Executives: When to Choose One",
+    "seoTitle": "Black SUV Service for Executives: When to Choose One",
+    "excerpt": "When black SUV service beats a sedan or a van for executives: passenger and luggage limits, airport runs, client visits and multi-car days.",
+    "date": "2027-01-01",
+    "topic": "executive",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/fleet/suv-black.webp",
+      "alt": "Black Chevrolet Suburban waiting at the curb of a tree-lined street",
       "width": 1800,
       "height": 1200
     },
@@ -34,6 +108,25 @@
       "alt": "Silver star coach parked in front of tall green trees",
       "width": 1800,
       "height": 1202
+    },
+    "source": "original"
+  },
+  {
+    "slug": "executive-black-car-service",
+    "title": "Black Car Service for Senior Executives: An Assistant's Guide",
+    "seoTitle": "Executive Black Car Service for Senior Executives",
+    "excerpt": "How to arrange executive black car service for senior leaders: roadshows, board days, airport pickups, privacy, and a brief chauffeurs can use.",
+    "date": "2027-01-01",
+    "topic": "executive",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/scenery/brooklyn-bridge-traffic.webp",
+      "alt": "Evening traffic leaving the New York financial district by the Brooklyn Bridge",
+      "width": 1800,
+      "height": 1013
     },
     "source": "original"
   },
@@ -76,6 +169,60 @@
     "source": "original"
   },
   {
+    "slug": "marathon-transportation-guide",
+    "title": "Marathon Transportation: Getting Runners to the Start Line",
+    "seoTitle": "Marathon Transportation: Charter Bus Guide for Runners",
+    "excerpt": "How running clubs, charity teams and race directors use a charter bus for marathon day: start line drop-offs, gear, timing and the ride home.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/services/school-bus-row.webp",
+      "alt": "Row of yellow school buses parked and ready to load",
+      "width": 1460,
+      "height": 969
+    },
+    "source": "original"
+  },
+  {
+    "slug": "monthly-shuttle-bus-rental",
+    "title": "Monthly Bus and Shuttle Bookings: How They Work",
+    "seoTitle": "Monthly Bus Rental: Shuttle Service With a Driver",
+    "excerpt": "How monthly bus rental with a driver works: who uses it, how to plan the route and timetable, what to ask about price, and how to start.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/services/staff-shuttle.webp",
+      "alt": "White shuttle bus parked in an open lot",
+      "width": 1024,
+      "height": 682
+    },
+    "source": "original"
+  },
+  {
+    "slug": "short-term-bus-rental-contracts",
+    "title": "Two and Three Month Bus Contracts: A Practical Guide",
+    "seoTitle": "2–3 Month Bus Rental Contracts for Short-Term Shuttles",
+    "excerpt": "When a 2 to 3 month bus rental contract makes sense, what the agreement should cover, and how to plan vehicles and drivers for a fixed term.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/fleet/coach-bus-cabin.webp",
+      "alt": "Rows of dark reclining seats inside an empty coach bus",
+      "width": 1024,
+      "height": 682
+    },
+    "source": "original"
+  },
+  {
     "slug": "sleeper-bus-rental-guide",
     "title": "What Is a Sleeper Bus? A Look Inside a Coach With Beds",
     "seoTitle": "Sleeper Bus Rental Guide: Bunks, Showers & Layouts",
@@ -91,6 +238,24 @@
       "alt": "Front lounge of a sleeper bus with black leather sofas and a table",
       "width": 1200,
       "height": 800
+    },
+    "source": "original"
+  },
+  {
+    "slug": "sports-team-travel-guide",
+    "title": "Sports Team Travel: A Planning Guide for Coaches and Managers",
+    "seoTitle": "Sports Team Travel: Charter Bus Guide for Coaches",
+    "excerpt": "A working guide to sports team travel by charter bus: which vehicle fits the roster and gear, when to leave, and how to book a full season.",
+    "date": "2027-01-01",
+    "state": "",
+    "stateAbbr": "",
+    "stateSlug": "",
+    "stateRegion": "",
+    "heroImage": {
+      "src": "/services/baseball-lineup.webp",
+      "alt": "Baseball team standing along the foul line before a game",
+      "width": 1800,
+      "height": 1440
     },
     "source": "original"
   },

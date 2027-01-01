@@ -19,7 +19,7 @@ import { VehicleFilter } from "@/components/site/vehicle-filter";
 export const metadata = pageMetadata({
   title: "Charter Bus Rental Fleet — Coaches, Mini Buses & Vans",
   description:
-    "Motor coaches, coach buses, mini buses, sprinter vans, party buses, limousines, SUVs, and sedans — every charter bus rental includes a professional driver and a clear, itemized quote.",
+    "Coaches, mini buses, sprinter vans, party buses, limousines, SUVs, and sedans. Every charter bus rental comes with a professional driver and an itemized quote.",
   path: "/fleet",
 });
 
@@ -63,7 +63,7 @@ export default function FleetPage() {
           type: "CollectionPage",
           name: "Charter Bus Rental Fleet — Coaches, Mini Buses & Vans",
           description:
-            "Motor coaches, coach buses, mini buses, sprinter vans, party buses, limousines, SUVs, and sedans — every charter bus rental includes a professional driver and a clear, itemized quote.",
+            "Coaches, mini buses, sprinter vans, party buses, limousines, SUVs, and sedans. Every charter bus rental comes with a professional driver and an itemized quote.",
           path: "/fleet",
           breadcrumbPath: "/fleet",
         })}

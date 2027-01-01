@@ -129,7 +129,6 @@ function FleetGallery({
             >
               <Photo
                 {...image}
-                alt=""
                 width={320}
                 height={213}
                 sizes="160px"
