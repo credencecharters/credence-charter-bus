@@ -60,7 +60,6 @@ Written as plausible marketing copy; none confirmed by the client. If any is unt
 - **Blog author** — renders "By the {siteConfig.name} team"; swap if real bylines are wanted.
 - **Locations dataset** (`data/locations/locations.json`) — now the full national set: 16,397 cities / 50 states + DC, built from GeoNames on 1 Aug 2026. **Attribution is a licence condition** (see SEO rules below).
 - **Fleet + service descriptions** — original copy written for this site (intentionally not copied from the model site); owner should approve wording.
-- **Logo** — shield cut by one road line, drawn 31 Dec 2026 (see "Brand logo" below). Owner has not signed it off yet.
 - **Vehicle photos** — 23 came from the owner. Swap in photos of Credence's own vehicles when they exist. `assets/photo-sources.md` lists every photo.
 - **AI pictures in the destination guides** — the ported blog posts in `public/blogs/` still use about 350 AI-made images. Everything else on the site is a real photo, except the first home hero slide and the limousine interior.
 - **Quote delivery — wired to Resend 8 Aug 2026, verified end-to-end.** All seven forms email `siteConfig.email`; the first six confirmed `delivered` by the Resend API, the touring form not yet sent for real, so `info@credencecharterbus.com` is a live mailbox (it accepted the mail), not just a placeholder. **`RESEND_API_KEY` must be set in the environment** (`.env.local` locally, host env vars in production) or submissions silently fall back to a console log — see "Form delivery" below.
@@ -263,13 +262,13 @@ The Charter Buses card (40–56) duplicated Motor Coaches (50–56) + Coach Buse
 
 ## Brand logo
 
-A solid shield ("credence" means trust) cut by one winding road line, with "CREDENCE" in thin Roman capitals and "CHARTER BUS" in small spaced letters below. The user asked for "simple sleek" with Liberty's logo as the bar, and **no bus in the logo** (31 Dec 2026). It has to look like the mark of a long-established company without saying so (no dates, no "since"). Rejected before it: a letter C holding a coach, a letter C drawn as a road, and a shield holding a coach. Keep it to one plain symbol, no letter tricks.
+A steering wheel whose lower spoke is a road, with "CREDENCE" in thin Roman capitals and "CHARTER BUS" in small spaced letters beside it. The user chose it on 1 Jan 2027 from the 24 options in `../logo-options/` (option 3, "Driver's Wheel"). It replaced the shield with a road line. Rules that still hold: simple and sleek, **no bus in the logo**, no dates and no "since".
 
-Hand-kept sources in `public/brand/`, with the name as outlines (Marcellus and DM Sans, both OFL), so no logo font loads:
-- `credence-logo.svg` — header and mobile drawer
-- `credence-logo-light.svg` — footer, the same drawing in white and `--accent`
-- `credence-logo-stacked.svg` — source of `logo-square.png`
-- `credence-mark.svg` — white shield on navy for icon sizes, with a wider road line so it stays open at 16px
+Hand-kept sources in `public/brand/`, with the name as outlines (Marcellus and DM Sans, both OFL), so no logo font loads. Browsers keep these files for a day, so a changed logo needs new file names:
+- `credence-wheel-logo.svg` — header and mobile drawer
+- `credence-wheel-logo-light.svg` — footer, the same drawing in white and `--accent`
+- `credence-wheel-logo-stacked.svg` — source of `logo-square.png`
+- `credence-wheel-mark.svg` — white wheel on navy for icon sizes
 
 `npm run logo` (`scripts/prepare-logo.mjs`) writes the derived files, never hand-edited: `src/app/icon.png` (480), `src/app/favicon.ico` (16/32/48), `src/app/apple-icon.png` (180), and `public/brand/logo-square.png` (512, white ground), the stable URL for `src/lib/jsonld.tsx`'s Organization `logo`.
 
@@ -280,7 +279,7 @@ Google only accepts a search-results favicon whose edge is a **multiple of 48px*
 Google stores its **own** copy of a crawled favicon on `t2.gstatic.com` and serves that in results for weeks — deploying a new file changes nothing until Google recrawls the home page. Inspect what Google actually holds with `https://www.google.com/s2/favicons?domain=<domain>&sz=128`; it renders server-side, so no local cache is involved and switching browsers proves nothing. Measured 26 Aug 2026: still the pre-23-Aug art, three days after the new mark went live. Budget 1–4 weeks and set expectations with the owner up front — this reliably reads as "the fix didn't work".
 
 ### Lockup + the 320px constraint
-The full logo shows at every width. The name is small next to the shield on purpose (user, 31 Dec 2026: "CREDENCE its very big"): on desktop its capitals are 20px tall, like the name on the Liberty site. Below 360px the logo drops to `w-32` and the Menu button loses its icon, which is what makes both fit; with seven tabs the desktop nav needs 1152px, so it starts at the `nav:` breakpoint (72rem, set in `globals.css`), not `lg`. Below that the Menu button shows. From `nav` to `xl` the logo steps down to `w-38` and the tab and button padding tighten, so "Get a Free Quote" stays on one line. An eighth tab will not fit. On desktop a tab with a menu is a link plus a chevron button, as on the Liberty site (user request, 31 Dec 2026): a click opens the page, hover or the chevron opens the menu. The panel also follows Liberty at the user's request: it hangs from the bottom edge of the header, with names, capacities, thin lines, and a strip with two links. Fleet has three columns and lines up with its tab, because a centered panel would run off the left side at 1152px. The panels stay in the HTML while closed, so their links set `prefetch` only while open. In the drawer the whole row toggles. `mobile-nav.tsx` repeats the 72rem in a media query; change both. Re-run the responsive overflow audit after changing the logo, header gaps, or the Menu button.
+The full logo shows at every width. The name is small next to the wheel on purpose (user, 31 Dec 2026: "CREDENCE its very big"): on desktop its capitals are 20px tall, like the name on the Liberty site. Below 360px the logo drops to `w-32` and the Menu button loses its icon, which is what makes both fit; with seven tabs the desktop nav needs 1152px, so it starts at the `nav:` breakpoint (72rem, set in `globals.css`), not `lg`. Below that the Menu button shows. From `nav` to `xl` the logo steps down to `w-38` and the tab and button padding tighten, so "Get a Free Quote" stays on one line. An eighth tab will not fit. On desktop a tab with a menu is a link plus a chevron button, as on the Liberty site (user request, 31 Dec 2026): a click opens the page, hover or the chevron opens the menu. The panel also follows Liberty at the user's request: it hangs from the bottom edge of the header, with names, capacities, thin lines, and a strip with two links. Fleet has three columns and lines up with its tab, because a centered panel would run off the left side at 1152px. The panels stay in the HTML while closed, so their links set `prefetch` only while open. In the drawer the whole row toggles. `mobile-nav.tsx` repeats the 72rem in a media query; change both. Re-run the responsive overflow audit after changing the logo, header gaps, or the Menu button.
 
 ## American English — audited clean 7 Aug 2026
 

@@ -3,8 +3,8 @@ import Image from "next/image"
 import { siteConfig } from "@/config/site"
 
 const logoSrc = {
-  dark: "/brand/credence-logo.svg",
-  light: "/brand/credence-logo-light.svg",
+  dark: "/brand/credence-wheel-logo.svg",
+  light: "/brand/credence-wheel-logo-light.svg",
 }
 
 function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
@@ -12,7 +12,7 @@ function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
     <Image
       src={logoSrc[tone]}
       alt={siteConfig.name}
-      width={367}
+      width={377}
       height={100}
       unoptimized
       loading={tone === "dark" ? "eager" : "lazy"}

@@ -6,8 +6,8 @@ import sharp from "sharp"
 
 const here = dirname(fileURLToPath(import.meta.url))
 const root = resolve(here, "..")
-const markFile = resolve(root, "public/brand/credence-mark.svg")
-const stackedLogoFile = resolve(root, "public/brand/credence-logo-stacked.svg")
+const markFile = resolve(root, "public/brand/credence-wheel-mark.svg")
+const stackedLogoFile = resolve(root, "public/brand/credence-wheel-logo-stacked.svg")
 const iconFile = resolve(root, "src/app/icon.png")
 const faviconFile = resolve(root, "src/app/favicon.ico")
 const appleIconFile = resolve(root, "src/app/apple-icon.png")

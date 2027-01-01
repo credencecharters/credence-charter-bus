@@ -37,17 +37,13 @@ No layout changes needed either way.
 
 ## Swap the logo
 
-Replace **`public/logo.png`** with the new artwork, then run:
+The sources are the four `credence-wheel-*.svg` files in `public/brand/`: the header logo, the light version for the footer, the stacked version, and the icon. Save new artwork under new file names, update the names in `src/components/site/logo.tsx` and `scripts/prepare-logo.mjs`, then run:
 
 ```bash
 npm run logo
 ```
 
-That regenerates all three derived files — `public/brand/logo-mark.png` (transparent, used in the header, mobile drawer, and footer) plus `src/app/icon.png` and `src/app/apple-icon.png` (browser and iOS icons). Don't edit those by hand; they're overwritten on every run.
-
-The source must be artwork on a **flat, opaque background**. The script cuts it by flooding inward from the edges, so a colour the background shares with the artwork's interior is preserved rather than punched out. A source that is *already* transparent is rejected with an explanatory error rather than processed into garbage.
-
-The current mark contains no company name, so `<Logo />` renders it beside the "Credence / CHARTER BUS" wordmark. If you supply a full lockup that already includes the name, drop the wordmark half from `src/components/site/logo.tsx`.
+That writes `src/app/icon.png`, `src/app/favicon.ico`, `src/app/apple-icon.png` and `public/brand/logo-square.png`. Don't edit those by hand.
 
 ## Ingest the full city list (location pages)
 
