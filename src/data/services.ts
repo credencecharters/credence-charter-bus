@@ -28,7 +28,7 @@ export const services: Service[] = [
       src: "/services/staff-shuttle.webp",
       alt: "White shuttle bus parked in an open lot",
     },
-    scene: scenery.businessMeeting,
+    scene: scenery.conferenceRoom,
     intro: [
       "When a team needs to be somewhere, the transportation should be the one thing nobody has to think about. We handle employee shuttles, offsite retreats, conference transfers, and investor days for companies of every size.",
       "One coordinator, one invoice, and a driver who's briefed on your schedule. Recurring routes and last-minute changes are both part of the job.",
@@ -83,7 +83,7 @@ export const services: Service[] = [
       alt: "Concert crowd with raised hands in front of a lit stage",
       position: "50% 70%",
     },
-    scene: scenery.chicagoFerrisWheel,
+    scene: scenery.navyPierWheel,
     intro: [
       "Big events come with parking headaches, staggered arrivals, and someone always running late. A dedicated bus solves all three: your group leaves together, arrives together, and gets picked up at the door when it's over.",
       "We plan pickup points, timing, and routes around your event so the ride is part of the fun rather than a logistics problem.",
@@ -192,7 +192,7 @@ export const services: Service[] = [
       alt: "Baseball team lined up on the field before a game",
       position: "50% 85%",
     },
-    scene: scenery.fieldOfDreams,
+    scene: scenery.ballparkAtDusk,
     intro: [
       "Coaches have enough to manage on game day. We move teams, equipment, and support staff to venues on time, with luggage bays that swallow gear bags and drivers who know stadium access routes.",
       "Single games, weekend tournaments, or a full season schedule — we build the transportation plan around your fixture list.",
@@ -243,7 +243,7 @@ export const services: Service[] = [
       src: "/services/wedding-limousine.webp",
       alt: "White stretch limousine outside a stone estate",
     },
-    scene: scenery.weddingCouple,
+    scene: scenery.weddingParty,
     intro: [
       "A wedding runs on a timeline, and transportation is the thread that holds it together. We shuttle guests between hotels, ceremony, and reception, and carry the wedding party in style.",
       "Your coordinator gets a single point of contact and a schedule built around the day — first look to last dance.",
@@ -406,7 +406,7 @@ export const services: Service[] = [
       src: "/services/school-bus-row.webp",
       alt: "Row of yellow school buses parked beside trees",
     },
-    scene: scenery.mountRushmore,
+    scene: scenery.lincolnMemorial,
     intro: [
       "Schools need transportation that's safe, punctual, and easy to book with an approval chain in mind. Our drivers are vetted and experienced with student groups, and our quotes are itemized for administrators.",
       "From single-day field trips to overnight academic travel, we plan routes, rest stops, and chaperone seating with the school's requirements up front.",

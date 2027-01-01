@@ -853,7 +853,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Sprinter van seats seen through the open side door",
       },
     },
-    scene: scenery.friendsAtSunset,
+    scene: scenery.groupHike,
     featured: true,
     seo: {
       onBoard: [
@@ -1091,7 +1091,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "School bus aisle with bench seats on both sides",
       },
     },
-    scene: scenery.gettysburg,
+    scene: scenery.gettysburgMemorial,
     featured: false,
     seo: {
       onBoard: [
@@ -2007,7 +2007,7 @@ export const fleetCategories: FleetCategory[] = [
         alt: "Sedan interior with black leather front seats",
       },
     },
-    scene: scenery.philadelphiaSkyline,
+    scene: scenery.philadelphiaMuseum,
     featured: false,
     seo: {
       onBoard: [

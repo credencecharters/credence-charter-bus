@@ -101,6 +101,15 @@
    1800
   ]
  },
+ "/scenery/ballpark-at-dusk.webp": {
+  "preview": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABwBACdASogABUAPu1kqU4ppaOiMAgBMB2JaAAAXJk5e8jntMiajrC8YZgIAAD8e83cTCAzLxazIsC//ieV/z95AMXGlf9gvQy/Z0h0BOfcq9tztoDEDf8O1o5w/tEiXTfOtBaaspPggslgVOVE+AGrbyAAAA==",
+  "widths": [
+   828,
+   1280,
+   1920,
+   2400
+  ]
+ },
  "/scenery/band-on-stage.webp": {
   "preview": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABwAwCdASogABQAPu1kqU2ppaQiMAgBMB2JZACdACljahgjQwAA/u7kIaLz1DHMny41rECEHJZomwZaXAgkMUSblB5hqj0Q5PEFNC6a+AqojYxXyKQj6fEWzmWuVTep1HuFXDHlP4Sg8saX9NhV0YAA",
   "widths": [
@@ -128,13 +137,6 @@
    1800
   ]
  },
- "/scenery/business-meeting.webp": {
-  "preview": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADQBACdASogABUAPuVep02pJSOiMAwBIByJYwAANouKyv2Rbllt6LfFs2QqOGJ/pgD7Qc3ACTIQnC4Vhne3JquP+n56IYIetd8DzJnRyl+fRsuWlNcRjcFrunLkNOEOdzHWJas7hAAiLTeWRjWnQzMajXrxDPF0U6c/PH5JQqYVLju2IqmQAA==",
-  "widths": [
-   828,
-   960
-  ]
- },
  "/scenery/canyon-road-dusk.webp": {
   "preview": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBQCdASogABgAPu1krU+ppSQiMBgIATAdiWMAsR+AgLdY/Kc+lLv8gtAYa/7ngSbygAD+Utfr2BNQw3dMNo/jZw0oyr6USDsrc4UZ7jYavHGGRMgg3ild1Th4wQLt+AbAr6o11JL8RxsfGMGr5Ij2MAA=",
   "widths": [
@@ -144,18 +146,13 @@
    1800
   ]
  },
- "/scenery/chicago-cloud-gate.webp": {
-  "preview": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwBACdASogABUAPu1mq1AppSOisBgIATAdiWMAqPQPR+1/fMRjyuo+6LaLNcBGPOAA/CrG1lhPBpzwJbVyudDnNCvMjqxWPGh5AxKeljNpiVE9nJorXNosEi7RLl5/njB3akAwTcX1KfK202vfMpHxTMHxcqmoi15HLO4gelF9EcrnQsbAodwcAxA4kQAA",
+ "/scenery/cloud-gate-crowd.webp": {
+  "preview": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABQBQCdASogABkAPu1mrU2ppaSiMAgBMB2JQBOl/MA0ejPQr+MLbduinySn7wuw1yLHLoAA/oZPnIVqm0dPyZFFbg09e+xe+so2qNbWq8Pj3WrP0DcGGZ1CyyQ7KJC6SHwn7Yj2ZDuiSX/6Gtz+4EMA6WTmybT0aVuuPyVkGu0Ejv+OZgJBISwWnm0gIt15wj/qJQAA",
   "widths": [
    828,
-   1024
-  ]
- },
- "/scenery/chicago-ferris-wheel.webp": {
-  "preview": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQBACdASogABUAPu1wr1EppqQiqAqpMB2JZwAAKt33Oljvkk5BPtaCa2jxvl7xtAD+R7tJsNVOoZbn0GdnjKXjXbWO6ROOAmihcPb7m1qBPR45RaElxI61mJRgahLer9m5mKoO1Q1sAAAA",
-  "widths": [
-   828,
-   1024
+   1280,
+   1920,
+   2400
   ]
  },
  "/scenery/coast-highway.webp": {
@@ -165,6 +162,15 @@
    1280,
    1536,
    1800
+  ]
+ },
+ "/scenery/conference-room.webp": {
+  "preview": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACQBQCdASogABUAPt1UpE2opKOiN/qoARAbiUAWIZ3QXZ/FNX990VioUSY8aSnJq7Ml3Uu9gAD+1J956o+6pk6YdlJ4tmntUBoXaNKIzJ5aqhqWgZGjaOeZuZFe2cQQUiJbytLvTgrCuQdMnuPT6fUGHb+W07OyYpcIA2jvEGMkNhuu1ypwVPhqF1VPkAAA",
+  "widths": [
+   828,
+   1280,
+   1920,
+   2400
   ]
  },
  "/scenery/desert-boulders.webp": {
@@ -194,13 +200,6 @@
    1800
   ]
  },
- "/scenery/field-of-dreams.webp": {
-  "preview": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwBACdASogABQAPu1gp02ppaMiMAgBMB2JQBbZA8SzCoEcqX9CEeiJPQrTukkAAP6NOujPajRCxW0Q4iEuMmhjdGyfdy2uP2jtESZdwCrX6Z0PDgioymPwDUviLs4Wz5kN12+m8oSwAAAA",
-  "widths": [
-   828,
-   1024
-  ]
- },
  "/scenery/friends-at-sunset.webp": {
   "preview": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASogABMAPuVipE2pJaMiMAwBIByJQBXHqYA9uUXS8Go7UIF33YAA/qI2/JKP7hLg8UAEDAAun9Htv+fkGQ4LJE83HRe/KpMYbawHvrMOlbzrS6Tj5yGBIAAA",
   "widths": [
@@ -208,15 +207,26 @@
    960
   ]
  },
- "/scenery/gettysburg.webp": {
-  "preview": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASogABUAPuFcqE2opSQiMAwBEBwJYgBTAAY6nbhpmvgSL4uqCAD+dBrsUs64T7UsA+eEsTNqQkkzsl9dF1uWLs146cLuc3sDI0odhlF67vB2a3koWopKB+MWvPiB8+cwyhiRbqwLVcd2UC/sJqn2gAAA",
+ "/scenery/gettysburg-memorial.webp": {
+  "preview": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQBACdASogABUAPu1ur1IppiQiqAgBMB2JYgCdMzQ00GuTUgKWlgUmfpx0c914CAD+303kr/lksrJabJu2YmhjKXpHLgNEi3fIV1vB0nypiZUAFNJ154Nr4Rs+NouhPLL8LJ/PVOTdUE4A",
   "widths": [
    828,
-   1024
+   1280,
+   1920,
+   2400
   ]
  },
  "/scenery/glacier-peaks.webp": {
   "preview": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABQBQCdASogABYAPu1mq04ppaQiMAgBMB2JZgCdMt8DTiIaXBgBunpZjFuAFpNHI4HwPQAA/udkUVNV6sjTwsDWUZpeDplbpYOIoxQUoOaWkxo/AME7YZm7WaRhmb9qdKD+Wq4ywUFBUIUU3gZXr/0cSd0fWH6fhN98Xw7AAAA=",
+  "widths": [
+   828,
+   1280,
+   1920,
+   2400
+  ]
+ },
+ "/scenery/group-hike.webp": {
+  "preview": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABQBACdASogABUAPulgqk2pJaQiN/VYASAdCUAW2QXaATGhgMYFslVoL5aAAP7jRP9Kgm2+3vyATnO2Z0n4ieycWfuWlTR8SjCfp+BXZwC++r61GOMtlny3Dr65+dNOGgVlXIyZq21QD9PI9wAAAA==",
   "widths": [
    828,
    1280,
@@ -260,6 +270,15 @@
    1800
   ]
  },
+ "/scenery/lincoln-memorial.webp": {
+  "preview": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBQCdASogABkAPulkp02pJiOiMAwBIB0JYwCw7CHHTPwapITNEqmALObecdjdVlBFMAD+wwX0dblfh+Z5QczIhvPRwmWh/Ktfg0u03EbMZVv80+Zwz+XMzAw5yU5d1yaIFWb6Ff+5c4N2YqVy055YKgWustykY2S4cLoAAAA=",
+  "widths": [
+   828,
+   1280,
+   1920,
+   2400
+  ]
+ },
  "/scenery/monument-valley-road.webp": {
   "preview": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwBACdASogABUAPuFcqk2opSQiMAwBEBwJQBibBD4KyDCaMbktLrVc+NPq3wzIAP7gfXFGSImhrZHcOFgRSlIR7PMBN2RQ/G9GA8c6tiLRXbiPD3A/RKcQoejyEOvAY1nY6AYAAAA=",
   "widths": [
@@ -267,13 +286,6 @@
    1280,
    1536,
    1800
-  ]
- },
- "/scenery/mount-rushmore.webp": {
-  "preview": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQBQCdASogABUAPu1kqU4ppaOiMAgBMB2JYwC2yCPthEoEfnnGqPjupRbyju2csPgY0GgA/pAVQzxrnLu7pReHWSZB54CGX1Mv0YW9YAnRWfDUpiAoM74d1AEp1Pw5I5lQbrCiK6IAAA==",
-  "widths": [
-   828,
-   1024
   ]
  },
  "/scenery/mount-rushmore-blue-sky.webp": {
@@ -294,6 +306,15 @@
    1800
   ]
  },
+ "/scenery/navy-pier-wheel.webp": {
+  "preview": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwBQCdASogABIAPuFUpk2opCOiN/qoARAcCWUAuzOhwvAaFFd/Gsyu3waucESsXiOouAD+1LfUKoueGamj1tYrhPEtFCC0Ey7O0A/yiLV5UgHgXW6JAijGxuU5EVENCdzc8xLaZmBxCZs6DEwbORgA",
+  "widths": [
+   828,
+   1280,
+   1920,
+   2400
+  ]
+ },
  "/scenery/parkway-bend.webp": {
   "preview": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwBACdASogABUAPu1sq0+ppiOiMBgIATAdiWMAt7gQ6fNS117d3/KJ+W1dWaNAAP6On0pBta8Klr83t/cBJOEXeuzlGGqr4x7j9Gqg8upsHGOTrdAxOkJhaGOgAA==",
   "widths": [
@@ -303,11 +324,13 @@
    1800
   ]
  },
- "/scenery/philadelphia-skyline.webp": {
-  "preview": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBQCdASogABMAPtVWo02oJKMiN+gBABqJZQC/7DJQFMRcnQF45oDt6shnFrWOeeqAAP7qchmWNFxyjFlXufWskJepBzt/oSI/TmpDnphepZ3KtNJE7jt+1bjhoAAA",
+ "/scenery/philadelphia-museum.webp": {
+  "preview": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBQCdASogABkAPuVmpk2pJiOiMAwBIByJYwC7AFfvwG2um64Rcv21A7PecTmJLmYmAAD+W9s0HuQ8FNXZOpvAecrWzn2qhnFwCb+/hCkwTARKObZHpxzxlo4V4T2NeGbRJFKcXtqtqPqdAPDZMRNSMLhL4AOHYu9fnLvAQAA=",
   "widths": [
    828,
-   1024
+   1280,
+   1920,
+   2400
   ]
  },
  "/scenery/plains-highway.webp": {
@@ -346,11 +369,13 @@
    1800
   ]
  },
- "/scenery/wedding-couple.webp": {
-  "preview": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwBACdASogABUAPu1iqk2ppaQiMAgBMB2JYwC3uCHWo9OjGGQwfE+vbD8Qw8HtHBgA/VOeckudWrCLwPcE6YBW+GiU2ETB/+ezb2xsnjXTQ85+Ai5AyF7CaGvJS7UlwbyjV+/aW/OjNlGhq6WAAAAA",
+ "/scenery/wedding-party.webp": {
+  "preview": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBQCdASogABUAPulgqk2pJaQiN/VYASAdCWMAyRAQlU04T17pMLcTEtHwzS90ptWAAP5qJokmGRJ3w6dGivneurPa+oxDYwQpXaVFmPxUoEAEY4u1SbEXxnmXouHglO0GNDkeCDSgmQaFzrI8HRPTBPE9OY3aCV2Aftz3H28PAAAA",
   "widths": [
    828,
-   960
+   1280,
+   1920,
+   2400
   ]
  },
  "/scenery/yosemite-valley.webp": {

@@ -22,7 +22,6 @@ const isTopPhoto = (name) =>
   /^(scenery|hero)\//.test(name) ||
   ["touring/star-silver", "touring/entertainer-blue"].includes(name)
 
-const blog = (file) => `public/blogs/${file}.webp`
 const original = (file) => `assets/background/${file}.jpg`
 
 /**
@@ -50,15 +49,16 @@ const edits = {
   "scenery/big-sur-bridge": { from: original("pexels-lesli-whitecotton-237271934-12422704"), area: [0, 14, 100, 94] },
   "scenery/mount-rushmore-blue-sky": { area: [0, 0, 84, 100], wide: true },
   "scenery/glacier-peaks": { area: [0, 0, 95, 100], wide: true },
-  "scenery/mount-rushmore": { from: blog("mount-rushmore-south-dakota-2") },
-  "scenery/chicago-cloud-gate": { from: blog("chicago-illinois"), area: [0, 2, 100, 98] },
-  "scenery/chicago-ferris-wheel": { from: blog("chicago-illinois-2") },
-  "scenery/philadelphia-skyline": { from: blog("philadelphia-pennsylvania"), area: [0, 10, 100, 88] },
-  "scenery/gettysburg": { from: blog("gettysburg-pennsylvania-2") },
-  "scenery/field-of-dreams": { from: blog("field-of-dreams-dyersville-iowa"), area: [0, 14, 100, 96] },
-  "scenery/wedding-couple": { from: blog("how-to-rent-a-charter-bus-for-a-wedding") },
-  "scenery/business-meeting": { from: blog("corporate-event-transportation-guide") },
-  "scenery/friends-at-sunset": { from: blog("six-group-trips-worth-chartering-a-bus-for"), area: [0, 8, 100, 88] },
+  "scenery/lincoln-memorial": { area: [0, 0, 86, 100], wide: true },
+  "scenery/cloud-gate-crowd": { area: [0, 0, 84, 100], wide: true },
+  "scenery/navy-pier-wheel": { wide: true },
+  "scenery/philadelphia-museum": { area: [0, 0, 86, 100], wide: true },
+  "scenery/gettysburg-memorial": { wide: true },
+  "scenery/ballpark-at-dusk": { wide: true },
+  "scenery/wedding-party": { wide: true },
+  "scenery/conference-room": { wide: true },
+  "scenery/group-hike": { wide: true },
+  "scenery/friends-at-sunset": { from: "public/blogs/six-group-trips-worth-chartering-a-bus-for.webp", area: [0, 8, 100, 88] },
 }
 
 /** Mirrors the left edge and stretches it more and more, so nothing repeats. */

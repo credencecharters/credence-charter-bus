@@ -1,6 +1,6 @@
 # Photo sources
 
-Every photo in `public/fleet`, `public/touring`, `public/services`, `public/scenery` and `public/hero`. None is AI-made except two, listed at the end. The eleven `scenery` photos that come from blog posts are listed in `blog-image-sources.md`.
+Every photo in `public/fleet`, `public/touring`, `public/services`, `public/scenery` and `public/hero`. None is AI-made except two, listed at the end. `scenery/coast-highway`, `scenery/big-sur-bridge` and `hero/bixby-bridge` come from the old hero photos, and `scenery/friends-at-sunset` from a blog post. All four are listed in `blog-image-sources.md`.
 
 ## Unsplash
 
@@ -16,24 +16,33 @@ Unsplash License: free for commercial use, no credit required (https://unsplash.
 | hero/going-to-the-sun-road | https://unsplash.com/photos/a-winding-road-with-a-mountain-in-the-background-yuYexm4YE7g | Brett Meliti |
 | scenery/airport-travelers | https://unsplash.com/photos/a-man-and-a-woman-walking-through-an-airport-KbeiZcW5byM | Cameron Cox |
 | scenery/badlands-hikers | https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-dirt-hill-thDsKVIYLlY | Wesley Sharp |
+| scenery/ballpark-at-dusk | https://unsplash.com/photos/people-watching-baseball-game-during-night-time-0Qbj56_K348 | Jakob Rosen |
 | scenery/band-on-stage | https://unsplash.com/photos/three-people-playing-assorted-instruments-on-stage-_uDj_lyPVpA | Rocco Dipoppa |
 | scenery/brooklyn-bridge-traffic | https://unsplash.com/photos/traffic-on-brooklyn-bridge-with-new-york-city-skyline-YFvQDp2Hl-I | Tomer Texler |
 | scenery/canyon-road-dusk | https://unsplash.com/photos/car-on-road-fhm5gtC02Gk | Matthias Mullie |
+| scenery/cloud-gate-crowd | https://unsplash.com/photos/people-walking-on-street-near-high-rise-buildings-during-daytime-kouAo3VSP6g | Wicker Woodsong |
+| scenery/conference-room | https://unsplash.com/photos/group-of-people-sitting-beside-rectangular-wooden-table-with-laptops-faEfWCdOKIg | Christina @ wocintechchat.com |
 | scenery/desert-boulders | https://unsplash.com/photos/road-leading-to-joshua-trees-and-rocky-hills-TRK_zW-SPpE | Kevin Schmid |
 | scenery/downtown-storefronts | https://unsplash.com/photos/a-row-of-buildings-on-a-city-street-MjehgL_zflA | J Dean |
 | scenery/fall-highway | https://unsplash.com/photos/vivid-fall-colors-on-the-million-dollar-highway-between-ouray-and-silverton-in-san-juan-county-colorado-nWrVLiP2Th8 | Carol Highsmith's America |
+| scenery/gettysburg-memorial | https://unsplash.com/photos/white-concrete-building-on-brown-grass-field-under-white-sky-during-daytime-foDfMnm4bu8 | Timothy Pierce |
 | scenery/glacier-peaks | https://unsplash.com/photos/gray-rock-mountain-qrhC37J9A3U | Daniel Crowley |
+| scenery/group-hike | https://unsplash.com/photos/people-walking-on-dirt-road-near-mountain-during-daytime-NEqEC7qa9FM | Luke Porter |
 | scenery/high-pass-road | https://unsplash.com/photos/a-winding-road-in-the-mountains-under-a-cloudy-sky-YKnmYdJlWoM | Samantha Sheppard |
 | scenery/interstate-valley | https://unsplash.com/photos/green-trees-and-grass-field-during-daytime-q4CUffPa8TU | nathan kosmak |
 | scenery/joshua-tree-road | https://unsplash.com/photos/gray-asphalt-road-under-blue-sky-during-daytime-o3g9EG2SeLo | Urlaubstracker |
 | scenery/las-vegas-dusk | https://unsplash.com/photos/aerial-photograph-of-high-rise-buildings-NF9s89qIaL0 | Matthias Mullie |
+| scenery/lincoln-memorial | https://unsplash.com/photos/a-group-of-people-standing-in-front-of-the-lincoln-memorial-xy0jOAQrfMM | Tama Moni |
 | scenery/monument-valley-road | https://unsplash.com/photos/desert-highway-leading-to-monument-valley-rock-formations-Rfi7ZbUBSys | Juliann Hervio |
 | scenery/nashville-sunset | https://unsplash.com/photos/body-of-water-near-city-buildings-during-sunset-2jSQEuqLi4U | kortney musselman |
+| scenery/navy-pier-wheel | https://unsplash.com/photos/a-large-ferris-wheel-against-a-cloudy-sky-byzS-IRw9q4 | Deepak Adhikari |
 | scenery/parkway-bend | https://unsplash.com/photos/a-winding-road-through-a-forest-L--Tbbbe2V4 | Wes Hicks |
+| scenery/philadelphia-museum | https://unsplash.com/photos/a-large-building-with-a-city-in-the-background-zj6Sgptn0ws | Catherine Kerr |
 | scenery/plains-highway | https://unsplash.com/photos/black-and-orange-concrete-road-under-white-sky-scS61bjmvoM | Steven Mills |
 | scenery/redwood-highway | https://unsplash.com/photos/a-road-in-the-middle-of-a-forest-lined-with-tall-trees-7jGfOL6pC5E | Taisia Karaseva |
 | scenery/teton-highway | https://unsplash.com/photos/an-empty-highway-leads-to-snow-capped-mountains-under-cloudy-skies-BG5sTvtt51M | Scott K |
 | scenery/vermont-church | https://unsplash.com/photos/white-church-in-autumn-forest-Zob38_MTRbs | Adam Young |
+| scenery/wedding-party | https://unsplash.com/photos/people-in-white-dress-dancing-on-green-grass-field-during-daytime-riHGdvluDk8 | Leonardo Miranda |
 | scenery/yosemite-valley | https://unsplash.com/photos/a-view-of-a-valley-with-mountains-in-the-background-V5T05z4sKnQ | gibblesmash asdf |
 | services/airport-shuttle-riders | https://unsplash.com/photos/a-group-of-people-on-a-bus-efISTKGAorg | Omar Roque |
 | services/baseball-lineup | https://unsplash.com/photos/lined-baseball-players-on-field-GudTmd-Q3Cg | Wade Austin Ellis |

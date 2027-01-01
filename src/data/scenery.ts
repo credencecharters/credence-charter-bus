@@ -16,45 +16,50 @@ export const scenery = {
     alt: "Mount Rushmore in South Dakota under a clear blue sky",
     position: "50% 20%",
   },
-  mountRushmore: {
-    src: "/scenery/mount-rushmore.webp",
-    alt: "The four presidents carved into Mount Rushmore",
-    position: "50% 70%",
+  lincolnMemorial: {
+    src: "/scenery/lincoln-memorial.webp",
+    alt: "Visitors on the steps of the Lincoln Memorial in Washington, DC",
+    position: "50% 18%",
   },
   chicagoCloudGate: {
-    src: "/scenery/chicago-cloud-gate.webp",
+    src: "/scenery/cloud-gate-crowd.webp",
     alt: "Visitors around Cloud Gate in Millennium Park, Chicago",
-    position: "50% 80%",
+    position: "50% 70%",
   },
-  chicagoFerrisWheel: {
-    src: "/scenery/chicago-ferris-wheel.webp",
+  navyPierWheel: {
+    src: "/scenery/navy-pier-wheel.webp",
     alt: "Centennial Wheel at Navy Pier in Chicago",
+    position: "50% 30%",
   },
-  philadelphiaSkyline: {
-    src: "/scenery/philadelphia-skyline.webp",
-    alt: "Philadelphia skyline above the trees of Fairmount Park",
-  },
-  gettysburg: {
-    src: "/scenery/gettysburg.webp",
-    alt: "Soldiers' National Monument among tall trees in Gettysburg",
-  },
-  fieldOfDreams: {
-    src: "/scenery/field-of-dreams.webp",
-    alt: "Baseball players in vintage uniforms lined up along a cornfield in Dyersville, Iowa",
-  },
-  weddingCouple: {
-    src: "/scenery/wedding-couple.webp",
-    alt: "Newlyweds sitting together by a lake at sunset",
+  philadelphiaMuseum: {
+    src: "/scenery/philadelphia-museum.webp",
+    alt: "Philadelphia Museum of Art with the city skyline behind it",
     position: "50% 42%",
   },
-  businessMeeting: {
-    src: "/scenery/business-meeting.webp",
-    alt: "Colleagues talking around a laptop at a meeting table",
-    position: "45% 50%",
+  gettysburgMemorial: {
+    src: "/scenery/gettysburg-memorial.webp",
+    alt: "Pennsylvania State Memorial on the Gettysburg battlefield",
+    position: "50% 47%",
   },
-  friendsAtSunset: {
-    src: "/scenery/friends-at-sunset.webp",
-    alt: "Four friends standing by the water at sunset",
+  ballparkAtDusk: {
+    src: "/scenery/ballpark-at-dusk.webp",
+    alt: "Full baseball stadium in Denver at dusk",
+    position: "50% 32%",
+  },
+  weddingParty: {
+    src: "/scenery/wedding-party.webp",
+    alt: "Bride and groom walking between their cheering wedding guests",
+    position: "50% 72%",
+  },
+  conferenceRoom: {
+    src: "/scenery/conference-room.webp",
+    alt: "Colleagues with laptops around a long conference table",
+    position: "50% 75%",
+  },
+  groupHike: {
+    src: "/scenery/group-hike.webp",
+    alt: "Group of friends walking a trail in the hills near Temecula, California",
+    position: "50% 55%",
   },
   silverCoach: {
     src: "/touring/star-silver.webp",
