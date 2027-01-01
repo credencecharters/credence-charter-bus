@@ -24,17 +24,26 @@
       "type": "p",
       "text": "Chicago is the rare big city that actually rewards arriving as a group. A charter bus puts your whole party two blocks from the Art Institute while solo drivers are still circling for parking, and the lakefront, the Loop, and the museums line up so neatly that one well-planned day covers an astonishing amount of ground. The catch is that downtown Chicago is unforgiving of improvised bus logistics — loading zones are enforced, several streets are off limits to coaches, and traffic swings hard by the hour. This guide covers what a group needs to know before the wheels roll."
     },
-    { "type": "h2", "text": "Why a charter bus is the right call for Chicago" },
+    {
+      "type": "h2",
+      "text": "Why a charter bus is the right call for Chicago"
+    },
     {
       "type": "p",
       "text": "Parking is the whole argument. A single car in a Loop garage can run more than the per-person cost of the bus, and a group scattered across three garages starts every stop with a fifteen-minute reassembly. A [full-size motor coach](/fleet/motor-coaches) drops everyone at the door, then stages away from downtown until your group is ready to move. For parties under about thirty, [mini buses](/fleet/mini-buses) are easier to position on the tighter streets near the river and can use curb space a 45-foot coach has to pass up. Chaperones also stay chaperones instead of becoming a parking detail, which every teacher who has run this trip will tell you matters more than the budget line."
     },
-    { "type": "h2", "text": "Where buses can actually stop downtown" },
+    {
+      "type": "h2",
+      "text": "Where buses can actually stop downtown"
+    },
     {
       "type": "p",
       "text": "Plan drop-offs, not parking. Millennium Park groups board and alight along Columbus Drive on the park's east side rather than Michigan Avenue, which keeps the Bean, Crown Fountain, and the Art Institute all within a short walk. Navy Pier has a dedicated bus drop-off lane at its entrance, and the Museum Campus — Field Museum, Shedd Aquarium, Adler Planetarium — is the friendliest stop of all, with bus staging in the Soldier Field lots a few minutes' walk away. Avoid routing your driver onto Lower Wacker Drive: height and access restrictions down there have surprised more than one out-of-town itinerary."
     },
-    { "type": "h2", "text": "A one-day group itinerary that works" },
+    {
+      "type": "h2",
+      "text": "A one-day group itinerary that works"
+    },
     {
       "type": "ul",
       "items": [
@@ -44,17 +53,26 @@
         "Evening: Navy Pier for the Centennial Wheel and fireworks on summer Wednesdays and Saturdays, with the bus waiting at the Pier's coach lane."
       ]
     },
-    { "type": "h2", "text": "Timing the traffic" },
+    {
+      "type": "h2",
+      "text": "Timing the traffic"
+    },
     {
       "type": "p",
       "text": "Inbound expressways crawl from roughly 7 to 9:30 in the morning and outbound from 4 to 7 in the evening, and a McCormick Place convention week can add twenty minutes to anything south of the Loop. The pattern that works: arrive at your first stop by 9:30, make the long crosstown moves in the early afternoon, and either leave before 3:30 or stay for dinner and roll out after 7. Weekend mornings are the exception — Saturday before 10 is the quietest the Loop ever gets, which is why so many group days start then. Your driver will thank you, and so will your schedule."
     },
-    { "type": "h2", "text": "Picking the right vehicle for a Chicago group" },
+    {
+      "type": "h2",
+      "text": "Picking the right vehicle for a Chicago group"
+    },
     {
       "type": "p",
       "text": "For school and college groups, tour operators, and conference outings of 35 or more, a full-size coach with a restroom is the default — the restroom matters more in Chicago traffic than anywhere on the interstate. Corporate groups moving between the Loop and a suburban campus in [Naperville](/locations/illinois/naperville) or [Evanston](/locations/illinois/evanston) often do better with two smaller vehicles running a shuttle loop than one large one making a single run. Our [city tour service](/services/city-tours) pairs a driver who knows the loading zones with an itinerary built around them, which is most of the battle in this town."
     },
-    { "type": "h2", "text": "Booking your Chicago charter" },
+    {
+      "type": "h2",
+      "text": "Booking your Chicago charter"
+    },
     {
       "type": "p",
       "text": "Summer weekends, St. Patrick's Day, Lollapalooza week, and the winter holiday stretch along the Magnificent Mile all book out early — six to eight weeks of lead time is realistic for those dates. Everything else usually needs less. If your trip starts elsewhere in Illinois or the Midwest, [charter bus rental in Chicago](/locations/illinois/chicago) works in both directions: we run groups into the city and Chicago-based groups out to Starved Rock, Galena, and beyond. When you're ready, [request a quote](/quote) with your date, headcount, and rough stop list, and you'll get an itemized number back — no posted-price guesswork required."
@@ -69,16 +87,31 @@
     }
   ],
   "planningLinks": [
-    { "label": "Full-size motor coaches", "href": "/fleet/motor-coaches" },
-    { "label": "Mini buses for smaller groups", "href": "/fleet/mini-buses" },
-    { "label": "City tours by charter bus", "href": "/services/city-tours" },
-    { "label": "Charter bus rental in Chicago, IL", "href": "/locations/illinois/chicago" },
-    { "label": "Get a free quote for this trip", "href": "/quote" }
+    {
+      "label": "Full-size motor coaches",
+      "href": "/fleet/motor-coaches"
+    },
+    {
+      "label": "Mini buses for smaller groups",
+      "href": "/fleet/mini-buses"
+    },
+    {
+      "label": "City tours by charter bus",
+      "href": "/services/city-tours"
+    },
+    {
+      "label": "Charter bus rental in Chicago, IL",
+      "href": "/locations/illinois/chicago"
+    },
+    {
+      "label": "Get a free quote for this trip",
+      "href": "/quote"
+    }
   ],
   "relatedPostSlugs": [
-    "route-66-association-of-illinois-pontiac-illinois",
-    "spirit-of-peoria-peoria-illinois",
-    "garden-of-the-gods-herod-illinois"
+    "mlb-all-star-game-2027-chicago-group-transportation",
+    "wisconsin-dells-wisconsin",
+    "route-66-association-of-illinois-pontiac-illinois"
   ],
   "source": "original",
   "reviewed": true

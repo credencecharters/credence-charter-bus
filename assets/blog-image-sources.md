@@ -22,6 +22,55 @@ Retrieved via the Openverse API; each row links the source page for verification
 | philadelphia-pennsylvania.webp | Philadelphia skyline from Fairmount Park | https://www.rawpixel.com | Carol M. Highsmith | CC0 / LOC public domain |
 | philadelphia-pennsylvania-2.webp | Liberty Bell with Independence Hall behind | https://www.flickr.com/photos/101561334@N08/10531699353 | Gary Lee Todd | CC0 |
 
+## City, trip and event guides — added 1 Jan 2027 (Unsplash)
+
+Unsplash License: free for commercial use, no attribution required. None is marked as AI-made, and none matches a photo in the Liberty repository (compared on 1 Jan 2027).
+
+| File (`public/blogs/`) | Subject | Source | Photographer |
+|---|---|---|---|
+| ark-encounter-williamstown-kentucky-1.webp | The wooden ship at the Ark Encounter in Williamstown, Kentucky | https://unsplash.com/photos/a-large-wooden-structure-sitting-on-top-of-a-lush-green-field-cobTXfO35tM | Elias Null |
+| ark-encounter-williamstown-kentucky-2.webp | Black fence and green pasture in the Kentucky Bluegrass | https://unsplash.com/photos/black-fence-in-front-of-green-field-and-blue-sky-3D4glmFJqZU | Cristina Anne Costello |
+| austin-texas-1.webp | Austin skyline and a bridge over Lady Bird Lake in the evening | https://unsplash.com/photos/austin-skyline-and-congress-avenue-bridge-AlBgcDfDG_s | Carlos Delgado |
+| austin-texas-2.webp | Texas State Capitol in Austin among green trees | https://unsplash.com/photos/an-aerial-view-of-a-large-building-in-a-city-BmE9LzlUnOc | Mitchell Kmetz |
+| bachelor-bachelorette-party-bus-1.webp | Neon signs on Broadway in Nashville at night | https://unsplash.com/photos/people-walking-on-sidewalk-during-night-time-AHnmupFDWCc | Chad Morehead |
+| bachelor-bachelorette-party-bus-2.webp | Canal lined with palm trees in downtown Scottsdale, Arizona | https://unsplash.com/photos/a-river-running-through-a-city-next-to-tall-buildings-HC7bgU4Ueoo | Matthew Hamilton |
+| baltimore-maryland-1.webp | National Aquarium and the Inner Harbor in Baltimore at sunset | https://unsplash.com/photos/city-skyline-across-body-of-water-during-daytime-3LW-MzohI2o | Brendan Beale |
+| baltimore-maryland-2.webp | Red Seven Foot Knoll Lighthouse at the Baltimore Inner Harbor | https://unsplash.com/photos/a-large-red-tower-with-a-clock-on-top-of-it-GUXKX9dm6Gg | Bob Smith |
+| bryce-canyon-national-park-utah-1.webp | Orange hoodoos in the amphitheater of Bryce Canyon | https://unsplash.com/photos/a-scenic-view-of-a-mountain-range-with-trees-in-the-foreground-Otd9yuvkvAs | Zachary Zondlo |
+| bryce-canyon-national-park-utah-2.webp | Natural Bridge, an arch on the scenic drive in Bryce Canyon | https://unsplash.com/photos/brown-rock-formation-under-blue-sky-during-daytime-yiFZqDlz1EU | Matt Thomason |
+| casino-bus-trips-1.webp | Casino floor with card tables and slot machines | https://unsplash.com/photos/a-casino-interior-with-slots-and-tables-is-shown-XUXer2HT53Y | Zoshua Colah |
+| christmas-light-tour-bus-1.webp | House covered in Christmas lights, with Santa and a lit tree in the yard | https://unsplash.com/photos/house-decorated-with-christmas-lights-and-figures-at-night-kaS1zlRVdOw | Jonathan Majam |
+| cruise-port-group-transportation-1.webp | Galveston Pleasure Pier and the Gulf at sunset | https://unsplash.com/photos/a-pier-on-a-beach-with-waves-in-the-foreground-0YqcSmEOuk8 | Justin Wolff |
+| dallas-texas-1.webp | Downtown Dallas skyline seen from Reunion Tower | https://unsplash.com/photos/city-buildings-under-blue-sky-during-daytime-h1n7o0yb0sE | R K |
+| dallas-texas-2.webp | Margaret Hunt Hill Bridge with the Dallas skyline behind it | https://unsplash.com/photos/a-bridge-over-a-river-with-a-city-in-the-background-Bk7cI4OHI6w | Ryan Duffy |
+| detroit-michigan-1.webp | Downtown Detroit towers with the river behind them | https://unsplash.com/photos/a-view-of-a-city-with-tall-buildings-B_H2GgWz_hc | Kenny Elshoff |
+| detroit-michigan-2.webp | Detroit People Mover passing brick buildings downtown | https://unsplash.com/photos/a-train-on-a-train-track-in-a-city-yA1nYShOxik | Richard Hedrick |
+| everglades-national-park-florida-1.webp | Snowy egret at the edge of the water in the Everglades | https://unsplash.com/photos/white-crane-standing-on-body-of-water-during-daytime-hjOo7t14pMA | Shur Shu |
+| everglades-national-park-florida-2.webp | Alligator resting in a shaded pond in the Everglades | https://unsplash.com/photos/a-swamp-with-plants-and-trees-lBIDFVwdgVQ | Sara Bach |
+| grand-teton-national-park-wyoming-1.webp | Old barn on Mormon Row with the Teton Range behind it | https://unsplash.com/photos/brown-wooden-house-on-green-grass-field-near-mountain-under-blue-sky-during-daytime-Mb975vDopLw | Karsten Koehn |
+| grand-teton-national-park-wyoming-2.webp | Snake River valley and the Teton Range from an overlook | https://unsplash.com/photos/majestic-mountain-range-with-green-trees-and-blue-sky-5udn5Nhe4ek | Zihao Wang |
+| hershey-pennsylvania-1.webp | Visitors walking past the roller coasters at Hersheypark | https://unsplash.com/photos/people-walk-past-thrilling-roller-coasters-in-an-amusement-park-xh9tgF7NZ6Y | Zihao Wang |
+| hershey-pennsylvania-2.webp | Hershey Gardens entrance sign on a green hillside | https://unsplash.com/photos/a-sign-that-is-in-front-of-a-grassy-hill-TTkRxp7GZUc | Praswin Prakashan |
+| hot-springs-arkansas-1.webp | View over Bathhouse Row from the Grand Promenade in Hot Springs | https://unsplash.com/photos/a-view-of-a-city-from-a-high-point-of-view-XWPwe8lrDHU | Yash Mannepalli |
+| hot-springs-arkansas-2.webp | Hotels among green hills seen from Hot Springs Mountain Tower | https://unsplash.com/photos/a-scenic-view-of-a-city-surrounded-by-trees-CQmKRkvyvIo | Yash Mannepalli |
+| los-angeles-california-1.webp | Griffith Observatory above Los Angeles, with downtown in the distance | https://unsplash.com/photos/aerial-view-of-white-dome-building-during-daytime-2td44mctvmI | Venti Views |
+| los-angeles-california-2.webp | Downtown Los Angeles at sunset behind palm trees and the freeway | https://unsplash.com/photos/a-view-of-a-city-with-tall-buildings-and-palm-trees-1Xnzs_WKV1s | Riccardo Tuninato |
+| mall-of-america-bloomington-minnesota-1.webp | Highway leading into the Minneapolis skyline | https://unsplash.com/photos/photo-of-high-rise-buildings-during-daytime-bF6W6qcEVG0 | Steijn Leijzer |
+| mall-of-america-bloomington-minnesota-2.webp | Minnehaha Falls in Minneapolis | https://unsplash.com/photos/a-waterfall-in-a-forest-A-8mhB0qtMA | Sitraka |
+| mlb-all-star-game-2027-chicago-group-transportation-1.webp | Full stands at a baseball game at Wrigley Field in Chicago | https://unsplash.com/photos/baseball-stadium-filled-with-spectators-during-a-game-kcee_zb6YuA | Allen Boguslavsky |
+| newport-rhode-island-1.webp | The Breakers mansion in Newport under a blue sky | https://unsplash.com/photos/a-large-building-with-columns-and-a-lawn-in-front-of-it-with-the-breakers-in-the-background-YJ1kNc8HG2A | Praswin Prakashan |
+| newport-rhode-island-2.webp | Lawn of The Breakers in Newport with the Atlantic behind it | https://unsplash.com/photos/people-walking-on-green-grass-field-during-daytime-LFuDyMywWoo | Praswin Prakashan |
+| san-diego-california-1.webp | Botanical Building and lily pond in Balboa Park, San Diego | https://unsplash.com/photos/a-beautiful-building-reflects-in-a-calm-pool-y-n3aR2bfYU | Murali Raju |
+| san-diego-california-2.webp | Fountain and Spanish-style buildings in Balboa Park, San Diego | https://unsplash.com/photos/a-beautiful-fountain-stands-before-a-stunning-building-AULMhkM9S4U | Murali Raju |
+| ski-trip-bus-rental-1.webp | Three skiers carrying their skis across the snow | https://unsplash.com/photos/man-in-yellow-jacket-and-black-pants-playing-ski-on-snow-covered-ground-during-daytime-jvOiEqEETss | Glade Optics |
+| ski-trip-bus-rental-2.webp | Town Lift and snowy slopes above downtown Park City, Utah | https://unsplash.com/photos/white-wooden-bridge-over-snow-covered-mountain-during-daytime-YAEbroWeHCM | Benjamin R. |
+| us-grand-prix-austin-group-transportation-1.webp | Race cars on a turn at Circuit of the Americas in Austin | https://unsplash.com/photos/race-cars-on-a-track-with-a-patriotic-star-design-9GrWSE9AuVY | Alvaro Montoro |
+| us-grand-prix-austin-group-transportation-2.webp | Congress Avenue Bridge leading into downtown Austin | https://unsplash.com/photos/austin-skyline-and-bridge-over-river-ztVcGTSD8xw | Mitchell Kmetz |
+| wine-tour-bus-rental-1.webp | Rows of vines at a vineyard in Sonoma, California | https://unsplash.com/photos/landscape-photography-of-farm-sj4M_cwUGB0 | Trent Erwin |
+| wine-tour-bus-rental-2.webp | Path between grapevines with dry hills in the distance | https://unsplash.com/photos/rows-of-trees-in-a-field-7WYOqn4XhGc | Lisha Riabinina |
+| wisconsin-dells-wisconsin-1.webp | Sandstone cliff above the Wisconsin River in the Dells | https://unsplash.com/photos/a-cliff-with-trees-on-it-WR-47mgEJkc | Ray Graciano |
+| wisconsin-dells-wisconsin-2.webp | Boardwalk through a narrow sandstone canyon in Wisconsin Dells | https://unsplash.com/photos/a-wooden-bridge-over-a-river-nYl8W9xCkLM | Ray Graciano |
+
 ## Home hero slideshow — added 9 Aug 2026 (owner-supplied, Pexels)
 
 Pexels License: free for commercial use, no attribution required. Originals are in `assets/background/`. `npm run photos` writes the site files.

@@ -21,7 +21,7 @@
   "body": [
     {
       "type": "p",
-      "text": "Miami is three or four different cities wearing one name. There is the Art Deco strip on Miami Beach, the street art of Wynwood, the Cuban coffee windows of Little Havana, and the cruise terminals of PortMiami moving more passengers than any port on earth. They are all worth seeing and none of them are close to each other. That spread is the reason a charter bus to Miami is usually the right call for a group rather than a nice extra."
+      "text": "Miami is three or four different cities wearing one name. There is the Art Deco strip on Miami Beach, the street art of Wynwood, the Cuban coffee windows of Little Havana, and the [cruise terminals](/blogs/cruise-port-group-transportation) of PortMiami moving more passengers than any port on earth. They are all worth seeing and none of them are close to each other. That spread is the reason a charter bus to Miami is usually the right call for a group rather than a nice extra."
     },
     {
       "type": "p",
@@ -144,9 +144,9 @@
     }
   ],
   "relatedPostSlugs": [
-    "disney-world-orlando-florida",
+    "everglades-national-park-florida",
     "key-west-florida",
-    "pensacola-florida"
+    "cruise-port-group-transportation"
   ],
   "source": "migrated",
   "reviewed": true,

@@ -21,7 +21,7 @@
   "body": [
     {
       "type": "p",
-      "text": "Imagine a place where the majestic peaks of the Grand Teton rise dramatically into the sky, where the geothermal wonders of Yellowstone National Park are just a scenic drive away, and where the spirit of the American West thrives amid a vibrant, welcoming town. This isn't just a dream destination; it's Jackson, Wyoming, and it’s an absolutely unparalleled choice for your next group adventure. As a charter bus service company, we’ve had the privilege of transporting countless groups to this magnificent corner of the world, and we can confidently say, there’s no better way to experience it than together, in the comfort and convenience of a private coach."
+      "text": "Imagine a place where the majestic peaks of the [Grand Teton](/blogs/grand-teton-national-park-wyoming) rise dramatically into the sky, where the geothermal wonders of Yellowstone National Park are just a scenic drive away, and where the spirit of the American West thrives amid a vibrant, welcoming town. This isn't just a dream destination; it's Jackson, Wyoming, and it’s an absolutely unparalleled choice for your next group adventure. As a charter bus service company, we’ve had the privilege of transporting countless groups to this magnificent corner of the world, and we can confidently say, there’s no better way to experience it than together, in the comfort and convenience of a private coach."
     },
     {
       "type": "p",
@@ -71,9 +71,9 @@
     }
   ],
   "relatedPostSlugs": [
-    "cody-wyoming",
-    "devils-tower-wyoming",
-    "yellowstone-national-park-wyoming"
+    "grand-teton-national-park-wyoming",
+    "yellowstone-national-park-wyoming",
+    "cody-wyoming"
   ],
   "source": "migrated",
   "reviewed": false

@@ -173,10 +173,10 @@ export const services: Service[] = [
     relatedFleetSlugs: ["sprinter-vans", "suvs", "sedans", "mini-buses"],
     guideSlugs: [
       "airport-bus-and-van-charter",
+      "cruise-port-group-transportation",
       "sprinter-van-rental-with-driver",
       "black-car-service-guide",
       "black-suv-service-for-executives",
-      "executive-black-car-service",
       "how-much-to-tip-charter-bus-driver",
     ],
   },
@@ -229,7 +229,7 @@ export const services: Service[] = [
     guideSlugs: [
       "sports-team-travel-guide",
       "marathon-transportation-guide",
-      "charter-bus-sizes-seating-capacity-guide",
+      "how-long-can-a-bus-driver-drive",
     ],
   },
   {
@@ -281,8 +281,8 @@ export const services: Service[] = [
       "how-to-rent-a-charter-bus-for-a-wedding",
       "wedding-shuttle-cost",
       "party-bus-rental-cost",
-      "prom-party-bus-and-limo-guide",
-      "charter-bus-vs-mini-bus",
+      "bachelor-bachelorette-party-bus",
+      "bus-rental-for-15-to-30-people",
       "how-much-to-tip-charter-bus-driver",
     ],
   },
@@ -333,9 +333,12 @@ export const services: Service[] = [
     ],
     relatedFleetSlugs: ["mini-buses", "coach-buses", "sprinter-vans"],
     guideSlugs: [
+      "los-angeles-california",
       "chicago-illinois",
       "philadelphia-pennsylvania",
-      "six-group-trips-worth-chartering-a-bus-for",
+      "wine-tour-bus-rental",
+      "senior-group-bus-trips",
+      "christmas-light-tour-bus",
     ],
   },
   {
@@ -386,6 +389,9 @@ export const services: Service[] = [
     guideSlugs: [
       "how-to-rent-a-charter-bus",
       "what-a-charter-bus-quote-should-include",
+      "how-long-can-a-bus-driver-drive",
+      "casino-bus-trips",
+      "ski-trip-bus-rental",
       "mount-rushmore-south-dakota",
     ],
   },
