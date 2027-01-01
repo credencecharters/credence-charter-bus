@@ -92,15 +92,6 @@
    1800
   ]
  },
- "/scenery/arches-window.webp": {
-  "preview": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBQCdASogABYAPu1kqU2ppaOiMAgBMB2JbAC7MsvBgB4flPRp8Of8e0rjmJuX/J31r3ThAAD+qJul2iKZXAHE98Mm2FGqKfavzc+xkUfrsmkq701pxdQ/ddnGfbrn3etAlb62OnWezipiBpaGR/3JUwaeVvg2BhRHFLyEzRSS8WOG+pLmrCzgAAA=",
-  "widths": [
-   828,
-   1280,
-   1536,
-   1800
-  ]
- },
  "/scenery/badlands-hikers.webp": {
   "preview": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwBACdASogABUAPu1mq02ppaQiMAgBMB2JQBlHKAAZVnsw3/abXv/8Flf7OYdt1SgA/tOfCZAhVOZVKIDh3N4lrhfUFLWM+23lFRBbAJJ8FFq7lBxSGO2ZJ7ouKhKHgrAhNh2/4PZDd/IiAAA=",
   "widths": [
@@ -224,6 +215,15 @@
    1024
   ]
  },
+ "/scenery/glacier-peaks.webp": {
+  "preview": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABQBQCdASogABYAPu1mq04ppaQiMAgBMB2JZgCdMt8DTiIaXBgBunpZjFuAFpNHI4HwPQAA/udkUVNV6sjTwsDWUZpeDplbpYOIoxQUoOaWkxo/AME7YZm7WaRhmb9qdKD+Wq4ywUFBUIUU3gZXr/0cSd0fWH6fhN98Xw7AAAA=",
+  "widths": [
+   828,
+   1280,
+   1920,
+   2400
+  ]
+ },
  "/scenery/high-pass-road.webp": {
   "preview": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQBACdASogABUAPu1orVAppaQisBgIATAdiWMAABQVpvNA8pvEFzmE5d5nJSIL0ADrXsrBpACblv0qM0XF89stL+S69dE+nyWl97GoQPdjTOD6t3TIW64/R/v/yVNqzJWqXOWZEOfQcNAA",
   "widths": [
@@ -276,11 +276,13 @@
    1024
   ]
  },
- "/scenery/mount-rushmore-flags.webp": {
-  "preview": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwBACdASogABYAPu1sqk6ppqOiMBgIATAdiUATpCZoFtLHY2+AIHPzCGIXmDzjkqAA/rmHALXkY0rtuHJ9RdeZ/k8mbWHx4aPBUhncyJCBuwgtlBTKbEbvis4qJLdeg5EIR4sOIgoQ0A1bCTv2MKnab8nKAAAA",
+ "/scenery/mount-rushmore-blue-sky.webp": {
+  "preview": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABQBQCdASogABkAPuVcp02pJSOiMAwBIByJaAC1G2h5aCVJzQQ5YhcFK03EulmnT2uyeNgA/p7Dq+zvgAOETyY0/heYJloUnxJ+V65kW12heJ8lPDCrxpzB6DrjJ7mA5/4EejbjrhzZehfycVCDjGH+JArg5gz9EOAAAA==",
   "widths": [
    828,
-   1024
+   1280,
+   1920,
+   2400
   ]
  },
  "/scenery/nashville-sunset.webp": {

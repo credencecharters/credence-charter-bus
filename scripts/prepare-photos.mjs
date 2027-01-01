@@ -17,6 +17,7 @@ const QUALITY = 82
  */
 const TOP_WIDTHS = [828, 1280, 1536, MAX_WIDTH]
 const HERO_WIDTHS = [828, 1280, 1920, HERO_WIDTH]
+const isWide = (name) => name.startsWith("hero/") || edits[name]?.wide
 const isTopPhoto = (name) =>
   /^(scenery|hero)\//.test(name) ||
   ["touring/star-silver", "touring/entertainer-blue"].includes(name)
@@ -29,6 +30,7 @@ const original = (file) => `assets/background/${file}.jpg`
  * 3:2 here, so no card or gallery can crop the front or the wheels.
  * `extendLeft` adds that many pixels on the left. The closing banner needs the
  * room, because its photo runs in under the text.
+ * `wide` gives a photo from a large original the sizes of the home hero.
  */
 const edits = {
   "fleet/motor-coach-white": { area: [0, 3, 100, 91.9] },
@@ -46,7 +48,8 @@ const edits = {
   "hero/bixby-bridge": { from: original("pexels-lesli-whitecotton-237271934-12422704"), area: [0, 8, 100, 100] },
   "scenery/coast-highway": { from: original("pexels-tom-briskey-99375926-12422182"), area: [0, 14, 100, 92] },
   "scenery/big-sur-bridge": { from: original("pexels-lesli-whitecotton-237271934-12422704"), area: [0, 14, 100, 94] },
-  "scenery/mount-rushmore-flags": { from: blog("mount-rushmore-south-dakota"), area: [0, 4, 100, 96] },
+  "scenery/mount-rushmore-blue-sky": { area: [0, 0, 84, 100], wide: true },
+  "scenery/glacier-peaks": { area: [0, 0, 95, 100], wide: true },
   "scenery/mount-rushmore": { from: blog("mount-rushmore-south-dakota-2") },
   "scenery/chicago-cloud-gate": { from: blog("chicago-illinois"), area: [0, 2, 100, 98] },
   "scenery/chicago-ferris-wheel": { from: blog("chicago-illinois-2") },
@@ -91,7 +94,7 @@ async function extendLeft(photo, extra) {
 const topWidths = new Map()
 
 async function writeTopSizes(name, photo, fullWidth) {
-  const wanted = name.startsWith("hero/") ? HERO_WIDTHS : TOP_WIDTHS
+  const wanted = isWide(name) ? HERO_WIDTHS : TOP_WIDTHS
   const widths = [
     ...new Set(wanted.map((width) => Math.min(width, fullWidth))),
   ]
@@ -138,7 +141,7 @@ async function writePhoto(name) {
     .modulate({ brightness })
   const cut = await (extra ? await extendLeft(photo, extra) : photo)
     .resize(
-      name.startsWith("hero/")
+      isWide(name)
         ? { width: HERO_WIDTH }
         : { width: MAX_WIDTH, withoutEnlargement: true }
     )

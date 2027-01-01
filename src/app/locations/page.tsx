@@ -53,7 +53,7 @@ export default function LocationsPage() {
         lede={`Our ${networkSummary.hubs} operations hubs are drawn from the ${networkSummary.cities.toLocaleString(
           "en-US"
         )} cities we serve, grouped so that every region has coverage close by. Wherever your group starts, there is a hub within reach.`}
-        image={scenery.mountRushmoreFlags}
+        image={scenery.mountRushmoreBlueSky}
       >
         <QuoteActions />
       </PageHero>

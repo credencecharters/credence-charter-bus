@@ -1,6 +1,6 @@
 # Photo sources
 
-Every photo in `public/fleet`, `public/touring`, `public/services`, `public/scenery` and `public/hero`. None is AI-made except two, listed at the end. The twelve `scenery` photos that come from blog posts are listed in `blog-image-sources.md`.
+Every photo in `public/fleet`, `public/touring`, `public/services`, `public/scenery` and `public/hero`. None is AI-made except two, listed at the end. The eleven `scenery` photos that come from blog posts are listed in `blog-image-sources.md`.
 
 ## Unsplash
 
@@ -15,7 +15,6 @@ Unsplash License: free for commercial use, no credit required (https://unsplash.
 | fleet/suv-cabin | https://unsplash.com/photos/black-leather-car-seats-with-stitching-_-23UenBo2c | Andreas Conrad FrontRowSociety |
 | hero/going-to-the-sun-road | https://unsplash.com/photos/a-winding-road-with-a-mountain-in-the-background-yuYexm4YE7g | Brett Meliti |
 | scenery/airport-travelers | https://unsplash.com/photos/a-man-and-a-woman-walking-through-an-airport-KbeiZcW5byM | Cameron Cox |
-| scenery/arches-window | https://unsplash.com/photos/brown-rock-formation-under-blue-sky-during-daytime-EPyKdwWz67k | Intricate Explorer |
 | scenery/badlands-hikers | https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-dirt-hill-thDsKVIYLlY | Wesley Sharp |
 | scenery/band-on-stage | https://unsplash.com/photos/three-people-playing-assorted-instruments-on-stage-_uDj_lyPVpA | Rocco Dipoppa |
 | scenery/brooklyn-bridge-traffic | https://unsplash.com/photos/traffic-on-brooklyn-bridge-with-new-york-city-skyline-YFvQDp2Hl-I | Tomer Texler |
@@ -23,6 +22,7 @@ Unsplash License: free for commercial use, no credit required (https://unsplash.
 | scenery/desert-boulders | https://unsplash.com/photos/road-leading-to-joshua-trees-and-rocky-hills-TRK_zW-SPpE | Kevin Schmid |
 | scenery/downtown-storefronts | https://unsplash.com/photos/a-row-of-buildings-on-a-city-street-MjehgL_zflA | J Dean |
 | scenery/fall-highway | https://unsplash.com/photos/vivid-fall-colors-on-the-million-dollar-highway-between-ouray-and-silverton-in-san-juan-county-colorado-nWrVLiP2Th8 | Carol Highsmith's America |
+| scenery/glacier-peaks | https://unsplash.com/photos/gray-rock-mountain-qrhC37J9A3U | Daniel Crowley |
 | scenery/high-pass-road | https://unsplash.com/photos/a-winding-road-in-the-mountains-under-a-cloudy-sky-YKnmYdJlWoM | Samantha Sheppard |
 | scenery/interstate-valley | https://unsplash.com/photos/green-trees-and-grass-field-during-daytime-q4CUffPa8TU | nathan kosmak |
 | scenery/joshua-tree-road | https://unsplash.com/photos/gray-asphalt-road-under-blue-sky-during-daytime-o3g9EG2SeLo | Urlaubstracker |
@@ -49,6 +49,14 @@ Unsplash License: free for commercial use, no credit required (https://unsplash.
 | touring/stage-cases | https://unsplash.com/photos/a-group-of-lights-that-are-on-in-the-dark-dadr6UMaAoA | Ambitious Studio* | Rick Barrett |
 | touring/trailer-behind-van | https://unsplash.com/photos/parked-and-opened-door-black-van-with-white-trailer-fRlCJtJ8Vfc | Quilia |
 | touring/trailer-enclosed | https://unsplash.com/photos/black-cargo-trailer-on-gravel-lot--DZkYpnr9Y8 | Adam Winger |
+
+## Library of Congress
+
+Public domain.
+
+| File | Page | Photographer |
+|---|---|---|
+| scenery/mount-rushmore-blue-sky | https://www.loc.gov/item/2021757373/ (LC-DIG-highsm-69152) | Carol M. Highsmith |
 
 ## Supplied by the owner
 

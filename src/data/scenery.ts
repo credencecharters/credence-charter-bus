@@ -11,10 +11,10 @@ export const scenery = {
     alt: "Bixby Creek Bridge on the Big Sur coast in California",
     position: "50% 50%",
   },
-  mountRushmoreFlags: {
-    src: "/scenery/mount-rushmore-flags.webp",
-    alt: "Avenue of Flags leading to Mount Rushmore in South Dakota",
-    position: "50% 30%",
+  mountRushmoreBlueSky: {
+    src: "/scenery/mount-rushmore-blue-sky.webp",
+    alt: "Mount Rushmore in South Dakota under a clear blue sky",
+    position: "50% 20%",
   },
   mountRushmore: {
     src: "/scenery/mount-rushmore.webp",
@@ -71,10 +71,10 @@ export const scenery = {
     alt: "Straight highway leading to the red buttes of Monument Valley",
     position: "50% 55%",
   },
-  archesWindow: {
-    src: "/scenery/arches-window.webp",
-    alt: "Turret Arch seen through a sandstone window in Arches National Park",
-    position: "50% 70%",
+  glacierPeaks: {
+    src: "/scenery/glacier-peaks.webp",
+    alt: "Rocky peaks above Grinnell Lake in Glacier National Park, Montana",
+    position: "50% 35%",
   },
   joshuaTreeRoad: {
     src: "/scenery/joshua-tree-road.webp",
