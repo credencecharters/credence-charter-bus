@@ -140,12 +140,15 @@ export function blogJsonLd({
 
 export function itemListJsonLd(
   items: { name: string; path: string }[],
-  { startAt = 1 }: { startAt?: number } = {}
+  {
+    startAt = 1,
+    order = "Descending",
+  }: { startAt?: number; order?: "Ascending" | "Descending" } = {}
 ) {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    itemListOrder: "https://schema.org/ItemListOrderDescending",
+    itemListOrder: `https://schema.org/ItemListOrder${order}`,
     numberOfItems: items.length,
     itemListElement: items.map((item, index) => ({
       "@type": "ListItem",

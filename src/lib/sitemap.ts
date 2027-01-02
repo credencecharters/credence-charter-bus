@@ -12,7 +12,7 @@ export const LOCATION_URLS_PER_SITEMAP = 50000
  * enough to be worth a recrawl. Bump by hand when they do. A build timestamp here
  * would move every URL on every deploy, which is what makes Google discard lastmod.
  */
-export const CONTENT_REVISION = "2026-08-23"
+export const CONTENT_REVISION = "2027-01-02"
 
 const TOURING_ADDED = "2026-12-31"
 

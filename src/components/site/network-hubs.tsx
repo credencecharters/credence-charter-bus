@@ -8,8 +8,8 @@ function NetworkHubs() {
       {hubsByRegion().map((group) => (
         <div key={group.region}>
           <h3 className="text-lg">
-            {group.region}
-            <span className="ml-2 text-sm font-semibold text-muted-foreground">
+            {group.region}{" "}
+            <span className="ml-1 text-sm font-semibold text-muted-foreground">
               {group.hubs.length} hubs ·{" "}
               {group.hubs
                 .reduce((total, hub) => total + hub.cities, 0)

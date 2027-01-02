@@ -44,10 +44,11 @@ export default function LocationsPage() {
       <JsonLd
         data={itemListJsonLd(
           states.map((state) => ({ name: state.name, path: `/locations/${state.slug}` })),
+          { order: "Ascending" },
         )}
       />
       <PageHero
-        title="Door-to-door charter service across all 50 states"
+        title="Door-to-door charter bus service across all 50 states"
         lede={`Our ${networkSummary.hubs} operations hubs are drawn from the ${networkSummary.cities.toLocaleString(
           "en-US"
         )} cities we serve, grouped so that every region has coverage close by. Wherever your group starts, there is a hub within reach.`}
@@ -73,7 +74,7 @@ export default function LocationsPage() {
         <Container>
           <SectionHeading
             title="Browse every city we serve"
-            lede="Every city we serve, listed by state. Open any one for fleet, pricing, and pickup details. Don't see yours yet? We arrange trips in all 50 states — call us and we'll set it up."
+            lede="Charter bus rental in every city we serve, listed by state, with motor coaches, minibuses, and Sprinter vans for groups of up to 56. Open any one for fleet, pricing, and pickup details. Don't see yours yet? We arrange trips in all 50 states — call us and we'll set it up."
           />
           <div className="mt-10 flex flex-col gap-14">
             {statesByRegion().map((group) => (
@@ -102,8 +103,8 @@ export default function LocationsPage() {
                               className="inline-flex min-h-11 items-center hover:underline"
                             >
                               {state.name}
-                            </Link>
-                            <span className="ml-2 text-sm font-semibold text-muted-foreground">
+                            </Link>{" "}
+                            <span className="ml-1 text-sm font-semibold text-muted-foreground">
                               {stateCities.length.toLocaleString("en-US")}{" "}
                               {stateCities.length === 1 ? "city" : "cities"} served
                             </span>
