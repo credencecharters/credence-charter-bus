@@ -3,6 +3,7 @@
   "title": "Disney World – Orlando, Florida",
   "excerpt": "Planning Walt Disney World for a group? How the park bus loops work, which vehicle fits, and why a charter bus to Orlando beats splitting into cars.",
   "date": "2024-11-09",
+  "updated": "2027-01-02",
   "state": "Florida",
   "stateAbbr": "FL",
   "stateSlug": "florida",
@@ -39,9 +40,9 @@
       "type": "ul",
       "items": [
         "Magic Kingdom is the one to plan around. There is no direct guest road to the park gates. Vehicles arrive at the Transportation and Ticket Center and guests cross Seven Seas Lagoon by monorail or ferry. Build an extra thirty minutes into both the morning arrival and the evening departure, and confirm current motorcoach procedures with Disney when you book, since drop-off arrangements are reviewed periodically.",
-        "EPCOT, Hollywood Studios and Animal Kingdom all have direct parking with designated oversized-vehicle areas. Your driver will be directed to a bus lot rather than the general car lot, which is usually a shorter walk than the standard parking rows.",
-        "Disney Springs has structured parking garages and a separate bus drop area. It is the easiest evening stop of the whole resort for a coach, and a good choice for a final night when nobody wants another early rope-drop.",
-        "The water parks have far less bus capacity than the theme parks. If Blizzard Beach or Typhoon Lagoon is on your list, treat it as a drop-and-return rather than assuming the vehicle can wait on site all day."
+        "EPCOT, Hollywood Studios and Animal Kingdom each have a bus area close to the entrance. The staff at the toll plaza tell the driver which lane to take.",
+        "At Disney Springs, the staff choose the spot for buses by the day's traffic, often on the West Side. It is the easiest evening stop of the whole resort for a coach, and a good choice for a final night when nobody wants another early rope-drop.",
+        "For much of the year, only one of the two water parks is open. Typhoon Lagoon reopens on January 27, 2027, the day Blizzard Beach closes for refurbishment. Check which one is running on your date, and ask Disney whether a bus may wait there or has to drop off and return."
       ]
     },
     {
@@ -50,7 +51,7 @@
     },
     {
       "type": "p",
-      "text": "Orlando is a rideshare-heavy city, and for two people that works fine. For a group it falls apart quickly. Surge pricing at park closing is brutal, because tens of thousands of people are trying to leave at once and every app in the resort area prices accordingly. Splitting a group of thirty across eight vehicles at park close, in the rain, after a fourteen-hour day, is the single most common thing group leaders tell us they will never do twice."
+      "text": "Orlando is a rideshare-heavy city, and for two people that works fine. For a group it falls apart quickly. Surge pricing at park closing is brutal, because tens of thousands of people are trying to leave at once and every app in the resort area prices accordingly. Splitting a group of thirty across eight vehicles at park close, in the rain, after a fourteen-hour day, is something few group leaders want to do twice."
     },
     {
       "type": "p",
@@ -67,8 +68,8 @@
     {
       "type": "ul",
       "items": [
-        "Large groups of 40 or more: a full-size coach from our [motor coach fleet](/fleet/motor-coaches) seats up to 56 with luggage bays underneath, reclining seats, climate control and a restroom. For a family reunion or a church group doing a full week, this is the default.",
-        "Mid-size groups of 20 to 32: a [mini bus](/fleet/mini-buses) is easier to maneuver in resort-area traffic and gets you closer to entrances at some properties. It is the sweet spot for a corporate incentive trip or a school band.",
+        "Large groups of 40 or more: a full-size [motor coach](/fleet/motor-coaches) seats up to 56 with luggage bays underneath, reclining seats, climate control and a restroom. For a family reunion or a church group doing a full week, this is the default.",
+        "Mid-size groups of 20 to 32: a [mini bus](/fleet/mini-buses) is easier to maneuver in resort-area traffic and in hotel driveways. It is the sweet spot for a corporate incentive trip or a school band.",
         "Small groups of 10 to 14: a [sprinter van](/fleet/sprinter-vans) handles a leadership retreat or an extended family without paying for seats nobody sits in.",
         "Youth and student groups: a [school bus](/fleet/school-buses) seats 28 to 60 and is often the most economical option when the itinerary is short-hop park transfers rather than long highway legs."
       ]
@@ -79,11 +80,11 @@
     },
     {
       "type": "p",
-      "text": "One of the real advantages of having your own vehicle is that Central Florida opens up. Kennedy Space Center is about an hour east and is a genuinely strong day for mixed-age groups. Tampa is roughly ninety minutes west if you want to add a Gulf beach day. Daytona Beach is about an hour northeast. None of these are practical on a resort shuttle, and all of them are straightforward when the vehicle is yours for the day."
+      "text": "One of the real advantages of having your own vehicle is that Central Florida opens up. Kennedy Space Center is a little over an hour east, has parking for group tour buses, and is a genuinely strong day for mixed-age groups. Tampa is roughly ninety minutes west if you want to add a Gulf beach day. Daytona Beach is about ninety minutes northeast. None of these are practical on a resort shuttle, and all of them are straightforward when the vehicle is yours for the day."
     },
     {
       "type": "p",
-      "text": "Groups that build in one non-park day almost always report it was the best decision they made. Six consecutive theme park days is more exhausting than it sounds on paper, particularly in summer."
+      "text": "One day away from the parks is worth building in. Six consecutive theme park days is more exhausting than it sounds on paper, particularly in summer."
     },
     {
       "type": "h2",
@@ -95,7 +96,7 @@
     },
     {
       "type": "p",
-      "text": "Interstate 4 is the artery connecting the airport, the resort area and downtown, and it is reliably congested at rush hour. An experienced driver who knows the local alternates is worth a great deal on a tight schedule. Late January through early March, and again in the weeks after Labor Day, tend to be the most comfortable windows for both weather and crowds."
+      "text": "Interstate 4 is the artery connecting the airport, the resort area and downtown, and it is reliably congested at rush hour. Its express lanes are for vehicles with two axles, and most full-size coaches have three, so plan on the regular lanes. An experienced driver who knows the local alternates is worth a great deal on a tight schedule. Late January through early March, and again in the weeks after Labor Day, tend to be the most comfortable windows for both weather and crowds."
     },
     {
       "type": "h2",
@@ -116,7 +117,7 @@
     },
     {
       "type": "p",
-      "text": "We handle Orlando trips for family reunions, school groups, church congregations and corporate incentive travel, and we can build the routing around your park days rather than the other way round. Take a look at our [event transportation service](/services/event-transportation) for how we structure multi-day itineraries, or see the coverage we run across the [Orlando area](/locations/florida/orlando) and neighbouring [Kissimmee](/locations/florida/kissimmee)."
+      "text": "We arrange Orlando trips for family reunions, school groups, church congregations and corporate incentive travel, and we plan the routing around your park days. Take a look at our [event transportation service](/services/event-transportation) for how we structure multi-day itineraries, or see our coverage across the [Orlando area](/locations/florida/orlando) and neighboring [Kissimmee](/locations/florida/kissimmee)."
     },
     {
       "type": "p",

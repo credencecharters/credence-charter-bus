@@ -17,7 +17,7 @@ Checked on 2 January 2027. "Verified" means the source was read. "Verified in se
 | Desert Botanical Garden bus zone, no lunch space, Papago Park | https://dbg.org/explore/group-options/ | Verified |
 | No bus parking on business district streets outside a bus zone, short stops allowed | Phoenix City Code 36-152, https://www.codepublishing.com/AZ/Phoenix/36-152 | Verified in search result, full text not readable |
 | Idling: 5 minutes, buses 30 in 60, or 60 in 90 above 75 degrees | https://www.maricopa.gov/1762/Diesel-Idling | Verified in search result |
-| Tour buses sent over Interstate 17 during SR 89A work in 2026 | https://azdot.gov/news/sr-89a-guardrail-work-starting-along-oak-creek-canyon-switchbacks | Verified in search result |
+| SR 89A in Oak Creek Canyon closed since the flood of November 1, 2026, between Pine Flat Campground and the Oak Creek Vista overlook, traffic sent over SR 179 and Interstate 17, no reopening date | https://azdot.gov/news/reconstruction-damaged-sections-sr-89a-set-begin-january | Verified in search result on 2 January 2027. [CHECK] in spring 2027 |
 | Uptown Sedona Lot 9 for buses and RVs only, limited | https://www.sedonaaz.gov/visitors/visit-sedona/parking-in-uptown | Verified in search result. [CHECK]: a new Uptown garage opened in 2026 and the city is revising its parking |
 | Grand Canyon: loading zone by the Bright Angel Hotel, 15-minute limit, no drop-off at South Kaibab | https://www.nps.gov/grca/getinvolved/sup.htm and https://www.nps.gov/grca/getinvolved/cua.htm | Verified |
 | Barrett-Jackson 23 to 31 January | https://www.experiencescottsdale.com/event/barrett-jackson-2027-scottsdale-auction/374418/ | Verified in search result |

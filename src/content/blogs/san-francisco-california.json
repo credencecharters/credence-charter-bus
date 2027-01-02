@@ -4,6 +4,7 @@
   "seoTitle": "Charter Bus in San Francisco: Group Travel Guide",
   "excerpt": "A San Francisco charter bus solves the city's two hardest problems, parking and hills. The stops, the vehicle sizing, and where coaches can actually load.",
   "date": "2025-05-31",
+  "updated": "2027-01-02",
   "state": "California",
   "stateAbbr": "CA",
   "stateSlug": "california",
@@ -22,7 +23,7 @@
   "body": [
     {
       "type": "p",
-      "text": "San Francisco is a seven-mile square with some of the most expensive and scarce parking in the country, built on hills that make walking between attractions a bigger commitment than the map suggests. That combination is exactly why a charter bus in San Francisco is worth more here than in most cities: it removes the two problems the city is genuinely bad at, and it delivers a group to the door of each place rather than four blocks and one hill away."
+      "text": "San Francisco is a seven-mile square with some of the most expensive and scarce parking in the country, built on hills that make walking between attractions a bigger commitment than the map suggests. That combination is exactly why a charter bus in San Francisco is worth more here than in most cities: it removes the two problems the city is genuinely bad at, and it spares a group most of the climbing between one stop and the next."
     },
     {
       "type": "h2",
@@ -31,11 +32,11 @@
     {
       "type": "ul",
       "items": [
-        "Alcatraz Island: ferries leave from Pier 33 and tickets regularly sell out weeks ahead, so book these before anything else in the itinerary. Allow three hours door to door.",
-        "Fisherman's Wharf and Pier 39: the sea lions, the seafood, and a straightforward coach drop-off. Easy to give a group two free hours here.",
-        "Golden Gate Bridge: the best group photograph is from the Marin side at the Vista Point, which also has coach parking. Walking the span takes about forty minutes each way.",
-        "Golden Gate Park: the de Young, the Academy of Sciences and the Japanese Tea Garden within walking distance of each other, with room for a bus to wait.",
-        "The Painted Ladies at Alamo Square: five minutes, one photograph, and a stop that costs nothing to add on the way somewhere else."
+        "Alcatraz Island: ferries leave from Pier 33 and tickets regularly sell out weeks ahead, so book these before anything else in the itinerary. Allow three hours from dock to dock. The pier has no parking, so the bus drops the group and leaves.",
+        "Fisherman's Wharf and Pier 39: the sea lions, the seafood, and nine bus spots that the city lists around the Wharf. The one on Taylor Street has a 20-minute limit. Easy to give a group two free hours here.",
+        "Golden Gate Bridge: the best group photograph is from the Marin side at the Vista Point. Parking there is free, limited to four hours, and scarce. On the city side, the Welcome Center lot has a few bus stalls. Walking the span takes about forty minutes each way.",
+        "Golden Gate Park: the de Young, the Academy of Sciences and the Japanese Tea Garden within walking distance of each other. The drop-off areas are on the Music Concourse loop, in front of the Academy and the de Young. Agree with the driver where the bus waits.",
+        "The Painted Ladies at Alamo Square: one photograph, and a short walk to reach it. The blocks around the square are closed to hired vehicles with nine or more seats, so the bus stops on Divisadero or Fell, at the edge of the area."
       ]
     },
     {
@@ -53,14 +54,14 @@
     {
       "type": "ul",
       "items": [
-        "Forty to fifty-six: a full-size [charter bus](/fleet/motor-coaches) is right for a conference group or a school trip moving as one unit, and there is coach parking at the major attractions.",
-        "Twenty to thirty-two: a [mini bus](/fleet/mini-buses) is the easier vehicle inside the city. It handles the hills, fits hotel loading zones downtown, and reaches neighborhoods a coach has to admire from the main road.",
-        "Ten to fourteen: a [sprinter van](/fleet/sprinter-vans) suits an executive group and parks close to almost anything."
+        "Forty to fifty-six: a full-size [charter bus](/fleet/motor-coaches) is right for a conference group or a school trip moving as one unit. It needs a plan for where it waits between stops.",
+        "Twenty to thirty-two: a [mini bus](/fleet/mini-buses) is the easier vehicle inside the city. It handles the hills and fits hotel loading zones downtown, but it has to keep off the city's closed streets just like a coach.",
+        "Ten to fourteen: a [sprinter van](/fleet/sprinter-vans) suits an executive group and needs much less curb. With nine or more seats, it is kept off the closed streets too."
       ]
     },
     {
       "type": "p",
-      "text": "One hard rule: buses are prohibited on the crooked block of Lombard Street. Every group asks, and the answer is a drop-off at the top and a walk down."
+      "text": "One hard rule: hired vehicles with nine or more seats may not use the crooked block of Lombard Street or the streets around it, between Polk and Taylor. That rules out a drop-off at the top. Every group asks, and the answer is to walk over from Columbus Avenue and take the photograph from the bottom."
     },
     {
       "type": "h2",
@@ -68,7 +69,7 @@
     },
     {
       "type": "p",
-      "text": "The city has designated tour bus zones near the major attractions, and downtown hotels are used to loading groups from the curb. What does not work is asking a coach to wait on a residential street or to double-park while a group finishes shopping. Build the itinerary as a series of drop-offs and confirmed pickup times, with the vehicle parked properly in between, and the day runs cleanly."
+      "text": "The city has tour bus zones near the major attractions and publishes a map of them. It also has 56 restrictions that close streets or whole blocks to hired vehicles with nine or more seats. Telegraph Hill Boulevard, the road up to Coit Tower, is one of them. A bus may not double-park, stop at a Muni stop, or idle for more than five minutes. What does not work is asking a coach to wait on a residential street or to double-park while a group finishes shopping. Build the itinerary as a series of drop-offs and confirmed pickup times, with the vehicle parked properly in between, and the day runs cleanly."
     },
     {
       "type": "p",
@@ -92,7 +93,7 @@
     },
     {
       "type": "p",
-      "text": "San Francisco is a good base as well as a destination. Muir Woods and Sausalito make a half day across the bridge; [Napa](/locations/california/napa) is about ninety minutes for a tasting day; [Monterey](/locations/california/monterey) and the start of Big Sur are around two and a half hours south. Each of those is far more pleasant on one vehicle than in a convoy, and the drive is where a group actually talks to each other."
+      "text": "San Francisco is a good base as well as a destination. Muir Woods and Sausalito make a half day across the bridge, but no vehicle longer than 35 feet may enter Muir Woods, which shuts out a 45-foot coach. A bus between 30 and 35 feet has to come in from Highway 1. So book a small one for the redwoods. [Napa](/locations/california/napa) is about ninety minutes for a tasting day; [Monterey](/locations/california/monterey) and the start of Big Sur are around two and a half hours south. Each of those is far more pleasant on one vehicle than in a convoy, and the drive is where a group actually talks to each other."
     },
     {
       "type": "h2",

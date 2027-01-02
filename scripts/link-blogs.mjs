@@ -166,7 +166,7 @@ let locationLinkCount = 0
 for (const file of files) {
   const path = resolve(contentDir, file)
   const post = JSON.parse(readFileSync(path, "utf8"))
-  if (post.source !== "migrated" || post.reviewed) continue
+  if (post.source !== "migrated" || post.reviewed || post.updated) continue
 
   const text = `${post.title}\n${bodyText(post)}`
   const { fleet, services } = pickFleetAndService(text)

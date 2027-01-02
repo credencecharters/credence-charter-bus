@@ -234,6 +234,15 @@ Seven posts with `"topic": "executive"`, one search intent each: `black-car-serv
 - **They expire.** Every guide has a list of 2027 events, and many quote airport, stadium and city bus rules. Check all 25 in December 2027. New York also quotes the city's holiday bus rules of 2026, which change every November.
 - Each guide and its `/locations` city page target the same phrase. The guide links to the city page. If Google swaps the two in the results, change the title of one of them.
 
+## Older posts corrected (2 Jan 2027)
+All 128 posts from the old website and 64 newer ones were checked. They said that Credence owns buses and employs drivers, and they promised bus parking, drop-off at the door and permits that nobody had checked.
+- Never write "our fleet", "our drivers", "our buses" or "we run". Credence arranges the trip, a local partner company operates it. Write "the driver", "a charter bus", "we arrange".
+- Never write that a place has bus parking or a bus drop-off without an official source. Without one, tell the reader to ask the place.
+- `assets/older-post-corrections.md` has the sources by post and a list of the facts that expire, with the month to check them.
+- A corrected post has an `updated` date. `ingest-blogs.mjs` and `link-blogs.mjs` skip posts with `updated` or `reviewed`, so an old import cannot bring the errors back.
+- The old posts kept their structure. 98 of them still have no headings, and almost none has a `seoTitle` or links in the text. A full rewrite of those has not been asked for.
+- `spirit-of-peoria-peoria-illinois` is about a boat that left in 2022, and `cypress-swamp-canton-mississippi` about a place that is closed until about mid-2027. Both say so at the top.
+
 ## Assets
 - `assets/photos/` holds the source photos, `assets/photo-sources.md` and `assets/blog-image-sources.md` where each one came from. Add a line when adding a photo.
 

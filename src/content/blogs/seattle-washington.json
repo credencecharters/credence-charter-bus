@@ -77,7 +77,7 @@
     },
     {
       "type": "p",
-      "text": "Conference and offsite movement between downtown, South Lake Union and Bellevue is a large part of what we run here, handled by our [corporate travel](/services/corporate-travel) team, with Sea-Tac arrivals covered by our [airport transfer service](/services/airport-transfers)."
+      "text": "For a conference or an offsite between downtown, South Lake Union and Bellevue, see [corporate travel](/services/corporate-travel). Arrivals at Sea-Tac go through our [airport transfer service](/services/airport-transfers)."
     },
     {
       "type": "h2",
@@ -121,7 +121,7 @@
     },
     {
       "type": "p",
-      "text": "Send your dates, headcount, hotel and stops. We run pickups across [Seattle](/locations/washington/seattle), [Tacoma](/locations/washington/tacoma) and [Everett](/locations/washington/everett), and if you [request an itemized quote](/quote), you will usually have it back the same day."
+      "text": "Send your dates, headcount, hotel and stops. We arrange pickups across [Seattle](/locations/washington/seattle), [Tacoma](/locations/washington/tacoma) and [Everett](/locations/washington/everett), and if you [request an itemized quote](/quote), you will usually have it back the same day."
     }
   ],
   "planningLinks": [
@@ -140,10 +140,6 @@
     {
       "label": "Charter bus rental in Seattle, WA",
       "href": "/locations/washington/seattle"
-    },
-    {
-      "label": "Charter bus rental in Pacific, WA",
-      "href": "/locations/washington/pacific"
     },
     {
       "label": "Get an itemized quote for this trip",

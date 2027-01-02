@@ -1,8 +1,9 @@
 {
   "slug": "craters-of-the-moon-national-monument-idaho",
   "title": "Craters of the Moon National Monument, Idaho",
-  "excerpt": "Imagine stepping onto a landscape so utterly alien, so dramatically different, that you might just believe you’ve journeyed beyond Earth’s atmosphere. This isn't science fi…",
+  "excerpt": "Two lava caves, a seven-mile loop road and very small parking areas: what a group should know before a bus trip to Craters of the Moon.",
   "date": "2024-03-22",
+  "updated": "2027-01-02",
   "state": "Idaho",
   "stateAbbr": "ID",
   "stateSlug": "idaho",
@@ -29,19 +30,19 @@
     },
     {
       "type": "p",
-      "text": "Prepare to explore a vast ocean of lava that emerged from the Earth thousands of years ago. The park’s main attraction is the scenic Loop Road, a seven-mile drive that provides access to the monument’s most iconic features. Your group can embark on various captivating hikes, from the easy paved trails to more challenging ascents. Don't miss the chance to climb Inferno Cone for panoramic views that stretch for miles, or venture into the cool, dark lava tubes like Indian Cave, Boy Scout Cave, and Beauty Cave. These subterranean wonders offer a unique opportunity to explore the Earth’s inner workings and are a massive hit with visitors of all ages, offering a cool respite on a warm day. The visitor center provides excellent exhibits and ranger-led programs that can enrich your group's understanding of this incredible geological marvel."
+      "text": "Prepare to explore a vast ocean of lava that emerged from the Earth thousands of years ago. The park’s main attraction is the scenic Loop Road, a seven-mile drive that provides access to the monument’s most iconic features. Your group can embark on various captivating hikes, from the easy paved trails to more challenging ascents. Don't miss the chance to climb Inferno Cone for panoramic views that stretch for miles, or walk through Indian Tunnel, a wide lava tube with openings in its roof. Boy Scout, Beauty and Buffalo caves are closed to protect the bats, so only Indian Tunnel and Dewdrop Cave can be open. Everyone who enters needs the free cave permit, which rangers give out in person at the visitor center, and the caves close when there is snow or ice. The visitor center provides excellent exhibits and ranger-led programs that can enrich your group's understanding of this incredible geological marvel."
     },
     {
       "type": "p",
-      "text": "Navigating to a destination as unique as Craters of the Moon with a large group can present logistical challenges – multiple vehicles, coordinating rendezvous points, finding adequate parking, and ensuring everyone stays together. This is precisely where the unparalleled convenience of a charter bus shines. With Credence Charter Bus, you can leave the stress of driving, navigation, and parking behind. Your entire group travels together in comfort and style, allowing for continuous conversation, shared excitement, and perhaps even some pre-trip geological trivia. Our professional drivers are experts in safe and efficient travel, ensuring you arrive refreshed and ready to explore, without a single member of your party having to worry about directions or carpooling. Plus, traveling by charter bus is often a more environmentally friendly option, reducing the overall carbon footprint of your group's journey."
+      "text": "Navigating to a destination as unique as Craters of the Moon with a large group can present logistical challenges – multiple vehicles, coordinating rendezvous points, finding adequate parking, and ensuring everyone stays together. This is precisely where the unparalleled convenience of a charter bus shines. With Credence Charter Bus, you can leave the stress of driving, navigation, and parking behind. Your entire group travels together in comfort and style, allowing for continuous conversation, shared excitement, and perhaps even some pre-trip geological trivia. You arrive rested and ready to explore, without a single member of your party having to worry about directions or carpooling. Plus, traveling by charter bus is often a more environmentally friendly option, reducing the overall carbon footprint of your group's journey."
     },
     {
       "type": "p",
-      "text": "When it comes to practicalities, Craters of the Moon is very accommodating for groups, especially those arriving by bus. The monument has dedicated parking areas for larger vehicles, eliminating the headache of trying to find multiple parking spots. Many of the main attractions along the Loop Road, including the visitor center and some shorter trails, offer excellent accessibility. Our buses provide direct drop-off and pickup, minimizing walking distances for your group members. Restroom facilities and picnic areas are available throughout the park, perfect for group lunches or a quick break amid your explorations."
+      "text": "When it comes to practicalities, call the monument before you fix the day, because parking is limited at every stop on the Loop Road. School groups need a reservation and may bring no more than 60 people. If there are more than 30, they split into two halves that visit different stops at the same time, which is a good plan for any full bus. Drivers must switch the engine off when the bus is parked, and may not idle for more than five minutes. The visitor center, the half-mile Devils Orchard Trail and the short Snow Cone path are all wheelchair accessible. Restroom facilities and picnic areas are available throughout the park, perfect for group lunches or a quick break amid your explorations."
     },
     {
       "type": "p",
-      "text": "For the most enjoyable group experience, we generally recommend visiting Craters of the Moon in the spring (April-June) or fall (September-October). During these seasons, temperatures are mild, crowds are generally smaller, and the conditions are ideal for hiking and cave exploration. While summer offers longer daylight hours and the unique opportunity for stargazing in this designated International Dark Sky Park, it can also bring hotter temperatures, so planning early morning or late afternoon activities is advisable, with the lava caves providing a natural air-conditioned escape."
+      "text": "For the most enjoyable group experience, we generally recommend visiting Craters of the Moon in late spring (May-June) or fall (September-October). During these seasons, temperatures are mild, crowds are generally smaller, and the conditions are good for hiking. The Loop Road is closed to vehicles from about mid-November to mid-April, and snow in April or May can close it again for a few days. While summer offers longer daylight hours and the unique opportunity for stargazing in this designated International Dark Sky Park, it can also bring hotter temperatures, so planning early morning or late afternoon activities is advisable, with the lava caves providing a natural air-conditioned escape."
     },
     {
       "type": "p",
@@ -49,7 +50,7 @@
     },
     {
       "type": "p",
-      "text": "Craters of the Moon National Monument offers an extraordinary opportunity to witness the raw power of nature and explore a landscape unlike any other. Make your group’s journey to this geological wonder as remarkable as the destination itself. Let Credence Charter Bus provide the ultimate in comfortable, convenient, and stress-free transportation."
+      "text": "Craters of the Moon National Monument offers an extraordinary opportunity to witness the raw power of nature and explore a landscape unlike any other. Make your group’s journey to this geological wonder as remarkable as the destination itself. Let Credence Charter Bus arrange the ride, so you can plan the day."
     },
     {
       "type": "p",
@@ -70,8 +71,8 @@
       "href": "/services/event-transportation"
     },
     {
-      "label": "Charter bus rental in Boise, ID",
-      "href": "/locations/idaho/boise"
+      "label": "Charter bus rental in Idaho Falls, ID",
+      "href": "/locations/idaho/idaho-falls"
     },
     {
       "label": "Get an itemized quote for this trip",
@@ -79,7 +80,8 @@
     }
   ],
   "relatedPostSlugs": [
-    "shoshone-falls-twin-falls-idaho"
+    "shoshone-falls-twin-falls-idaho",
+    "yellowstone-national-park-wyoming"
   ],
   "source": "migrated",
   "reviewed": false

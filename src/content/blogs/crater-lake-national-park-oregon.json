@@ -1,8 +1,9 @@
 {
   "slug": "crater-lake-national-park-oregon",
   "title": "Crater Lake National Park, Oregon",
-  "excerpt": "Imagine a landscape so stunning, so profoundly blue, it feels plucked from a dream. Now, imagine experiencing this natural wonder with your entire group, seamlessly, comfor…",
+  "excerpt": "No boat tours before 2029 and a narrow Rim Drive: how a group can still enjoy Crater Lake by charter bus, from Rim Village to the trolley.",
   "date": "2026-03-22",
+  "updated": "2027-01-02",
   "state": "Oregon",
   "stateAbbr": "OR",
   "stateSlug": "oregon",
@@ -25,7 +26,7 @@
     },
     {
       "type": "p",
-      "text": "Formed millennia ago by the cataclysmic collapse of a towering volcano, Crater Lake stands today as North America's deepest lake and a pristine sapphire jewel cradled within ancient caldera walls. It's a place of quiet awe and vibrant beauty, a National Park offering unforgettable experiences for every type of group – and the absolute best way to reach it is with a reliable charter bus."
+      "text": "Formed millennia ago by the cataclysmic collapse of a towering volcano, Crater Lake stands today as the deepest lake in the United States and a pristine sapphire jewel cradled within ancient caldera walls. It's a place of quiet awe and vibrant beauty, a National Park offering unforgettable experiences for every type of group – and the absolute best way to reach it is with a reliable charter bus."
     },
     {
       "type": "h2",
@@ -41,11 +42,11 @@
     },
     {
       "type": "p",
-      "text": "Once at Crater Lake, the options for group enjoyment are plentiful. The Rim Drive is an absolute must-do, offering 33 miles of unparalleled panoramic views from numerous overlooks. Our charter buses make navigating this scenic route a breeze, allowing easy stops for photos and collective gasps of amazement. Groups can enjoy short, accessible walks at spots like the Rim Village or the Watchman Peak trail for more expansive vistas (though the latter involves a moderate climb)."
+      "text": "Once at Crater Lake, the options for group enjoyment are plentiful. The Rim Drive is an absolute must-do, offering 33 miles of unparalleled panoramic views from numerous overlooks. Buses are allowed on it, but the road is narrow and winding, with no shoulders and no places to turn a large vehicle around, and many overlooks fit only a few cars. An easier choice is the 25-seat trolley tour from Rim Village, which runs from July to mid-September. Part of East Rim Drive was closed for repairs in 2026 and may not open again until 2027, so check the park's road page first. At Rim Village, a paved path of three quarters of a mile follows the edge of the lake. The Watchman Peak trail gives wider views after a moderate climb."
     },
     {
       "type": "p",
-      "text": "For a truly immersive experience, consider the Wizard Island boat tour (seasonal, typically July-September). Descending the Cleetwood Cove trail (a steep but paved 1.1-mile path each way) to the lake's surface for a boat trip to Wizard Island or around the caldera is an unforgettable adventure. We can help advise on group booking strategies to ensure your entire party can secure spots on these popular tours. The Steel Visitor Center and Rim Village Visitor Center offer excellent educational exhibits, park films, and ranger programs that enrich any group visit, providing context to the geological marvel you're witnessing. Picnics overlooking the lake are also a popular choice, with designated areas perfect for group dining."
+      "text": "There are no boat tours in 2026, 2027 or 2028. The Cleetwood Cove Trail, the only way down to the water, is being rebuilt and stays closed until 2029. Until then, groups see the lake and Wizard Island from the rim. The Steel Information Center at park headquarters is open every day except December 25, and the rangers there can explain how the lake was formed. Picnics overlooking the lake are also a popular choice, with designated areas perfect for group dining."
     },
     {
       "type": "h2",
@@ -53,7 +54,7 @@
     },
     {
       "type": "p",
-      "text": "Choosing a charter bus for your Crater Lake journey isn't just convenient; it's smart. Our modern fleet provides unmatched comfort, with spacious seating, climate control, and on-board restrooms, making even long journeys enjoyable. Safety is paramount, with professional, experienced drivers who know the routes and adhere to rigorous safety standards. Cost-effectiveness comes into play as shared transportation reduces individual travel expenses, and it's a far more eco-friendly option than multiple cars. Most importantly, it fosters camaraderie. Your group travels as one unit, sharing excitement, making memories, and truly experiencing the journey together from start to finish."
+      "text": "Choosing a charter bus for your Crater Lake journey isn't just convenient; it's smart. A full-size coach has spacious seating, climate control and usually a restroom, which helps on the long drive from Medford, Bend or Portland. One driver watches the mountain road, so nobody in the group has to. Cost-effectiveness comes into play as shared transportation reduces individual travel expenses, and it's a far more eco-friendly option than multiple cars. Most importantly, it fosters camaraderie. Your group travels as one unit, sharing excitement, making memories, and truly experiencing the journey together from start to finish."
     },
     {
       "type": "h2",
@@ -62,10 +63,10 @@
     {
       "type": "ul",
       "items": [
-        "Parking & Accessibility: Crater Lake National Park offers designated bus parking, which can be limited, especially during peak season. This is where our service truly shines; our drivers are adept at navigating these logistics, ensuring seamless drop-offs and pick-ups. Many viewpoints and visitor centers are wheelchair accessible, making it inclusive for all group members.",
-        "Best Times to Visit: For full access to Rim Drive and boat tours, July through September offers the best conditions. Be prepared for crowds during these months, and booking activities well in advance is essential. Late spring (June) and early fall (October) can offer fewer crowds and beautiful shoulder-season weather, though some services might be limited due to snow.",
+        "Parking & Accessibility: The park sets no size limit for buses, but there is little room for them. The lanes for large vehicles at Rim Village are occupied early in the day, and the lot at headquarters has only two large spaces. Since 2026, companies that bring tours also need a yearly authorization from the park, so name Crater Lake as your destination when you ask for a quote. The lodge, the café and the paved path at Rim Village are wheelchair accessible.",
+        "Best Times to Visit: For Rim Drive, July through September offers the best conditions. Be prepared for crowds during these months, and booking activities well in advance is essential. Late spring (June) and early fall (October) can offer fewer crowds and beautiful shoulder-season weather, but Rim Drive closes by November 1 at the latest and opens again in stages as the snow melts, East Rim Drive last.",
         "Planning Tips:",
-        "Book Early: Secure your charter bus, any desired boat tours, and potential group lodging well in advance.",
+        "Book Early: Reserve your charter bus, trolley seats, and any group lodging well in advance.",
         "Pack Layers: Weather at Crater Lake can change rapidly, even in summer.",
         "Stay Hydrated & Bring Snacks: While there are limited dining options, having water and snacks is crucial.",
         "Allow Ample Time: Crater Lake demands time for exploration and appreciation. Don't rush your visit!"
@@ -94,8 +95,8 @@
       "href": "/services/event-transportation"
     },
     {
-      "label": "Charter bus rental in Portland, OR",
-      "href": "/locations/oregon/portland"
+      "label": "Charter bus rental in Medford, OR",
+      "href": "/locations/oregon/medford"
     },
     {
       "label": "Get an itemized quote for this trip",
@@ -103,7 +104,8 @@
     }
   ],
   "relatedPostSlugs": [
-    "columbia-river-gorge-hood-river-oregon"
+    "columbia-river-gorge-hood-river-oregon",
+    "redwoods-state-park-california"
   ],
   "source": "migrated",
   "reviewed": false

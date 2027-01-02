@@ -1,8 +1,9 @@
 {
   "slug": "old-salem-winston-salem-north-carolina",
   "title": "Old Salem – Winston-Salem, North Carolina",
-  "excerpt": "Are you yearning for a journey that transcends time, taking your group back to an era of pioneering spirit and skilled craftsmanship? Look no further than Old Salem – Winst…",
+  "excerpt": "Old Salem in Winston-Salem takes groups of 12 or more by reservation. Learn where a charter bus unloads, which days to visit, and what to see.",
   "date": "2024-05-05",
+  "updated": "2027-01-02",
   "state": "North Carolina",
   "stateAbbr": "NC",
   "stateSlug": "north-carolina",
@@ -21,7 +22,7 @@
   "body": [
     {
       "type": "p",
-      "text": "Are you yearning for a journey that transcends time, taking your group back to an era of pioneering spirit and skilled craftsmanship? Look no further than Old Salem – Winston-Salem, North Carolina, a truly remarkable living history museum that offers an immersive step into the 18th and 19th centuries. Imagine a place where history isn't just read in books but experienced through the sights, sounds, and even smells of a bygone era. At Credence Charter Bus, we believe this captivating destination is absolutely perfect for group travel, and we’re here to ensure your journey there is as smooth and enjoyable as the destination itself."
+      "text": "Are you yearning for a journey that transcends time, taking your group back to an era of pioneering spirit and skilled craftsmanship? Look no further than Old Salem – Winston-Salem, North Carolina, a truly remarkable living history museum that offers an immersive step into the 18th and 19th centuries. Imagine a place where history isn't just read in books but experienced through the sights, sounds, and even smells of a bygone era. It suits group travel well, and a charter bus brings everyone to the door together."
     },
     {
       "type": "p",
@@ -33,19 +34,19 @@
     },
     {
       "type": "p",
-      "text": "Choosing a charter bus for your Old Salem adventure offers unparalleled convenience and comfort. Forget the stress of coordinating multiple vehicles, navigating unfamiliar roads, or finding parking for an entire caravan. Our professional drivers handle all the logistics, allowing your group to relax in spacious, climate-controlled coaches equipped with comfortable reclining seats and often amenities like restrooms, Wi-Fi, and entertainment systems. This isn't just about getting from point A to point B; it’s about starting your historical journey together, building anticipation and camaraderie from the moment you depart. Everyone arrives refreshed, ready to dive into the past without any travel fatigue. Plus, traveling together in one vehicle is not only more enjoyable but also a more environmentally friendly option."
+      "text": "Choosing a charter bus for your Old Salem adventure offers unparalleled convenience and comfort. Forget the stress of coordinating multiple vehicles, navigating unfamiliar roads, or finding parking for an entire caravan. A professional driver does the driving while your group relaxes in a climate-controlled coach with reclining seats and, on most motor coaches, a restroom and Wi-Fi. This isn't just about getting from point A to point B; it’s about starting your historical journey together, building anticipation and camaraderie from the moment you depart. Everyone arrives refreshed, ready to dive into the past without any travel fatigue. Plus, traveling together in one vehicle is not only more enjoyable but also a more environmentally friendly option."
     },
     {
       "type": "p",
-      "text": "When planning your group trip to Old Salem, practical considerations are key, and we’ve got you covered. Old Salem is well-equipped to accommodate charter buses, with designated parking areas that make drop-off and pick-up seamless. The historic district itself is very pedestrian-friendly, though comfortable walking shoes are highly recommended as you'll be exploring cobblestone paths and uneven surfaces common in historic areas. Many of the historic buildings and exhibition areas are accessible, but it's always wise to check specific accessibility details with Old Salem directly if your group has particular needs. On-site gift shops offer unique souvenirs, and various dining options – from historic taverns to modern cafes – can cater to different tastes and group sizes."
+      "text": "Old Salem has a separate entrance for buses at 899 South Marshall Street. Buses unload in front of the Visitor Center, which is for drop-off only, and then park in the back lot. Cars use a different entrance on Old Salem Road. The historic district itself is very pedestrian-friendly, though comfortable walking shoes are highly recommended as you'll be exploring cobblestone paths and uneven surfaces common in historic areas. Many of the historic buildings and exhibition areas are accessible, but it's always wise to check specific accessibility details with Old Salem directly if your group has particular needs. On-site gift shops offer unique souvenirs. The district has a cafe and a bakery, so ask about lunch for a large group when you reserve."
     },
     {
       "type": "p",
-      "text": "For the best group experience, we generally recommend visiting Old Salem during the spring or fall months, when the North Carolina weather is most pleasant for walking outdoors. Weekdays often see fewer crowds, allowing for a more intimate exploration of the sites. Be sure to check Old Salem's event calendar, as they frequently host special programs, festivals, and reenactments that can enrich your group’s visit even further. To ensure a smooth trip, we advise booking guided tours or group programs in advance directly with Old Salem, especially if you have a large group. This guarantees availability and allows the museum to tailor the experience to your specific interests."
+      "text": "For the best group experience, we generally recommend visiting Old Salem during the spring or fall months, when the North Carolina weather is most pleasant for walking outdoors. The historic buildings are open Wednesday through Saturday, 10 a.m. to 4 p.m., and close for all of January. Be sure to check Old Salem's event calendar, as they frequently host special programs, festivals, and reenactments that can enrich your group’s visit even further. Groups of 12 or more reserve directly with Old Salem. Offer three possible dates, and send the request at least 30 days before the first one. School groups use a separate field trip form."
     },
     {
       "type": "p",
-      "text": "Ready to transport your group on an unforgettable journey to Old Salem – Winston-Salem? Let Credence Charter Bus handle all your transportation needs with professionalism and ease. Focus on reliving history and creating lasting memories, while we take care of the road. Contact us today for a free quote and let's start planning your seamless historical adventure!"
+      "text": "Ready to transport your group on an unforgettable journey to Old Salem – Winston-Salem? Credence Charter Bus can arrange the bus and driver. Focus on reliving history and creating lasting memories, while we take care of the road. Contact us today for a free quote and let's start planning your seamless historical adventure!"
     }
   ],
   "planningLinks": [
@@ -62,10 +63,6 @@
       "href": "/services/event-transportation"
     },
     {
-      "label": "Charter bus rental in Salem, NC",
-      "href": "/locations/north-carolina/salem"
-    },
-    {
       "label": "Charter bus rental in Winston-Salem, NC",
       "href": "/locations/north-carolina/winston-salem"
     },
@@ -75,9 +72,9 @@
     }
   ],
   "relatedPostSlugs": [
-    "atlantic-city-new-jersey",
-    "badlands-national-park-south-dakota",
-    "biltmore-estates-asheville-north-carolina"
+    "biltmore-estates-asheville-north-carolina",
+    "blue-ridge-parkway-north-carolina-and-virginia",
+    "outer-banks-north-carolina"
   ],
   "source": "migrated",
   "reviewed": false

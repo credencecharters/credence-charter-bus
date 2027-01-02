@@ -1,8 +1,9 @@
 {
   "slug": "st-louis-missouri",
   "title": "St. Louis, Missouri",
-  "excerpt": "Planning a group trip can often feel like orchestrating a symphony, with countless details vying for your attention – itineraries, accommodations, dining, and most importan…",
+  "excerpt": "See where a charter bus unloads at the Gateway Arch, the Zoo, and Busch Stadium before you plan a group day in St. Louis, Missouri.",
   "date": "2024-06-17",
+  "updated": "2027-01-02",
   "state": "Missouri",
   "stateAbbr": "MO",
   "stateSlug": "missouri",
@@ -33,7 +34,7 @@
     },
     {
       "type": "p",
-      "text": "St. Louis is uniquely designed for group exploration. Its major attractions are conveniently located and many offer exceptional group programming and amenities. But the real game-changer for group dynamics is how a charter bus transforms the journey. Imagine your school group on an educational tour, your senior citizens’ club exploring botanical wonders, or your corporate team building connections – all sharing the same comfortable space, free from the stress of driving separate cars, deciphering directions, or searching for parking in an unfamiliar city. Our modern coaches provide a safe, climate-controlled environment where your group can relax, socialize, or prepare for the day's adventures, making the travel itself part of the experience."
+      "text": "St. Louis is uniquely designed for group exploration. Its major attractions are conveniently located and many offer exceptional group programming and amenities. But the real game-changer for group dynamics is how a charter bus transforms the journey. Imagine your school group on an educational tour, your senior citizens’ club exploring botanical wonders, or your corporate team building connections – all sharing the same comfortable space, free from the stress of driving separate cars, deciphering directions, or searching for parking in an unfamiliar city. A motor coach gives the group an air-conditioned place to relax, socialize, or prepare for the day's adventures, making the travel itself part of the experience."
     },
     {
       "type": "h2",
@@ -41,15 +42,15 @@
     },
     {
       "type": "p",
-      "text": "No visit to St. Louis is complete without gazing upon the magnificent Gateway Arch. This breathtaking monument, a symbol of American expansion, offers an incredible experience with its tram ride to the top and the fascinating museum below detailing westward expansion. With a charter bus, your group can be dropped off right at the entrance, avoiding downtown parking challenges entirely."
+      "text": "No visit to St. Louis is complete without gazing upon the magnificent Gateway Arch. This breathtaking monument, a symbol of American expansion, offers an incredible experience with its tram ride to the top and the fascinating museum below detailing westward expansion. Buses unload on Market and Chestnut Streets beside Luther Ely Smith Square, between Memorial Drive and 4th Street. That is the stop closest to the entrance, but a bus cannot park there. Every visitor goes through a security check, so arrive 30 minutes before your tram time."
     },
     {
       "type": "p",
-      "text": "Beyond the Arch, St. Louis boasts a treasure trove of world-class attractions. The Missouri Botanical Garden is an absolute must-see, offering 79 acres of stunning landscapes, including the tranquil Japanese Garden and the iconic Climatron geodesic dome. It’s a serene escape perfect for garden clubs, photography groups, or anyone seeking natural beauty. Another jewel is the St. Louis Zoo, located within the expansive Forest Park. What makes the St. Louis Zoo even more remarkable for groups? It’s completely free to enter, making it an incredibly budget-friendly and engaging destination for families, school trips, and animal lovers of all ages."
+      "text": "Beyond the Arch, St. Louis boasts a treasure trove of world-class attractions. The Missouri Botanical Garden is an absolute must-see, offering 79 acres of stunning landscapes, including the tranquil Japanese Garden and the iconic Climatron geodesic dome. It's a serene escape perfect for garden clubs, photography groups, or anyone seeking natural beauty. Buses enter from Shaw Boulevard, and the staff show them where to park. Another jewel is the St. Louis Zoo, located within the expansive Forest Park. What makes the St. Louis Zoo even more remarkable for groups? It’s completely free to enter, making it an incredibly budget-friendly and engaging destination for families, school trips, and animal lovers of all ages. All buses load at the North Entrance, and none may park on the Zoo's own lots. Bus parking in Forest Park needs a permit from the city's Parks Department, and you should ask for it at least two weeks ahead."
     },
     {
       "type": "p",
-      "text": "Forest Park itself is a hub of activity, also home to the Saint Louis Art Museum, the Saint Louis Science Center, and The Muny outdoor theater – offering a wealth of cultural and educational opportunities within easy reach of your charter bus. For sports fans, a trip to Busch Stadium to catch a Cardinals game is an unforgettable experience, and our buses ensure your group arrives together and on time for the first pitch. And for those with an appetite, explore \"The Hill,\" St. Louis's historic Italian neighborhood, offering authentic dining experiences perfect for a group dinner."
+      "text": "Forest Park itself is a hub of activity, also home to the Saint Louis Art Museum, the Saint Louis Science Center, and The Muny outdoor theater – offering a wealth of cultural and educational opportunities within easy reach of your charter bus. For sports fans, a trip to Busch Stadium to catch a Cardinals game is an unforgettable experience, and the team sends buses to a parking lot at 6th Street and Chouteau Avenue, so leave time for the walk to the gate. And for those with an appetite, explore \"The Hill,\" St. Louis's historic Italian neighborhood, offering authentic dining experiences perfect for a group dinner."
     },
     {
       "type": "h2",
@@ -57,7 +58,7 @@
     },
     {
       "type": "p",
-      "text": "Choosing a charter bus means peace of mind. Our professional drivers are experts in navigating St. Louis’s streets, allowing your group leader to focus on the itinerary rather than logistics. Your group stays together, enhancing camaraderie and ensuring no one gets lost. We handle the parking – a significant benefit, as many St. Louis attractions have designated bus parking or convenient drop-off/pick-up zones, making access incredibly easy for groups of all sizes and mobility levels. From ample luggage space to comfortable seating and onboard amenities, our vehicles are designed for a smooth, enjoyable journey from door to attraction."
+      "text": "Choosing a charter bus means peace of mind. One person does the driving, and your group leader can focus on the itinerary. Your group stays together, enhancing camaraderie and ensuring no one gets lost. Bus parking works differently at each stop, so send the operator your list of attractions before the trip and agree on where the bus will wait. A motor coach also carries the luggage underneath, which helps on an overnight trip."
     },
     {
       "type": "h2",
@@ -103,7 +104,8 @@
     }
   ],
   "relatedPostSlugs": [
-    "worlds-largest-toy-museum-branson-missouri"
+    "worlds-largest-toy-museum-branson-missouri",
+    "kansas-city-missouri"
   ],
   "source": "migrated",
   "reviewed": false

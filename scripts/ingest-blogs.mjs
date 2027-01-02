@@ -17,7 +17,7 @@ can be re-run offline without touching the network again.
   --skip-fetch      parse the existing cache, make no requests
   --skip-parse      fetch and cache only, write no JSON
   --skip-images     do not download hero images
-  --force           re-fetch cached pages and overwrite reviewed posts
+  --force           re-fetch cached pages and overwrite reviewed or corrected posts
   --retry-failed    only re-attempt slugs listed in the failure log
 
 Requires sharp (already present as a Next.js dependency) to trim the black
@@ -515,7 +515,7 @@ for (const entry of parsed) {
   const target = resolve(contentDir, `${entry.slug}.json`)
   if (existsSync(target) && !options.force) {
     const existing = JSON.parse(readFileSync(target, "utf8"))
-    if (existing.reviewed) {
+    if (existing.reviewed || existing.updated) {
       keptReviewed += 1
       continue
     }
