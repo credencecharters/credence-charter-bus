@@ -1,6 +1,7 @@
+import type { CSSProperties } from "react";
 import Link from "next/link";
 
-import { citiesOfState, states, statesByRegion } from "@/data/locations";
+import { citiesOfStateAlphabetical, states, statesByRegion } from "@/data/locations";
 import { networkSummary } from "@/data/network";
 import { scenery } from "@/data/scenery";
 import { breadcrumbJsonLd, itemListJsonLd, JsonLd, webPageJsonLd } from "@/lib/jsonld";
@@ -13,9 +14,6 @@ import { NetworkHubs } from "@/components/site/network-hubs";
 import { NetworkSummary } from "@/components/site/network-summary";
 import { PageHero } from "@/components/site/page-hero";
 import { QuoteActions } from "@/components/site/quote-actions";
-
-/** All 16,397 cities on one page made it 4.5 MB. */
-const CITIES_PER_STATE = 8;
 
 export const metadata = pageMetadata({
   title: "Charter Bus Rentals by Location",
@@ -74,8 +72,8 @@ export default function LocationsPage() {
       <Section className="pt-0 sm:pt-0 lg:pt-0">
         <Container>
           <SectionHeading
-            title="Browse cities by state"
-            lede="The largest cities in each state are listed here. Open a state to see every city we serve there. Don't see yours yet? We arrange trips in all 50 states — call us and we'll set it up."
+            title="Browse every city we serve"
+            lede="Every city we serve, listed by state. Open any one for fleet, pricing, and pickup details. Don't see yours yet? We arrange trips in all 50 states — call us and we'll set it up."
           />
           <div className="mt-10 flex flex-col gap-14">
             {statesByRegion().map((group) => (
@@ -85,9 +83,17 @@ export default function LocationsPage() {
                 </h3>
                 <div className="mt-6 flex flex-col gap-6">
                   {group.states.map((state) => {
-                    const stateCities = citiesOfState(state.slug);
+                    const stateCities = citiesOfStateAlphabetical(state.slug);
                     return (
-                      <Card key={state.slug}>
+                      <Card
+                        key={state.slug}
+                        className="city-panel"
+                        style={
+                          {
+                            "--city-count": stateCities.length,
+                          } as CSSProperties
+                        }
+                      >
                         <CardContent>
                           <h4 className="text-lg">
                             <Link
@@ -102,28 +108,15 @@ export default function LocationsPage() {
                               {stateCities.length === 1 ? "city" : "cities"} served
                             </span>
                           </h4>
-                          <ul className="mt-2 grid gap-x-8 text-sm sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 [&_a:hover]:underline [&_a]:flex [&_a]:min-h-11 [&_a]:items-center [&_a]:text-primary">
-                            {stateCities.slice(0, CITIES_PER_STATE).map((city) => (
+                          <ul className="mt-2 gap-x-8 text-sm columns-1 sm:columns-2 lg:columns-3 xl:columns-4 [&_a:hover]:underline [&_a]:flex [&_a]:min-h-11 [&_a]:items-center [&_a]:text-primary [&_li]:break-inside-avoid">
+                            {stateCities.map((city) => (
                               <li key={city.slug}>
-                                <Link
-                                  href={`/locations/${state.slug}/${city.slug}`}
-                                  prefetch={false}
-                                >
+                                <a href={`/locations/${state.slug}/${city.slug}`}>
                                   {`Charter Bus in ${city.name}, ${state.abbr}`}
-                                </Link>
+                                </a>
                               </li>
                             ))}
                           </ul>
-                          {stateCities.length > CITIES_PER_STATE && (
-                            <Link
-                              href={`/locations/${state.slug}`}
-                              prefetch={false}
-                              className="mt-2 inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4"
-                            >
-                              See all {stateCities.length.toLocaleString("en-US")}{" "}
-                              cities in {state.name}
-                            </Link>
-                          )}
                         </CardContent>
                       </Card>
                     );
